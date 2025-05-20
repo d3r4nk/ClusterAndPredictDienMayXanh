@@ -9,7 +9,7 @@ STOPWORDS = {
     "cái", "rất", "bên", "nên", "sẽ", "với", "tại", "ra", "vào", "để", "đang",
     "vẫn", "thì", "mình", "tôi", "ta", "bạn", "chúng", "anh", "chị", "em", "ông",
     "bà", "họ", "ai", "đây", "kia", "ấy", "nọ", "nữa", "luôn", "cũng", "hết", "gì",
-    "sao", "ừ", "à", "ừm", "mà", "thôi", "rồi", "nha", "nhé", "vậy", "lăm"
+    "sao", "ừ", "à", "ừm", "mà", "thôi", "rồi", "nha", "nhé", "vậy", "lăm",
     "thế", "đi", "lại", "đang", "cần", "chỉ", "kiểu", "như", "khi", "nào", "để",
     "trong", "ngoài", "trên", "dưới", "quá", "hơi", "nhưng", "tất", "cả", "đều",
     "một", "hai", "ba", "bốn", "năm", "sáu", "bảy", "tám", "chín", "mười"
@@ -60,9 +60,66 @@ def clean_and_normalize_comment(comment):
     # Lowercase and strip
     comment = comment.lower().strip()
     
+    # Remove in-short words
+    comment = normalize_text(comment)
+    
     # Remove stopwords
     comment = remove_stopwords(comment)
+    
+
     return comment
+
+def normalize_text(text):
+    # Remove in-short words
+    replacements = {
+        r"\bko\b": "không",
+        r"\bk\b": "không",
+        r"\bkh\b": "không",
+        r"\bkhg\b": "không",
+        r"\bkhg?\b": "không",
+        r"\bkg\b": "không",
+        r"\bko?\s+dc\b": "không được",
+        r"\bđc\b": "được",
+        r"\bdk\b": "được",
+        r"\bdc\b": "được",
+        r"\bbth\b": "bình thường",
+        r"\bbt\b": "bình thường",
+        r"\bsp\b": "sản phẩm",
+        r"\bquạt đh\b": "quạt điều hòa",
+        r"\bđmx\b": "điện máy xanh",
+        r"\bdmx\b": "điện máy xanh",
+        r"\bsdt\b": "số điện thoại",
+        r"\bsđt\b": "số điện thoại",
+        r"\bthanks\b": "cảm ơn",
+        r"\btks\b": "cảm ơn",
+        r"\bok\b": "ổn",
+        r"\bokela\b": "ổn",
+        r"\bsài\b": "xài",
+        r"\bsài\b": "xài",
+        r"\bsử dung\b": "sử dụng",
+        r"\bđc\b": "được",
+        r"\bhj\b": "",
+        r"\bạ\b": "",
+        r"\bạ\b": "",
+        r"\btgian\b": "thời gian",
+        r"\bremot\b": "remote",
+        r"\btốt\b": "tốt",
+        r"\btôt\b": "tốt",
+        r"\btott?\b": "tốt",
+        r"\bsx\b": "sản xuất",
+        r"\bqc\b": "quảng cáo",
+        r"\bhđ\b": "hoạt động",
+        r"\bhư\b": "hỏng",
+        r"\bngon\b": "tốt",
+        r"\bmát lịm\b": "mát lạnh",
+        r"\bmát lịm tim\b": "mát lạnh",
+        r"\brẻ tiền\b": "rẻ",
+        r"\bbố láo\b": "nói chuyện hỗn",
+    }
+    for pattern, replacement in replacements.items():
+        text = re.sub(pattern, replacement, text)
+
+    return text
 
 # Function to clean and normalize data
 def clean_and_normalize_data():
