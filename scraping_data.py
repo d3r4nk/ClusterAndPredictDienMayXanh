@@ -9,21 +9,27 @@ from selenium.webdriver.edge.options import Options
 from selenium.webdriver.common.keys import Keys
 import os
 
-# Sample : https://www.dienmayxanh.com/quat-dieu-hoa/sunhouse-shd7727-kg/danh-gia
-#          https://www.dienmayxanh.com/bep-ga/bep-gas-doi-sunhouse-shb201mt/danh-gia
-#          
+# Sample : https://www.dienmayxanh.com/quat-dieu-hoa/sunhouse-shd7727-kg/danh-gia - 1084 cmt
+#          https://www.dienmayxanh.com/quat-dieu-hoa/quat-dieu-hoa-sunhouse-shd7745/danh-gia - 144 cmt
+#          https://www.dienmayxanh.com/quat-dieu-hoa/ava-rpd-80/danh-gia - 431 cmt
+#          https://www.dienmayxanh.com/quat-dieu-hoa/quat-dieu-hoa-delites-rpd-30/danh-gia - 208 cmt
+#          https://www.dienmayxanh.com/quat-dieu-hoa/may-lam-mat-khong-khi-kangaroo-kg50f62/danh-gia - 547 cmt
+#          https://www.dienmayxanh.com/quat-dieu-hoa/may-lam-mat-khong-khi-kangaroo-kg50f79/danh-gia - 384 cmt
 
 def scrape_comments():
     index = 1
     
     URL = url_entry.get().strip() # Get the stripped URL from URL_entry
     file_name = file_name_entry.get().strip() # Get the file name to save from file_name_entry
+    mode = mode_var.get() # Get the radio button value (train or test)
     
     if not URL:
         result_label.config(text="Vui lòng nhập URL trang đánh giá của sản phẩm!", fg="red")
         return
     if not file_name:
         file_name = "comments.csv"  # Default csv file name
+    if not file_name.endswith('.csv'):
+        file_name += ".csv"
 
     result_label.config(text="Đang lấy dữ liệu...", fg="blue")
     root.update()
@@ -34,7 +40,7 @@ def scrape_comments():
     edge_options.add_argument("--ignore-certificate-errors")
     edge_options.add_argument("--ignore-ssl-errors")
     edge_options.add_argument("--disable-web-security")
-    service = Service()
+    service = Service(r"C:\Users\torod\Downloads\edgedriver_win64 (2)\msedgedriver.exe")
 
     driver = webdriver.Edge(service=service, options=edge_options)
     
@@ -121,16 +127,18 @@ def scrape_comments():
         
         # Export data.csv file
         df = pd.DataFrame(data, columns=["Index", "Author", "Shop", "Rating", "Time","Comment"])
-
-        # Create a folder "raw_data" if it doesn't exist
-        os.makedirs("raw_data", exist_ok=True)
-        df.to_csv(f"raw_data/{file_name}.csv", index=False, encoding="utf-8")
         
+        # Create a folder to save the data if it doesn't exist
+        folder_name = f"raw_data_{mode}"
+        os.makedirs(folder_name, exist_ok=True)
+        
+        # Save the data to a CSV file
+        df.to_csv(f"{folder_name}/{file_name}.csv", index=False, encoding="utf-8")
+
         # Update the result label
-        result_label.config(text=f"Đã lưu dữ liệu vào file {file_name}.csv trong raw_data!", fg="green")
+        result_label.config(text=f"Đã lưu dữ liệu vào file {file_name}.csv trong thư mục {folder_name}!", fg="green")
         driver.quit()
 
-    
     except Exception as e:
         result_label.config(text=f"Error: {e}", fg="red")
         print(f"{result_label}")
@@ -149,6 +157,15 @@ url_entry.pack(pady=5)
 tk.Label(root, text="Nhập tên file lưu định dạng .csv (mặc định: comments.csv):").pack(pady=5)
 file_name_entry = tk.Entry(root, width=50)
 file_name_entry.pack(pady=5)
+
+# Radio buttons for mode train/test
+mode_var = tk.StringVar(value="train")  # Default to 'train'
+mode_frame = tk.Frame(root)
+mode_frame.pack(pady=5)
+
+tk.Label(mode_frame, text="Chọn chế độ lưu dữ liệu:").pack(side=tk.LEFT)
+tk.Radiobutton(mode_frame, text="Train", variable=mode_var, value="train").pack(side=tk.LEFT, padx=10)
+tk.Radiobutton(mode_frame, text="Test", variable=mode_var, value="test").pack(side=tk.LEFT)
 
 # Scrape button
 scrape_button = tk.Button(root, text="Lấy dữ liệu", command=scrape_comments)
