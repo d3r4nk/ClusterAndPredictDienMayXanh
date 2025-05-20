@@ -14,6 +14,7 @@ import os
 #          https://www.dienmayxanh.com/quat-dieu-hoa/ava-rpd-80/danh-gia - 431 cmt
 #          https://www.dienmayxanh.com/quat-dieu-hoa/quat-dieu-hoa-delites-rpd-30/danh-gia - 208 cmt
 #          https://www.dienmayxanh.com/quat-dieu-hoa/may-lam-mat-khong-khi-kangaroo-kg50f62/danh-gia - 547 cmt
+#          https://www.dienmayxanh.com/quat-dieu-hoa/may-lam-mat-khong-khi-kangaroo-kg50f79/danh-gia - 384 cmt
 
 def scrape_comments():
     index = 1
@@ -27,6 +28,8 @@ def scrape_comments():
         return
     if not file_name:
         file_name = "comments.csv"  # Default csv file name
+    if not file_name.endswith('.csv'):
+        file_name += ".csv"
 
     result_label.config(text="Đang lấy dữ liệu...", fg="blue")
     root.update()
@@ -156,7 +159,7 @@ file_name_entry = tk.Entry(root, width=50)
 file_name_entry.pack(pady=5)
 
 # Radio buttons for mode train/test
-mode_var = tk.StringVar(value="train")  # Mặc định chọn train
+mode_var = tk.StringVar(value="train")  # Default to 'train'
 mode_frame = tk.Frame(root)
 mode_frame.pack(pady=5)
 
