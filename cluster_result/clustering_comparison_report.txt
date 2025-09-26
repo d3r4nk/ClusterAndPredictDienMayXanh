@@ -1,0 +1,21 @@
+BÁO CÁO SO SÁNH PHÂN CỤM KMEANS VÀ GMM
+==================================================
+
+Số cụm: 4
+
+Mô hình: KMeans
+Số mẫu: 1935
+Phân bố nhãn tính nhất quán:
+  Nhất quán tích cực: 1076 (55.61%)
+  Không rõ: 339 (17.52%)
+  Nhất quán tiêu cực: 291 (15.04%)
+  Mâu thuẫn: 229 (11.83%)
+
+Mô hình: GMM
+Số mẫu: 1935
+Phân bố nhãn tính nhất quán:
+  Nhất quán tích cực: 1076 (55.61%)
+  Không rõ: 339 (17.52%)
+  Nhất quán tiêu cực: 291 (15.04%)
+  Mâu thuẫn: 229 (11.83%)
+

@@ -1,0 +1,37 @@
+BÁO CÁO HIỆU SUẤT PHÂN CỤM
+============================================================
+
+Tổng số mẫu test: 945
+Số clusters: 4
+Rating trung bình: 4.13
+Sentiment trung bình: 0.364
+
+Balance ratio: 0.143
+Cluster nhỏ nhất: 75 mẫu (7.9%)
+Cluster lớn nhất: 523 mẫu (55.3%)
+
+Chi tiết từng cluster:
+Cluster 0:
+  Số mẫu: 523
+  Rating trung bình: 4.61
+  Sentiment trung bình: 0.496
+  Mô tả: Hài lòng - Rating cao, sentiment tích cực
+
+Cluster 1:
+  Số mẫu: 215
+  Rating trung bình: 2.65
+  Sentiment trung bình: -0.044
+  Mô tả: Hỗn hợp - Rating và sentiment không rõ ràng
+
+Cluster 2:
+  Số mẫu: 132
+  Rating trung bình: 4.48
+  Sentiment trung bình: 0.476
+  Mô tả: Hài lòng - Rating cao, sentiment tích cực
+
+Cluster 3:
+  Số mẫu: 75
+  Rating trung bình: 4.45
+  Sentiment trung bình: 0.416
+  Mô tả: Hài lòng - Rating cao, sentiment tích cực
+

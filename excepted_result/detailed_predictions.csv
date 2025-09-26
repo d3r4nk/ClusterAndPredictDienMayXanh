@@ -1,0 +1,159 @@
+Index,Author,Shop,Rating,Time,Comment,Predicted_Rating,Actual_Rating,Prediction_Error,Absolute_Error
+1,Vương Võ,ĐMX,1,7,"nếu chưa mua dòng không mua vì model lô hàng bị lỗi hàng loạt, mua về sử dụng được 1 ngày bị hỏng, đã yêu cầu 1 đổi 1 đổi thứ 2 bị lỗi motor quạt yêu cầu bhx thu hồi model nếu bhx cố đấm ăn xôi cung cấp model thị trường, bhx tự đánh mất không, vì trước giờ tin tưởng bhx về chính sách 1 đổi 1",1.4201703283011367,1,-0.42017032830113665,0.42017032830113665
+2,Nguyễn Đức Trung,ĐMX,4,60,hỗ trợ quạt không bơm nước,3.1743168730718048,4,0.8256831269281952,0.8256831269281952
+3,Nhung,ĐMX,1,2,sản phẩm sd bật nguyên ngày phòng 8m2 không lạnh mát nổi phòng mới đổi mới bơm r n không lạnh phòng 1 quạt bình thường chứ không mát gỉ còn nóng hơn,1.7836452652424837,1,-0.7836452652424837,0.7836452652424837
+4,Duong Thanh Tuan,ĐMX,2,330,mua xài mấy tháng đã hỏng máy bơm,1.9011160017210291,2,0.09888399827897087,0.09888399827897087
+5,Trần Tâm Phúc,ĐMX,1,330,"bảo hành 1 hỏng 2 lần, mỗi lần 15 ngày thành xài được 11 tháng bảo hành",1.6398494288682313,1,-0.6398494288682313,0.6398494288682313
+6,Lê Thị Như Ngọc,ĐMX,3,210,"sd được 6 tháng , hôm nay quạt không bơm nước lên được hỗ trợ",2.602150424916709,3,0.3978495750832911,0.3978495750832911
+7,Anh,ĐMX,2,180,dùng 7 tháng quạt không bơi nc lên được,3.22068639500949,2,-1.2206863950094902,1.2206863950094902
+8,Phương,ĐMX,3,30,"mua 20/8 đổi 1 lần do máy bơm , xài tới hôm nay trục quay kêu lọc cọc khá to, lên đọc đánh giá hỏng , không phải bị nghiên trải nghiệm không tốt mấy",2.0409533716587807,3,0.9590466283412193,0.9590466283412193
+9,Nguyễn Dũng,ĐMX,1,150,"quát dùng được mấy tháng moto rơ kêu to bảo hành hẹn lên hẹn xuống gầ 2 tháng mới bảo hành xong bảo hành về nắp lắp không , hở lỏng nắp bảo hành về được 1 ngày bị tình trạng cũ",1.691484390273451,1,-0.6914843902734511,0.6914843902734511
+10,Mr. Sơn,ĐMX,2,120,quạt mua 27/03/2024 tới nay động cơ kêu lọc cọc khá lớn ở phần trục quay cánh quạt,2.2495107168472916,2,-0.24951071684729165,0.24951071684729165
+11,Nguyễn Văn Lộc,ĐMX,2,1,lúc giao làm sơ ý không kiểm tra kỹ nhận do liên hệ điện máy điện hỗ trợ lâu thể siêu thị đổi hoặc đem máy xem tình trạng máy bị bể không kêu nhận nhân viên qua xem lâu hẹn qua ngày hôm sau quạt do làm bận,3.9850356688946755,2,-1.9850356688946755,1.9850356688946755
+12,Phan Thị Ngọc Hiếu,ĐMX,5,60,chạy ổn,4.511521515687458,5,0.4884784843125418,0.4884784843125418
+13,Anh Phương,ĐMX,5,90,quạt điều hòa delites rpd 30 sử dụng tốt máy chạy êm,4.718618891125459,5,0.28138110887454104,0.28138110887454104
+14,Nguyễn Hồng,ĐMX,5,60,sử dụng tốt,4.6404825647989085,5,0.3595174352010915,0.3595174352010915
+15,Trang Thanh Vũ,ĐMX,4,7,quạt chạy êm gió mát,4.629494936813766,4,-0.6294949368137663,0.6294949368137663
+16,Phi Lầu,ĐMX,3,90,"quạt thiết kế dây điện ngu quá, dây vừa ngắn còn cao , dễ vấp té",3.6226105579084376,3,-0.6226105579084376,0.6226105579084376
+17,Trần Hoàng Mẩn,ĐMX,1,90,quạt không bơm nước lên được hỗ trợ,2.657291122333745,1,-1.6572911223337452,1.6572911223337452
+18,Võ Thị Kiều Oanh,ĐMX,4,7,quạt tốt ổn,4.53611443928685,4,-0.53611443928685,0.53611443928685
+19,Bui Minh Duc,ĐMX,1,2,mua về 1 tiếng 1 tiếng sau bơm nước không lên bảo hành 15 ngày mới quạt,1.6528710103546822,1,-0.6528710103546822,0.6528710103546822
+20,Như My,ĐMX,5,7,hỏi loại hẹn giờ tắt không,3.466697522959896,5,1.5333024770401038,1.5333024770401038
+21,Hồ Quang Tiến,ĐMX,3,30,xài tạm ổn,4.491227699341218,3,-1.4912276993412181,1.4912276993412181
+22,Chị Lý,ĐMX,4,1,"mới mua bật lên quạt chế độ làm mát mát thiệt nước văng mưa, chờ bảo hành mong bảo hành xong xài tốt,chớ chưa j",3.7163120414207236,4,0.2836879585792764,0.2836879585792764
+23,Hiệp,ĐMX,3,30,mua được 1 tháng giờ bơm không lên nước hỗ trợ bảo hành không,2.194612421140634,3,0.8053875788593658,0.8053875788593658
+24,Lê Huỳnh Xuân Mai,ĐMX,3,30,"quạt xài được tầm 12 tháng không bơm nước được nữa, không biết gọi bảo hành",2.591638600817133,3,0.40836139918286696,0.40836139918286696
+25,Trần Kiều Trinh,ĐMX,1,30,mới xài 2 tháng nước không lên gọi bảo hành kêu hệ thống lỗiủa,1.8564582537525893,1,-0.8564582537525893,0.8564582537525893
+26,Minh,ĐMX,3,21,"quạt không mát , không thấy rút nước , bị tràn",2.1346622196437663,3,0.8653377803562337,0.8653377803562337
+27,P H D,ĐMX,1,1,"bơm không hoạt động, quạt không mát, không mua",1.932221224756081,1,-0.932221224756081,0.932221224756081
+28,Võ Quốc Thắng,ĐMX,3,30,"mua máy ở điện máy xanh can lộc, hà tĩnh mới được 1 tháng, giờ gọi bảo hành ở đâu",3.050873952111857,3,-0.05087395211185708,0.05087395211185708
+29,TRƯƠNG HOÀI HỒNG NHUNG,ĐMX,5,21,quạt mát oke,4.540379298494292,5,0.4596207015057079,0.4596207015057079
+30,Nguyễn Thị Minh Thi,ĐMX,2,30,xài được tháng không thấy bom nước lên được,3.193036726967709,2,-1.193036726967709,1.193036726967709
+31,Nguyễn Minh Trí,ĐMX,2,7,mới mua chưa ji đã bảo hàng,3.5950483709021976,2,-1.5950483709021976,1.5950483709021976
+32,NGUYEN THI THUY DUNG,ĐMX,2,21,đổ đầy nước không thấy bơm nước lên hay tỏa nước,3.015639650976307,2,-1.0156396509763068,1.0156396509763068
+33,Anh,ĐMX,4,14,phòng cá nhân nhỏ nhỏ dùng được quạt chạy êm ngủ tốt nước bơm không ngắt,4.152664987838279,4,-0.1526649878382793,0.1526649878382793
+34,Anh Hoàng,ĐMX,5,7,quạt điều hòa chạy im ái kích thước nhỏ gọn phù hợp gia đình từ 2 đến 4 người,3.786162355794087,5,1.213837644205913,1.213837644205913
+35,Ngô Quốc Việt,ĐMX,3,7,quạt không được mạnh lắm,2.907807439210103,3,0.09219256078989702,0.09219256078989702
+36,Bảo Ngọc,ĐMX,4,1,2 cục đá khô tủ đá mãi không cứng v,3.7475067867332004,4,0.25249321326679963,0.25249321326679963
+37,Duyên,ĐMX,1,6,"gọi từ ngày 3 5 tới tận ngày 8 5 chưa xuống bảo hành, gọi bảo bộ phận bảo hành tải, không hài lòng",2.4987217978991683,1,-1.4987217978991683,1.4987217978991683
+38,Anh Cung,ĐMX,5,7,"máy chạy êm, xài hơn 10 ngày chưa thấy vấn đề bất thường",4.323429367944607,5,0.6765706320553928,0.6765706320553928
+39,Nguyễn Như Quỳnh,ĐMX,4,7,"quạt mát, gió mát ổn hơn so vs quạt thường tuy nhiên, quạt phù hợp 1 người vì khá nhỏ, nếu lan toả dùng senko đứng, còn mát 1 người tầm 3x3 ô gạch quạt oke ngăn đựng đá khô nhỏ nhanh tan lắm",4.718008247435544,4,-0.7180082474355443,0.7180082474355443
+40,Anh Hớn,ĐMX,5,14,"quạt nhẹ điện , điên tiêu thụ quạt thường , mát máy lạnh mua 1 xài roi mua thêm 2 ngươi thân",4.432757548826266,5,0.5672424511737342,0.5672424511737342
+41,Nguyễn Thị Gấm,ĐMX,3,7,"gặp khó khăn 1 chút việc tháo vệ sinh miếng làm mát làm không khéo dễ làm hỏng miếng làm mát nhờn mấy chỗ ốc vít máy chạy khá ổn định, quạt gió tốt nhìn chung cơ bản đáp ứng nhu cầu",4.011183600939117,3,-1.011183600939117,1.011183600939117
+42,Đỗ Huỳnh Thu Trang,ĐMX,5,21,okey,3.969006016278147,5,1.030993983721853,1.030993983721853
+43,Huỳnh Ngọc Diệu,ĐMX,2,14,hao điện không cải thiện phòng còn nóng hơn,1.9920414144702834,2,0.007958585529716622,0.007958585529716622
+44,Lưu Văn Đồng,ĐMX,1,1,mới mua về đk bữa không bơm nước chờ mai trả,1.9039404844654706,1,-0.9039404844654706,0.9039404844654706
+45,Chị Hằng,ĐMX,4,21,quạt chạy êm không nge ồn,4.468424747437564,4,-0.468424747437564,0.468424747437564
+46,Chiến,ĐMX,2,14,nhân viên tư vấn nhiệt tình chất lượng sản phẩm không mới xài hơn tuần xảy hỏng hỏng nút nguồn trả hàng cách vứt khoát,2.1146538405542645,2,-0.11465384055426453,0.11465384055426453
+47,Nguyễn Công Hậu,ĐMX,5,21,cảm ơn,4.196918994688128,5,0.8030810053118724,0.8030810053118724
+48,Đặng Thị Kim Luyến,ĐMX,3,7,quạt xài ổn lắm điều ồn phòng trọ nóng mát hơn quạt thường,3.444446230088135,3,-0.4444462300881349,0.4444462300881349
+49,Bùi Thị Thu Trang,ĐMX,4,21,sản phẩm tốt phòng nhỏ sử dụng,4.730243661822147,4,-0.7302436618221471,0.7302436618221471
+50,Hưng Trần,ĐMX,3,7,nút nguồn bị lỗi khá khó bấm còn được,2.9125770036098118,3,0.08742299639018825,0.08742299639018825
+51,Hồng,ĐMX,5,30,xài ổn dùng phòng ổn lắm,4.511521515687458,5,0.4884784843125418,0.4884784843125418
+52,La Văn Thùy,ĐMX,2,7,không thấy bơm nước lên,2.538896977887315,2,-0.5388969778873149,0.5388969778873149
+53,Nguyễn Minh Thuận,ĐMX,2,1,"mới mua hôm qua, đổ nước nó chảy",2.7266233250173824,2,-0.7266233250173824,0.7266233250173824
+54,NGUYỄN THÁI BÌNH,ĐMX,1,30,quạt tệ mua về xài 1 tháng hỏng máy bơm nước lên gọi điện máy xanh nói không còn 1đổi 1 lúc trước mua tivi 65in đúng 1năm bảo hành màn hình bị lỗi thay màn khác tốn vài triệu riết mua hàng điện máy xanh chán không dám mua tiếp thà qua điện máy khác mua,1.0915887179164552,1,-0.09158871791645518,0.09158871791645518
+55,Hữu Tạo Nguyễn,ĐMX,5,7,"mát nhanh, hoạt động êm ái",4.623246569627366,5,0.3767534303726343,0.3767534303726343
+56,Hà Văn Quang,ĐMX,3,14,"quạt dùng khá mát, tiết kiệm điện phù hợp phòng nhỏ ở 12 người tuy nhiên, mới mua về vài hôm đã bị hỏng đèn ở nút bấm nguồn, xả nước thiết kế không được thuận tiện, dễ đóng cặn",3.9411040744708177,3,-0.9411040744708177,0.9411040744708177
+57,Duy,ĐMX,1,7,xài được 14 ngày quạt không bơm nước,2.902784025074235,1,-1.9027840250742352,1.9027840250742352
+58,La Dũng,ĐMX,3,7,"ổn, ngồi gần mới mát được",4.173007323369402,3,-1.1730073233694016,1.1730073233694016
+59,Trần Quốc Khải,ĐMX,5,7,"hiện dùng thấy ổn, đợi thời gian biết về chất lượng lâu dài",4.50275970855566,5,0.49724029144434034,0.49724029144434034
+60,Nam,ĐMX,4,7,yếu 1 chút,2.5023503233074127,4,1.4976496766925873,1.4976496766925873
+61,ĐẶNG MINH THÀNH,ĐMX,3,14,"sử dụng được 15 ngày, tự nhiên hôm qua nút nguồn/tạo ion nhấn không phản hồi hỗ trợ shop ơi",3.4103815766347068,3,-0.41038157663470676,0.41038157663470676
+62,Huyền Trân,ĐMX,4,14,ở trọ ca đêm về quạt mát 1 tí nhân viên giao hàng thân thiện giá nói chung oki,4.54272955447778,4,-0.5427295544777797,0.5427295544777797
+63,ĐỖ HOÀNG VŨ,ĐMX,3,14,"mới mua dùng được 1 tuần lâu lâu suất hiện hiện tượng quạt kêu tiếng máy cày, khó chịuvì lúc kêu lúc không khó đem đổi",2.5847044176437186,3,0.4152955823562814,0.4152955823562814
+64,Tuan,ĐMX,1,7,"đem về mới phát hiện quạt thiếu mất nút chặn xả nước, gọi báo hỗ trợ nói kiểm tra linh kiện sản phẩm đầy đủ nhận trách nhiệm khách hàng ủa đâu phải nhà sản xuất biết cây quạt nó gồm , kiểm tra được nhận hàng đem về các nhân viên đã dùng nylon bọc hết, tin tưởng sản phẩm ổn đầy đủ mới chở về đã mua nhiều sản phẩm điện máy xanh, bực trải nghiệm lần báo hỗ trợ kêu đem gởi cửa hàng, chờ linh kiện báo phí bó tay",1.7790356020705573,1,-0.7790356020705573,0.7790356020705573
+65,NGUYỄN THỊ NGỌC ÂN,ĐMX,2,7,mới mua chưa được 10 ngày hỏng bơm nước mát,2.982167741851464,2,-0.9821677418514638,0.9821677418514638
+66,Vũ Tr Quốc Thắng,ĐMX,5,14,"quạt mát,xài êm",4.587732122851209,5,0.4122678771487909,0.4122678771487909
+67,Tam,ĐMX,3,14,quạt dùng vài ngày mùi hôi ẩm mốc thay nước hằng ngày không hiệu quả việc khử mùi vệ sinh khá khó khăn phải gỡ thân máy mới chà rửa được thiết kế chưa hợp lý máy bơm sử dụng được tầm 3 tuần bị hỏng không bơm được nước,1.971010453368494,3,1.028989546631506,1.028989546631506
+68,Hoàng Công Thủy,ĐMX,5,7,"quạt mát, gió yếu",3.8107744754174355,5,1.1892255245825645,1.1892255245825645
+69,Phạm Văn Thương,ĐMX,5,7,xài mát tốt quạt,4.624948042459742,5,0.3750519575402578,0.3750519575402578
+70,Nhật Trường,ĐMX,4,7,bỏ đá khô lâu lâu bị điện giật nhẹ bật chế độ nước nước xuống cánh quạt,2.253268643874397,4,1.7467313561256028,1.7467313561256028
+71,Nhân,ĐMX,2,7,sản phẩm mua về 1 tuần bị rò nước nhắn tin zalo cửa hàng không phản hồi,2.577973841640321,2,-0.5779738416403211,0.5779738416403211
+72,Nguyễn Hoàng Long,ĐMX,4,7,"mát, xài xong không sợ nóng nữa, cơ vệ sinh khó, không vệ sinh được chỗ đựng nước sử dụng lâu dài dễ gặp vấn đề vệ sinh",4.011018517269289,4,-0.011018517269288708,0.011018517269288708
+73,TRẦN ĐÔNG PHƯƠNG,ĐMX,5,7,ổn a,4.53633537474565,5,0.46366462525435015,0.46366462525435015
+74,Trần Văn Vĩ,ĐMX,5,7,tốt tầm giá hoạt động ổn tin tưởng hàng việt nam,4.731254396906483,5,0.26874560309351736,0.26874560309351736
+75,Hiền,ĐMX,2,7,trả hàng,3.2460811550059954,2,-1.2460811550059954,1.2460811550059954
+76,Anh Trần Thanh Nhàn,ĐMX,2,30,mua quạt về xài được tháng quạt không bơm nước lên được,2.636841822792622,2,-0.636841822792622,0.636841822792622
+77,Nguyễn Thị Kiều Hương,ĐMX,3,7,xài lần đầu thấy mát xài 2hôm thấy không mát mấy mặc dù sát người,3.174127470503573,3,-0.1741274705035729,0.1741274705035729
+78,Huỳnh Trọng Thi,ĐMX,5,7,"tiệt vời, mọi người trải nghiệm thoải mái hơn",3.423116813555326,5,1.576883186444674,1.576883186444674
+79,Phan Ngọc Tiến,ĐMX,5,7,oke,3.969006016278147,5,1.030993983721853,1.030993983721853
+80,Đòn Ngọc Hùng,ĐMX,2,7,sức gió yếu nhớt không bằng so quạt treo tường thông dụng nhựa tái chế nhìn dại khờ 1tr600k lên thương mại điện tử mua được quạt 130w giá chie 1tr100k bao gió lộng chiều hè,1.901027569577256,2,0.09897243042274395,0.09897243042274395
+81,Quách Thị Hạnh,ĐMX,5,7,"sản phẩm dùng ổn, phù hợp túi tiền",4.529181842799295,5,0.4708181572007053,0.4708181572007053
+82,Chị Trang,ĐMX,5,4,mới mua dùng cug ổn dùng lâu chưa biết,4.533893854697033,5,0.4661061453029669,0.4661061453029669
+83,Phạm Minh Duy,ĐMX,5,7,"quạt dùng tốt mát, tuy nhiên vì công suất nhỏ phù hợp cá nhân tầm hoạt động tầm 2 3m mát nhất các bác cân nhắc mua nha, về quạt dùng tốt không vấn đề nhiệt đồ trời tầm 35 37 độ quạt gió cỡ 28 29 độ dùng máy đo",4.4372708108689105,5,0.5627291891310895,0.5627291891310895
+84,Nguyễn Thị Cẩm Ly,ĐMX,5,14,xài tốt lắm,4.6722049844072675,5,0.3277950155927325,0.3277950155927325
+85,Lê Văn Quẹo,ĐMX,5,1,xài ổn nhân viên giao hàng hướng dẫn chi tiếc móp méo hay hỏng đổi mới liền,3.179588638029362,5,1.820411361970638,1.820411361970638
+86,Lê Anh Tuấn,ĐMX,4,7,"quạt xài ổn, không hao nc ổn tầm giá",4.314522924069863,4,-0.3145229240698626,0.3145229240698626
+87,Trương Công Bằng,ĐMX,5,7,"quạt nhỏ gọn mát, dễ chịu, chạy êm, không gây ồn giá hợp lý hài lòng nhân viên bán hàng nhiệt tâm, thân thiện nói chung về chất lượng sản phẩm chất lượng phục vụ tốt cảm ơn shop",4.80676075549674,5,0.19323924450325958,0.19323924450325958
+88,Khoa,ĐMX,5,7,"quạt dùng tốt, phù hợp gia đình",4.700856611919433,5,0.29914338808056673,0.29914338808056673
+89,Nguyễn Hòa,ĐMX,4,7,quạt êm,4.586000622438283,4,-0.5860006224382834,0.5860006224382834
+90,Hoàng Thi Thuy Oanh,ĐMX,2,7,bơm nước chưa đầy quạt chảy nước nhiều,1.8344353954853925,2,0.16556460451460753,0.16556460451460753
+91,Trân,ĐMX,3,7,mua về mát bữa nay nó kêu,3.3665933377617354,3,-0.3665933377617354,0.3665933377617354
+92,Nguyễn Quang Sáng,ĐMX,5,1,"quạt dùng tốt, công suất 40w ít tốn điện, quạt chạy êm nhỏ gọn dễ dàng di chuyển lưu ý quạt điều hòa sử dụng ở không gian thoáng mới mát, không dùng phòng kín",4.281230381443115,5,0.7187696185568848,0.7187696185568848
+93,Thành Dương Khang,ĐMX,4,4,mua cảm giác không khác quạt gió mấy thể trả bù thêm tiền lên máy lạnh cũ không shop,1.9353802315555464,4,2.0646197684444534,2.0646197684444534
+94,Võ Thành Việt,ĐMX,5,2,"tầm giá 1chai 6 cành xịn xò ,vừa nhỏ gọn +mát+ công suất 40w không tốn bao nhiêu tiền điện",4.010601417776221,5,0.989398582223779,0.989398582223779
+95,Quý Ka,ĐMX,5,1,"nhỏ võ êm mát lạnh dùng loại lớn, chuyển qua dùng loại nhỏ thích hơm",4.857559580449789,5,0.14244041955021114,0.14244041955021114
+96,Kiều,ĐMX,5,7,sản phẩm su dung rât tốt,4.6722049844072675,5,0.3277950155927325,0.3277950155927325
+97,Vo Thanh Huy,ĐMX,5,7,quạt nói không mạnh,2.513371344914728,5,2.486628655085272,2.486628655085272
+98,Khánh,ĐMX,5,14,"ổn tầm tiền, thêm lưới lọc bụi dễ vệ sinh hơn",4.2107923544875945,5,0.7892076455124055,0.7892076455124055
+99,Kín,ĐMX,4,7,xài tốt hiện máy chạy êm nói chung ổn,4.777871184199297,4,-0.7778711841992969,0.7778711841992969
+100,Đạo,ĐMX,3,1,"sản phầm quạt nó kiu các thanh gió tè tè khó chịu, quạt sd tỏng không gian mở thấy thoáng mát, còn phòng kín cảm thấy nó nóng bí hầm hơn 2 viên đá khô khá tệ, giữ lạnh không lâu, kích cỡ lớn so ngăn",1.9928933609426096,3,1.0071066390573904,1.0071066390573904
+101,Chị Trần Tuyết Vân,ĐMX,4,30,"quạt mát, gió mạnh tuy nhiên bánh xe kém, không xoay không di chuyển được quạt",4.07085024346987,4,-0.07085024346987012,0.07085024346987012
+102,Nguyễn Thị Mùa,ĐMX,4,7,"dễ sử dụng, máy chạy êm, mát",4.742842544231746,4,-0.7428425442317463,0.7428425442317463
+103,NGUYEN THI TRUC LE,ĐMX,5,7,ổn mát,4.570446102139662,5,0.4295538978603384,0.4295538978603384
+104,An Huỳnh,ĐMX,4,7,"gió mạnh mát, dể sử dụng, dung tích nước 40l gọn nhẹ dể di chuyển bằng bánh xe, khuyết điểm không cửa châm nước",3.903847209628746,4,0.0961527903712538,0.0961527903712538
+105,Phạm Văn Thọ,ĐMX,1,1,về dùng được 1 tiếng bắt đầu phát tiếng ồn,2.3825675115867484,1,-1.3825675115867484,1.3825675115867484
+106,TRỊNH THANH HẢI,ĐMX,5,21,"sau 1 tháng sử dụng máy chạy êm, mát, ổn định, nv tư vấn nhiệt tình giao hàng tận giờng, còn sử dụng về lâu dài hơn chưa biết",4.579141582483654,5,0.4208584175163459,0.4208584175163459
+107,Ngọc Diễm,ĐMX,4,90,"quạt dùng tốt lắm, mn mua",4.6722049844072675,4,-0.6722049844072675,0.6722049844072675
+108,Khoa,ĐMX,1,1,quạt lỗi vặt không sử dụng được nv bảo hành lâu tím không mua,1.621623057804259,1,-0.621623057804259,0.621623057804259
+109,Nguyễn Thành Cổ,ĐMX,5,7,"sử dụng tốt , ồn",3.7457101440905567,5,1.2542898559094433,1.2542898559094433
+110,Tô Thị Ánh Hồng,ĐMX,5,7,máy quạt mát êm dịu thích,4.59241354879558,5,0.40758645120441983,0.40758645120441983
+111,Anh Bình,ĐMX,5,7,tuyet voi moi nguoi nen mua nhe,3.9469146438239258,5,1.0530853561760742,1.0530853561760742
+112,Chú Ly,ĐMX,1,7,quạt mua về tự gãy trục quay nv xuống xem báo 2 3 ngày linh kiện về xg thay tới nay 1 tuần còn không thấy tới,2.612958463012723,1,-1.6129584630127232,1.6129584630127232
+113,Ngô Văn Tam,ĐMX,5,60,"đáng mua, tiếp tục ủng hộ",4.603386944902513,5,0.3966130550974869,0.3966130550974869
+114,Doan Thi Tham,ĐMX,5,14,quạt chạy tốt,4.610769130798605,5,0.3892308692013948,0.3892308692013948
+115,NGUYỄN VĂN THỪA,ĐMX,5,14,xài ổn nhà mua,4.526552768138136,5,0.4734472318618641,0.4734472318618641
+116,Trần Nguyên Minh,ĐMX,5,7,"quạt mát nhé, tốt chạy êm",4.706355710177419,5,0.2936442898225806,0.2936442898225806
+117,Thiên Sang,ĐMX,5,14,"quạt chạy êm, mát, dễ sử dụng",4.613980074535097,5,0.38601992546490305,0.38601992546490305
+118,Chị Ngọc,ĐMX,5,30,mát sử dụng tốt,4.625595196261957,5,0.3744048037380434,0.3744048037380434
+119,Hiền,ĐMX,4,7,quạt mát bánh xe khó đẩy mới xài không bao lâu đã gãy bánh xe vì phần giữa bánh xe mỏng bánh xe cứng khó đẩy dễ hỏng giờ phải tìm mua bánh xe thay chưa biết khu vực gần nhà bán hay không trừ 1 phần bánh xe,2.95710727136958,4,1.0428927286304202,1.0428927286304202
+120,Nguyên Chi Tuoi,ĐMX,1,1,mới mua về đổ nước vô thử tiếng nước nhiểu xuống ồn đổi trả mất 500 mấy tiền không mua,1.4545285656877784,1,-0.45452856568777844,0.45452856568777844
+121,Nguyễn Nhật Tân,ĐMX,5,7,quạt dùng khá ổn tầm giábánh xe đẩy bị sượng không theo ý lắmnhưng quạt khá mát tóm sản phẩm sử dụng ổn sử dụng khá hài lòng,4.428249847591813,5,0.5717501524081872,0.5717501524081872
+122,Thanh,ĐMX,5,14,mấy bữa nay thời tiết xài gòn hơn 30c không quạt khỏi ngủ quạt mát lắm êm không ồn,4.241919371392547,5,0.7580806286074528,0.7580806286074528
+123,PHAN LÊ HUY,ĐMX,4,21,"tốt bổ , rẻ",4.687955688867963,4,-0.6879556888679632,0.6879556888679632
+124,Vũ Quang Vinh,ĐMX,4,7,quạt kêu do tấm lưới lọc bắt lỏng,2.752764090081507,4,1.2472359099184929,1.2472359099184929
+125,Võ Thị Phương Thảo,ĐMX,4,7,"mẫu mã đẹp, làm mát nhanh chóng, ít ồn",4.3088296481864425,4,-0.30882964818644254,0.30882964818644254
+126,Le Van Trung,ĐMX,4,30,máy êm mạnh,4.6172448127721815,4,-0.6172448127721815,0.6172448127721815
+127,Lý Thiện Hùng,ĐMX,4,30,xài được thág s quay qạt n bị đứng yên chỗ,3.727779338352254,4,0.27222066164774583,0.27222066164774583
+128,Chị Mai,ĐMX,5,7,"máy chạy êm, quạt mát",4.618133120749614,5,0.38186687925038587,0.38186687925038587
+129,Quế Anh,ĐMX,5,21,"mua thứ 2, dễ sử dụng",4.08722158254555,5,0.91277841745445,0.91277841745445
+130,Trần Quốc Vũ,ĐMX,5,7,củng khá ổn,4.458105648935836,5,0.5418943510641636,0.5418943510641636
+131,Chị Gấm,ĐMX,4,30,sản phẩm tốt êm,4.69523096921251,4,-0.6952309692125098,0.6952309692125098
+132,Chi Hoang,ĐMX,5,7,rât mát moi ngươi mua,4.705317619985583,5,0.29468238001441716,0.29468238001441716
+133,Mỹ Hạnh,ĐMX,5,14,quạt sử dụng tốtmà hao nước,3.408483167508555,5,1.591516832491445,1.591516832491445
+134,Nguyễn Hoàng Hải,ĐMX,1,7,"mua quạt từ ngày 6/5 sử dụng đến hôm nay hơn 1 tuần bị hỏng nút quạt gió, bật mức gió số 1 số 2 quạt không quay, bật số 3 quạt mới quay gọi hotline bảo hành lúc bận hiện các tổng đài viên điều bận, dù gọi từ thứ 2 hay chủ nhật mọi khung giờ báo bận gọi mỗi lần báo bận không nghe máy bị trừ 500d tiền dt, 1 phút 1000d chính sách bảo hành làm khó khách hàng, ngay từ đầu thấy dịch vụ tệ thà mua onl shopee, lazada còn đỡ tức nếu không được bảo hành còn điện máy xanh hệ thống cửa hàng toàn quốc việt nam",1.2560715909009363,1,-0.25607159090093634,0.25607159090093634
+135,Anh Duy,ĐMX,3,14,máy ồn tạm được,2.8261323292224696,3,0.1738676707775304,0.1738676707775304
+136,CÚC,ĐMX,3,7,"tiếc mua onl không đến xem quạt trước, nước phải đổ ở xuống nhà sản xuất không thiết kế cửa cạnh thùng chứa nước tiện hơn",3.6075927859801555,3,-0.6075927859801555,0.6075927859801555
+137,Hạ Thục Huyền,ĐMX,4,7,"uh trước mắt c thấy tốt r á, mới xài tg xem hi",4.54119122747965,4,-0.5411912274796498,0.5411912274796498
+138,Chị Mai,ĐMX,5,21,quạt êm ổn định,4.481605330973253,5,0.5183946690267467,0.5183946690267467
+139,Nguyễn Mỹ Dung,ĐMX,4,7,đổ đầy nước chạy được từ 12h trưa đến 5h6h chiều gần,3.587910087517988,4,0.4120899124820121,0.4120899124820121
+140,Đặng Quốc Cường,ĐMX,5,7,tốt bổ rẻ,4.687955688867963,5,0.3120443111320368,0.3120443111320368
+141,Phạm Gia Đức,ĐMX,5,14,"quạt tốt, chạy êm, quạt nhỏ mạnh, hiệu xuất làm mát tốt cảm ơn sunhouse",4.890079217648205,5,0.1099207823517947,0.1099207823517947
+142,Bùi Duy Tân,ĐMX,5,7,"trước mắt thấy chạy êm không bị ồn, khá ổn",4.604093369658388,5,0.3959066303416119,0.3959066303416119
+143,Út Em,ĐMX,5,7,"sau sử dụng được 2 tuần thấy khá ổn, chưa ghi nhận vấn đề cảm ơn điện máy xanh đã ưu đãi giá hời",4.691751639219379,5,0.30824836078062123,0.30824836078062123
+144,Đoàn Tuấn Anh,ĐMX,5,7,"quạt mát, giải nhiệt mùa nóng tốt tiết kiệm",4.66270938655942,5,0.3372906134405804,0.3372906134405804
+145,Ngô Minh Khoa,ĐMX,5,7,tuyệt vời tốt lành tầm giâ,4.6722049844072675,5,0.3277950155927325,0.3277950155927325
+146,Anh Tâm,ĐMX,1,7,lỗi vặt,2.4427446782587774,1,-1.4427446782587774,1.4427446782587774
+147,Trần Minh Trung,ĐMX,5,7,quạt máy mạnh mát,4.539253915417617,5,0.4607460845823832,0.4607460845823832
+148,Nguyễn Phát Hưng,ĐMX,4,7,"cảm ơn điện máy xanh, máy chạy tốt",4.798138014429153,4,-0.7981380144291528,0.7981380144291528
+149,Anh Lộc,ĐMX,4,14,tốt bo rẻ,4.687955688867963,4,-0.6879556888679632,0.6879556888679632
+150,PHAN HỒNG NHIỄM,ĐMX,3,7,tạm không mát lắm,2.578819911185756,3,0.42118008881424407,0.42118008881424407
+151,Chú Nguyên,ĐMX,3,7,tạm,3.969006016278147,3,-0.9690060162781471,0.9690060162781471
+152,Phan Thành Nam,ĐMX,4,7,sản phẩm dùng ổn đo voi gia tiền,4.445788081543093,4,-0.4457880815430926,0.4457880815430926
+153,Hiếu Nguyễn Hồng Trọng,ĐMX,1,1,"trường hợp 0 sẵn sàng đánh giá thái độ phục vụ các tổng đài mua hàng chăm sóc khách hàng điện máy xanh đơn hàng báo giao trước 19 giờ 18 giờ 21 phút chưa thấy giao, khách hàng gọi báo kiểm tra liên hệ cửa hàng biết thông tin nhân viên tổng đài mua hàng nói chờ đi, tới trước 19 giờ người gọi giao, chờ hơn 19 giờ không thấy gọi, gọi mới nói chờ thêm 30 phút, không lời xin lỗi về việc chậm trễ, ít nhất khách gọi báo chưa thấy giao phải gọi cửa hàng báo khách, tổng đài chăm chăm sóc khách hàng gọi báo bận hoài, số chắc chơi đề nghị xem thái độ phục vụ",1.938443638706408,1,-0.9384436387064079,0.9384436387064079
+154,Huỳnh Cát,ĐMX,3,7,"máy chạy ổn 4 thứ biết trước mua nước đổ ở cao chứ không nắp ở các quạt khác các con tắt rời rạc nhau về chức năng quạt không chạy nhà con nhỏ nó mở máy bơm, nút xoay cánh quạt nó chạy suốt ngày phần máy bơm nước rút không vì lỗ thoát nhỏ bánh xe chân tệ",2.738781251371841,3,0.26121874862815897,0.26121874862815897
+155,Huỳnh Việt Thanh,ĐMX,5,7,chất lượng công năng tốt tầm giá,4.739711167809427,5,0.2602888321905734,0.2602888321905734
+156,Chú Thuận,ĐMX,5,7,qua tốt,4.6722049844072675,5,0.3277950155927325,0.3277950155927325
+157,Vũ Quốc Hùng,ĐMX,4,14,xài mát,4.5727488719048655,4,-0.5727488719048655,0.5727488719048655
+158,Thảo,ĐMX,4,7,tốt mất nước nhanh,4.066431819684333,4,-0.06643181968433343,0.06643181968433343

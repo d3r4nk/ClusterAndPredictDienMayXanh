@@ -1,0 +1,75 @@
+BÁO CÁO CHI TIẾT PHÂN TÍCH CÁC CLUSTER THEO MÔ HÌNH
+======================================================================
+
+--- MÔ HÌNH: KMeans ---
+Tổng số mẫu: 1935
+Số cluster: 4
+
+Cluster 0:
+  - Kích thước: 1084
+  - Rating trung bình: 4.439
+  - Sentiment trung bình: 0.474
+  - Nhãn tính nhất quán chủ đạo: Nhất quán tích cực
+
+Cluster 1:
+  - Kích thước: 655
+  - Rating trung bình: 2.340
+  - Sentiment trung bình: -0.215
+  - Nhãn tính nhất quán chủ đạo: Nhất quán tiêu cực
+
+Cluster 2:
+  - Kích thước: 84
+  - Rating trung bình: 4.381
+  - Sentiment trung bình: 0.422
+  - Nhãn tính nhất quán chủ đạo: Nhất quán tích cực
+
+Cluster 3:
+  - Kích thước: 112
+  - Rating trung bình: 4.196
+  - Sentiment trung bình: 0.415
+  - Nhãn tính nhất quán chủ đạo: Nhất quán tích cực
+
+Phân bố nhãn tính nhất quán toàn bộ:
+  Nhất quán tích cực: 1076 (55.61%)
+  Không rõ: 339 (17.52%)
+  Nhất quán tiêu cực: 291 (15.04%)
+  Mâu thuẫn: 229 (11.83%)
+
+----------------------------------------------------------------------
+
+--- MÔ HÌNH: GMM ---
+Tổng số mẫu: 1935
+Số cluster: 4
+
+Cluster 0:
+  - Kích thước: 207
+  - Rating trung bình: 2.855
+  - Sentiment trung bình: -0.073
+  - Nhãn tính nhất quán chủ đạo: Nhất quán tiêu cực
+
+Cluster 1:
+  - Kích thước: 1315
+  - Rating trung bình: 4.116
+  - Sentiment trung bình: 0.357
+  - Nhãn tính nhất quán chủ đạo: Nhất quán tích cực
+
+Cluster 2:
+  - Kích thước: 172
+  - Rating trung bình: 2.070
+  - Sentiment trung bình: -0.193
+  - Nhãn tính nhất quán chủ đạo: Nhất quán tiêu cực
+
+Cluster 3:
+  - Kích thước: 241
+  - Rating trung bình: 3.419
+  - Sentiment trung bình: 0.141
+  - Nhãn tính nhất quán chủ đạo: Nhất quán tích cực
+
+Phân bố nhãn tính nhất quán toàn bộ:
+  Nhất quán tích cực: 1076 (55.61%)
+  Không rõ: 339 (17.52%)
+  Nhất quán tiêu cực: 291 (15.04%)
+  Mâu thuẫn: 229 (11.83%)
+
+----------------------------------------------------------------------
+

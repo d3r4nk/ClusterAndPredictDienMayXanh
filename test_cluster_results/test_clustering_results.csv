@@ -1,0 +1,946 @@
+Index,Comment,Rating,Author,Shop,Time,cluster,sentiment_score,consistency_label,cluster_description
+156,mới sd đã tróc sơn rỉ sét,2,Nguyễn Ngọc Tuyết Trinh,ĐMX,7,0,0.0,Không rõ,"Hài lòng - Rating cao, sentiment tích cực"
+768,đổ đầy nước không thấy bơm nước lên hay tỏa nước,2,NGUYEN THI THUY DUNG,ĐMX,21,0,0.6,Mâu thuẫn,"Hài lòng - Rating cao, sentiment tích cực"
+793,không thấy bơm nước lên,2,La Văn Thùy,ĐMX,7,0,0.0,Không rõ,"Hài lòng - Rating cao, sentiment tích cực"
+823,trả hàng,2,Hiền,ĐMX,7,0,0.0,Không rõ,"Hài lòng - Rating cao, sentiment tích cực"
+72,tạm ổn,3,Dương Thị Hồng Tiên,ĐMX,1095,0,0.6,Mâu thuẫn,"Hài lòng - Rating cao, sentiment tích cực"
+93,lửa yếu,3,Trần Thuý Chi,ĐMX,90,0,-0.6,Mâu thuẫn,"Hài lòng - Rating cao, sentiment tích cực"
+126,tam được,3,Anh Cường,TGDĐ,7,0,0.0,Không rõ,"Hài lòng - Rating cao, sentiment tích cực"
+167,ổn,3,Thu Thảo,ĐMX,7,0,0.6,Mâu thuẫn,"Hài lòng - Rating cao, sentiment tích cực"
+189,mới xài chưa thấy bất ổn,3,Chị Quỳnh,ĐMX,7,0,0.6,Mâu thuẫn,"Hài lòng - Rating cao, sentiment tích cực"
+206,hh,3,Vinh,ĐMX,1095,0,0.0,Không rõ,"Hài lòng - Rating cao, sentiment tích cực"
+305,p,3,Lê Hữu Tài,ĐMX,7,0,0.0,Không rõ,"Hài lòng - Rating cao, sentiment tích cực"
+306,1 bếp bật ga không,3,Phạm Tố Như,ĐMX,7,0,0.0,Không rõ,"Hài lòng - Rating cao, sentiment tích cực"
+322,sản phẩm dẹp lửa nhỏ nấu lâu,3,Dương Thị Hằng,ĐMX,7,0,0.0,Không rõ,"Hài lòng - Rating cao, sentiment tích cực"
+323,bình thường,3,Quốc Trung,ĐMX,7,0,0.0,Không rõ,"Hài lòng - Rating cao, sentiment tích cực"
+383,tạm ổn,3,An,ĐMX,30,0,0.6,Mâu thuẫn,"Hài lòng - Rating cao, sentiment tích cực"
+413,bếp dùng được nhân viên phục vụ nhiệt tình,3,Vũ Thị Dịu,ĐMX,7,0,0.0,Không rõ,"Hài lòng - Rating cao, sentiment tích cực"
+415,"bếp phải vặn cứng,",3,Phan Thị Trúc Ly,ĐMX,7,0,0.0,Không rõ,"Hài lòng - Rating cao, sentiment tích cực"
+509,"bếp đẹp , lửa xanh , mới dùng được khoảng 2 tháng 1 không đánh được lửa",3,Chị Thu,ĐMX,60,0,0.6,Mâu thuẫn,"Hài lòng - Rating cao, sentiment tích cực"
+522,"sản phẩm bền đẹp, đánh lửa tốt, nhu cầu mua thêm bếp mới tin dùng sản phẩm",3,Huy,ĐMX,21,0,0.6,Mâu thuẫn,"Hài lòng - Rating cao, sentiment tích cực"
+653,sản phẩm bếp ga tốt ! đầu đánh lửa ổn ! nói chung hài lòng sản phẩm,3,Thầy Pháp,ĐMX,90,0,0.6,Mâu thuẫn,"Hài lòng - Rating cao, sentiment tích cực"
+720,"bếp gas dáng đẹp, gas tuy nhiên không dây gas các bếp gas khác",3,Bùi Thị Hoàn,ĐMX,21,0,0.6,Mâu thuẫn,"Hài lòng - Rating cao, sentiment tích cực"
+752,xài tạm ổn,3,Hồ Quang Tiến,ĐMX,30,0,0.6,Mâu thuẫn,"Hài lòng - Rating cao, sentiment tích cực"
+795,tam ổn,3,Tiên,ĐMX,7,0,0.6,Mâu thuẫn,"Hài lòng - Rating cao, sentiment tích cực"
+802,"ổn, ngồi gần mới mát được",3,La Dũng,ĐMX,7,0,0.6,Mâu thuẫn,"Hài lòng - Rating cao, sentiment tích cực"
+822,ổn,3,Hồ Thanh Phục,ĐMX,7,0,0.6,Mâu thuẫn,"Hài lòng - Rating cao, sentiment tích cực"
+848,mua về mát bữa nay nó kêu,3,Trân,ĐMX,7,0,0.0,Không rõ,"Hài lòng - Rating cao, sentiment tích cực"
+907,máy ồn tạm được,3,Anh Duy,ĐMX,14,0,-0.6,Mâu thuẫn,"Hài lòng - Rating cao, sentiment tích cực"
+932,tạm không mát lắm,3,PHAN HỒNG NHIỄM,ĐMX,7,0,-0.6,Mâu thuẫn,"Hài lòng - Rating cao, sentiment tích cực"
+933,tạm,3,Chú Nguyên,ĐMX,7,0,0.0,Không rõ,"Hài lòng - Rating cao, sentiment tích cực"
+3,dùng ổn,4,Trần Văn Toàn,ĐMX,90,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+6,sản phẩm ổn,4,Anh Thanh,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+16,"chắc chắn, đẹp, lửa to, xanh, điểm trừ duy nhất nút bậc cứng",4,Chị Thanh,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+19,bếp dùng oke,4,Hoàng Thị Liên,ĐMX,7,0,0.0,Không rõ,"Hài lòng - Rating cao, sentiment tích cực"
+20,"bếp êm,bât lửa nhạy cháy lửa",4,Trương Đặng Tthúy Hằng,ĐMX,30,0,0.0,Không rõ,"Hài lòng - Rating cao, sentiment tích cực"
+30,tốt,4,Chị Duyên,ĐMX,28,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+39,sản phẩm sd ổn,4,Hoàng Bá Mạnh,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+44,xài ổn,4,HỒ THỊ HUỆ,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+45,"bề mặt kính dễ lau chùi, lửa tốt",4,Dung,ĐMX,21,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+48,ổn,4,Nguyễn Mạnh Hùng,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+51,ổn,4,Lê Đức Quý,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+56,dùng ổn,4,Lệ,ĐMX,21,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+67,hài lòng,4,Phạm Văn Đức,ĐMX,7,0,0.0,Không rõ,"Hài lòng - Rating cao, sentiment tích cực"
+75,tốt,4,Nguyen Thi My Linh,ĐMX,60,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+76,tốt,4,TRẦN TRỌNG PHÚ,ĐMX,30,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+84,oki,4,VŨ THỊ THÚY HỒNG,ĐMX,7,0,0.0,Không rõ,"Hài lòng - Rating cao, sentiment tích cực"
+92,bếp gas xài ổn,4,Trần Thị Vinh,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+95,ổn mn,4,Nguyễn Nhật Trung,TGDĐ,30,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+98,ổn,4,Trương Thanh Phong,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+99,tốt,4,Chị Tho,ĐMX,1095,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+102,tạm ổn lửa vàng chứ không xanh,4,Võ Hồng Trọng Hiếu,ĐMX,30,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+111,bếp nấu tự tắt lửa không,4,Chị Thắm,ĐMX,7,0,0.0,Không rõ,"Hài lòng - Rating cao, sentiment tích cực"
+116,sản phẩm tốt phù hợp túi tiền,4,Anh Thái,ĐMX,14,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+121,tặng kèm dây dẩn không shop,4,Lê Thanh Nhã,ĐMX,1,0,0.0,Không rõ,"Hài lòng - Rating cao, sentiment tích cực"
+123,rảnh kiềng bếp không được sau lắm làm kiềng bếp chạy vòng tròn nguy hiểm nấu,4,Thành,ĐMX,7,0,0.0,Không rõ,"Hài lòng - Rating cao, sentiment tích cực"
+129,dung được ổn,4,BÙI VĂN TOÀN,TGDĐ,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+133,tốt,4,Lê Thái Hà,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+141,ổn,4,Anh Trọng,TGDĐ,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+161,"giao hàng nhanh, nhân viên nhiệt tình",4,Nguyễn Thu Hường,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+163,san pham tốt,4,PHẠM THỊ KIM THOA,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+178,bếp sai ray ổn lửa xanh không hoi mui ga,4,Trần Thị Kim Linh,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+180,giao hàng nhanh sản phẩm tốt,4,Hoàng Thị Ánh Nguyệt,ĐMX,14,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+181,ổn,4,Đỗ Thị Thúy Loan,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+182,tốt,4,Chị Nhung,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+185,sản phẩm oke,4,Hằng,ĐMX,7,0,0.0,Không rõ,"Hài lòng - Rating cao, sentiment tích cực"
+188,ổn,4,Cường,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+194,sản phẩm tốt,4,Bình,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+196,không ý kiến,4,Anh Quân,ĐMX,7,0,0.0,Không rõ,"Hài lòng - Rating cao, sentiment tích cực"
+200,ổn,4,Anh Trung,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+205,tốt,4,Hoàng Linh,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+207,"sản phẩm tốt , nhân viên nhiệt tình",4,Chị Khách,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+209,"hàng đúng mẫu mã giao hàng nhiệt tình, nhanh chóng ủng hộ tiếp",4,Nguyễn Thị Linh,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+214,bếp dùng tốt,4,Lê Bá Cẩn,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+215,ổn,4,Nguyễn Thị Mỹ Linh,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+216,được,4,Nguyễn Văn Tuân,ĐMX,7,0,0.0,Không rõ,"Hài lòng - Rating cao, sentiment tích cực"
+217,sản phẩm tốt,4,Võ Thị Mỹ Kim,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+218,sản phẩm xài tốt,4,Lê Thành Biên,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+227,ổn,4,Nông Đình Kiệm,ĐMX,90,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+229,ổn,4,Trương Dương,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+238,tốt,4,Anh Nguyen,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+240,sản phẩm ổn đáng đồng tiền,4,Tăng Văn Sơn,ĐMX,1095,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+241,"sản phẩm tốt ,xài ổn",4,Nguyễn Thị Bảo Trâm,ĐMX,14,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+248,xài tốt mẫu mã đẹp,4,Tâm,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+263,ổn su dung tốt pp nhan vien nhiet tinh de thuong,4,Thái Lam,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+266,"ổn, chăm sóc khách hàng chu đáo",4,Tran Huu Loi,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+277,ổn,4,Thi,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+282,tốt,4,Nguyễn Huy Vũ,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+285,ổn,4,Nguyễn Xuân Tùng,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+286,bếp ga đánh lửa tốt dùng ổn,4,Chị Quỳnh,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+293,hàng tốt,4,Thêm,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+301,tốt,4,Thảo,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+303,ổn,4,Lê Thị Tuyết Nhung,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+307,sản phẩm ổn,4,Ngọc Trâm,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+312,sản phẩm đạt,4,Anh Phong,ĐMX,7,0,0.0,Không rõ,"Hài lòng - Rating cao, sentiment tích cực"
+318,tạm thời dùng ổn,4,Nguyễn Thị Hoài Hương,ĐMX,14,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+319,mẫu mã đẹp lửa nhỏ nấu khá lâu,4,Nguyễn Thị Mụi,ĐMX,120,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+320,hài lòng,4,Huỳnh Thị Duân Hoa,ĐMX,7,0,0.0,Không rõ,"Hài lòng - Rating cao, sentiment tích cực"
+327,okikik,4,Anh Tình,ĐMX,14,0,0.0,Không rõ,"Hài lòng - Rating cao, sentiment tích cực"
+328,"chất lượng tốt,giao hàng nhanh,vui vẻ,chi đáo",4,Trương Lập Tiến,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+330,bếp xài ổn,4,Nguyễn Hiếu Thuận,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+334,ổn,4,Sang,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+344,ổn,4,Võ Thanh Tuấn,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+346,xài ổn,4,My Nhân,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+353,nhân viên tư vấn bán hàng tốt,4,Trần Thái Tài,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+356,bếp qua sd bếp mới ổn tin tưởng điện máy xanh,4,Minh,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+359,giao hàng lắp đặt nhanh bếp dùng tốt ủng hộ lần sau,4,Trần Thị Hợp,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+372,dùng ổn,4,Nguyễn Thị Huế,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+381,ổn,4,Ngô Thị Mỹ Loan,ĐMX,30,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+387,"bếp ga đẹp lừa xanh,mình ưng",4,Chị Trang,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+389,bếp mới thấy dùng tốt chờ thêm thời gian xem đã tạm chấm 4 hiii,4,Anh Giang,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+390,giao hàng nhanh,4,Bùi Thị Phương Thảo,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+396,tốt,4,Lê Văn Tiến,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+400,hàng ổn,4,VÕ THỊ MINH THU,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+405,tốt,4,Trần Văn Đường,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+406,sản phẩm tốt dùng ổn,4,Phạm Đình Ngọ,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+407,sản phẩm mới dùng ! thấy vẻ tốt,4,Đặng Quốc Thiện,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+410,ổn,4,Lê Văn Tân CHUNG,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+416,"sản phẩm dùng ổn , giao hàng nhanh",4,Trần Thị Thu Hảo,ĐMX,330,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+432,dùng tốt!!,4,Ngô Khắc Đệ,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+441,"hình thức bếp đẹp, đã dùng được hơn 10 ngày, khá ổn mua hàng online, nhanh chóng, thuận tiện giao hàng đúng hẹn, lắp đặt nhanh chóng hài lòng!",4,Nguyễn Ngọc Đài,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+490,"thiết kế đơn giản bền & đẹp bếp đôi tiện lợi việc nấu nướng bề mặt bóng, dễ lau chùi",4,ĐINH MINH NAM,ĐMX,1,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+519,"sản phẩm chất lượng , nhân viên nhiệt tình vui vẻ , giao hàng nhanh chóng , nói chung hài lòng về điện máy xanh",4,Phong,ĐMX,120,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+537,"sản phẩm mới nhận nhìn đẹp, về chất lượng 1 thời gian sau phản hồi",4,Trần Duy Hòa,ĐMX,1,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+543,"đã mua hàng, sản phẩm nhỏ, đẹp, vừa bếp nhà mình, nhân viên phục vụ nhiệt tình, quay điện máy xanh mau hàng",4,Nguyễn Hiếu Sơn,ĐMX,300,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+544,mua bếp được 9 tháng tiện lợi dễ lau chùi nấu nhanh không đến dây nói nói chung ổn,4,Bao Tran,ĐMX,270,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+603,"bếp gas sunhouse shb 201mt nấu tốt,, gas đều, tiết kiệm, dễ vệ sinh mặt kính",4,Trần Quốc Đạt,ĐMX,60,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+604,"rất tốt thấy gas cháy xanh và lửa đều nhân viên phục vụ nhiệt tình,trời mưa còn che dù mình nữa ổn",4,Vũ Văn Thiệp,ĐMX,1,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+668,"bếp dùng sướng bật nhẹ, dùng lợi gas nhanh sôi, mọi người tin tưởng dùng bếp",4,Dangthibe,ĐMX,180,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+675,"mua mấy tháng dùng ổn lắm mặt kính sạch dễ lau, đánh lửa nhạy",4,Lương Thanh Long,ĐMX,180,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+680,"bếp gas thiết kế đẹp, nhìn sang trọng, dễ vệ sinh, thích sản phẩm này, dùng ít hao gas nhân viên giao hàng nhanh",4,Trần Thị Mỹ Duyên,ĐMX,5,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+688,"sản phẩm nhà đã dùng được thời gian lâu, dùng tốt thiết kế đẹp, mặt bếp dễ vệ sinh",4,Lâm Vũ An,ĐMX,180,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+696,bếp dùng ổn mặt kính dễ lau chùi dọn dẹp bếp đỡ tốn ga nhiều nc ưng,4,Phạm Ánh,ĐMX,120,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+706,"bếp được thiết kế khá bắt mắt, mặt bếp được làm bằng kính rễ dàng vệ sinh, đánh lửa tốt lửa xanh,",4,HOÀNG THỊ THÚY,ĐMX,21,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+721,"thiết kế gọn,tiện lợi mặt kính rễ vệ sinh,tính năng ưu việt,sản phẩm phù hợp người tiêu dùng",4,Anh Sơn,ĐMX,21,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+723,"tiết kiệm gas, mặt bếp bằng kính cường lực dể vệ sinh, thiết kế đẹp, sang trọng",4,Ái,ĐMX,120,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+731,hỗ trợ quạt không bơm nước,4,Nguyễn Đức Trung,ĐMX,60,0,0.0,Không rõ,"Hài lòng - Rating cao, sentiment tích cực"
+745,quạt chạy êm gió mát,4,Trang Thanh Vũ,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+749,quạt tốt ổn,4,Võ Thị Kiều Oanh,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+755,ổn,4,Tăng Thế Toàn,ĐMX,21,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+769,phòng cá nhân nhỏ nhỏ dùng được quạt chạy êm ngủ tốt nước bơm không ngắt,4,Anh,ĐMX,14,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+775,2 cục đá khô tủ đá mãi không cứng v,4,Bảo Ngọc,ĐMX,1,0,0.0,Không rõ,"Hài lòng - Rating cao, sentiment tích cực"
+784,tạm ổn,4,Hoàng Huấn,ĐMX,14,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+785,quạt chạy êm không nge ồn,4,Chị Hằng,ĐMX,21,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+790,tạm ổn,4,Trần Thị Mỹ Duyên,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+798,tốt,4,Nguyễn Văn Hoài,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+805,dùng ổn,4,Võ Trọng Hoàng,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+807,yếu 1 chút,4,Nam,ĐMX,7,0,-0.6,Mâu thuẫn,"Hài lòng - Rating cao, sentiment tích cực"
+828,hàng xài ổn,4,Thái Văn Miên,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+841,hài lòng,4,Đạt,ĐMX,7,0,0.0,Không rõ,"Hài lòng - Rating cao, sentiment tích cực"
+845,quạt êm,4,Nguyễn Hòa,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+846,hiện dùng tốt,4,Lâm,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+857,xài tốt hiện máy chạy êm nói chung ổn,4,Kín,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+860,dùng ổn,4,Nguyễn Thái Bình,ĐMX,30,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+861,"quạt mát, gió mạnh tuy nhiên bánh xe kém, không xoay không di chuyển được quạt",4,Chị Trần Tuyết Vân,ĐMX,30,0,0.19999999999999998,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+868,"quạt dùng tốt lắm, mn mua",4,Ngọc Diễm,ĐMX,90,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+882,good,4,Hải,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+885,ổn,4,Nguyễn Phát Đạt,ĐMX,60,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+892,"tốt bổ , rẻ",4,PHAN LÊ HUY,ĐMX,21,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+894,"mẫu mã đẹp, làm mát nhanh chóng, ít ồn",4,Võ Thị Phương Thảo,ĐMX,7,0,0.3,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+895,máy êm mạnh,4,Le Van Trung,ĐMX,30,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+900,sản phẩm tốt êm,4,Chị Gấm,ĐMX,30,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+903,được,4,Nguyễn Tuấn Huy,ĐMX,7,0,0.0,Không rõ,"Hài lòng - Rating cao, sentiment tích cực"
+911,"uh trước mắt c thấy tốt r á, mới xài tg xem hi",4,Hạ Thục Huyền,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+914,đổ đầy nước chạy được từ 12h trưa đến 5h6h chiều gần,4,Nguyễn Mỹ Dung,ĐMX,7,0,0.0,Không rõ,"Hài lòng - Rating cao, sentiment tích cực"
+918,sản phẩm tốt,4,SƯƠNG,ĐMX,14,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+928,"cảm ơn điện máy xanh, máy chạy tốt",4,Nguyễn Phát Hưng,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+929,tốt bo rẻ,4,Anh Lộc,ĐMX,14,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+931,ổn,4,Ha Huy Tu,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+935,sản phẩm dùng ổn đo voi gia tiền,4,Phan Thành Nam,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+936,ổn,4,Văn Đình Chinh,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+940,tốt,4,Nguyễn Phước Bảo Tú,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+942,xài mát,4,Vũ Quốc Hùng,ĐMX,14,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+943,tốt mất nước nhanh,4,Thảo,ĐMX,7,0,0.19999999999999998,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+4,tuyệt vời,5,Lê Văn Vẽ Em,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+5,hài lòng,5,Phạm Anh Thuyên,ĐMX,28,0,0.0,Không rõ,"Hài lòng - Rating cao, sentiment tích cực"
+9,sản phẩm oke hình ảnh mang tính chất tham khảo do quên chụp,5,Lê Hà Anh Duy,ĐMX,7,0,0.0,Không rõ,"Hài lòng - Rating cao, sentiment tích cực"
+14,tốt đẹp,5,Le Khoa Vu,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+15,sd tốt,5,Huỳnh Au,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+25,tốt,5,Trần Quang Phú Tiên,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+26,ổn,5,Huỳnh Thị Hà,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+28,ổn good,5,NGUYÊN ĐỨC TÀI,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+29,êm,5,Phi Hùng,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+32,ổn,5,Huy,ĐMX,30,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+33,"bếp đẹp , dễ lau chùi , nấu ăn tốt",5,Lâm Hùng Sơn,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+35,tốt,5,Anh Ý,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+36,mẫu mã đẹp chất lượng tốt,5,Trần Thụy Minh Hạnh,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+37,tốt,5,Nguyễn Thị Thu Cúc,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+38,xài ổn,5,Vy,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+41,tốt,5,Phan Hoai Thương,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+43,ổn,5,Nguyễn Năng Tiến,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+47,ổn,5,Châu Ra,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+49,tốt,5,Hoàng Sang,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+50,"sản phẩm ổn, phù hợp nhu cầu",5,Hoai Tam,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+54,xài ổn,5,Hiền,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+55,đẹp rẻ,5,Đỗ Ngọc Quí,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+58,oke,5,Mao,ĐMX,14,0,0.0,Không rõ,"Hài lòng - Rating cao, sentiment tích cực"
+60,tốt,5,Đỗ Thị Mỹ Hiếu,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+62,tốt xai ổn lam nhan vien giao hang nhiet tinh,5,Tung,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+63,tốt,5,Văn Ngọc Tân,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+64,san pham dung tốt moi nguoi len mua,5,Ph Van Trong,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+65,tốt,5,Phạm Trần Mỹ Duyên,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+70,dùng được,5,Đinh Quang Hưng,ĐMX,90,0,0.0,Không rõ,"Hài lòng - Rating cao, sentiment tích cực"
+73,rât tốt,5,Do Nam,ĐMX,60,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+74,tốt,5,Anh Toàn,ĐMX,30,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+77,hài lòng,5,Anh Khang,ĐMX,60,0,0.0,Không rõ,"Hài lòng - Rating cao, sentiment tích cực"
+78,"sản phẩm đẹp,xài ổn",5,Trần Quốc Thắng,ĐMX,730,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+79,tuyệt vời,5,Pham Van Su,ĐMX,14,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+80,xài tốt lắm,5,Chị Liên,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+81,tốt nhân viên nhiệt tình,5,Chị Diễm,ĐMX,14,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+82,hài lòng,5,Huyền,ĐMX,60,0,0.0,Không rõ,"Hài lòng - Rating cao, sentiment tích cực"
+83,bếp ổn không tiết kiệm gas quảng cáo,5,Trần Hoàng Phong,ĐMX,21,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+85,"tốt, tiếp tục mua hàng công ty",5,Linh,ĐMX,730,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+89,đánh lửa nhạy ga điều,5,Nguyễn Anh Hồng,ĐMX,7,0,0.0,Không rõ,"Hài lòng - Rating cao, sentiment tích cực"
+90,tốt,5,Nhung,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+94,ổn,5,Phạm Hồng Tới,ĐMX,60,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+96,tốt,5,Đào Trường Đảng,ĐMX,30,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+97,ổn,5,Nguyễn Văn Hiều,TGDĐ,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+100,tốt nè,5,Chị Tho,TGDĐ,1095,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+101,san pham tốt,5,Phan Hoàng Quảnh,TGDĐ,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+103,ổn,5,Thanh,TGDĐ,21,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+104,bếp ga đôi xài tốt lắm cảm ơn nhiều,5,Lê Thị Hồng Vị,TGDĐ,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+106,tốt,5,Nguyễn Minh Tiển,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+107,tốt,5,Vũ Hoàng Thanh,TGDĐ,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+108,rẻ chất lượng tốt e đấy gđ nhỏ,5,Nông Bảo Khanh,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+110,bếp xài tốt hàng đẹp,5,Anh Nghĩa,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+112,oke bếp bật cháy bật lửa,5,Trần Công Toàn,ĐMX,60,0,-0.6,Mâu thuẫn,"Hài lòng - Rating cao, sentiment tích cực"
+113,xài ổn áp,5,Nguyễn Thị Thu Quyền,ĐMX,28,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+114,dùng ổn,5,Anh Đức,ĐMX,60,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+117,bếp xài ổn nhân viên giao hàng tuyệt,5,Nguyễn Anh Ngọc,TGDĐ,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+118,dùng ổn giới thiệu bè ủng hộ,5,Phạm Hùng Tiến,ĐMX,730,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+120,xai la ổn,5,Truong Thi My Loan,TGDĐ,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+124,tốt,5,Khánh,ĐMX,30,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+125,hài lòng xài thích,5,Huyền,TGDĐ,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+127,tốt,5,Trần Thị Nga,ĐMX,21,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+128,tốt,5,Vy,TGDĐ,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+130,dùng rât tốt,5,Lý Bình Nguyên,TGDĐ,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+131,ổn hàng chất lượng ủng hộ lần sau,5,LÊ ĐẶNG HOÀNG GIANG,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+132,10,5,Phạm Hồng Tới,TGDĐ,7,0,0.0,Không rõ,"Hài lòng - Rating cao, sentiment tích cực"
+135,tốt,5,Sơn,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+136,hài lòng,5,Thúy Hằng,TGDĐ,7,0,0.0,Không rõ,"Hài lòng - Rating cao, sentiment tích cực"
+137,hài lòng,5,Anh Trí,ĐMX,60,0,0.0,Không rõ,"Hài lòng - Rating cao, sentiment tích cực"
+138,sản phẩm tốt,5,Hồ Đinh Chi,TGDĐ,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+140,lên lửa xanh ổn lắm,5,Huy,TGDĐ,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+142,tạm ổn,5,Anh Thành,TGDĐ,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+143,bếp xài tốt,5,Khánh,TGDĐ,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+144,sản phẩm hài lòng nhân viên giao hàng lịch sự,5,Nguyễn Thị Chăm,ĐMX,7,0,0.0,Không rõ,"Hài lòng - Rating cao, sentiment tích cực"
+145,ổn,5,Thu,TGDĐ,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+146,ổn,5,Thảo,TGDĐ,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+147,tốt,5,Phạm Minh Tâm,TGDĐ,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+149,bếp đẹp dùng tốt,5,Nguyễn Thị Thanh Hằng,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+151,tốt,5,Nguyễn Thị Tiểu Phụng,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+154,bếp đẹp,5,Lê Thị Anh Thy,ĐMX,14,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+158,tốt a,5,Khánh Liên,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+159,tốt,5,Quân,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+160,tốt,5,Nguyễn Hoàng Khâm,ĐMX,730,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+162,sản phẩm dùng tốt,5,Đỗ Văn Tuyên,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+164,tốt,5,LÊ QUỐC KHẢI,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+165,mh sai rat tốt lua xanh rat tiet kiem ga,5,Duyên Nguyễn,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+166,dùng tốt,5,Lê Duy Anh,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+168,"thích, hàng đẹp, dùng tốt",5,Liễu,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+170,tốt,5,Bạn Cầm Thị Lợi,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+172,hài lòng,5,Nam,ĐMX,7,0,0.0,Không rõ,"Hài lòng - Rating cao, sentiment tích cực"
+173,sản phẩm tốt,5,Thắm,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+174,hàng dùng ổn,5,Nguyễn Ly,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+175,tốt,5,Phạm Thị Quỳnh Trâm,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+176,rat tốt,5,Nguyen Minh Chí,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+177,bếp sd tốt,5,NGUYỄN THỊ THU THẢO,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+179,giao hàng nhanh nhân viên phục vụ nhiệt tình,5,Ngọc Bơ,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+184,good,5,Nguyễn Thị Cẩm Tiên,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+190,m thấy hàng tốt,5,Như,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+191,tốt,5,Cao Đăng Hải,ĐMX,365,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+197,sản phẩm đẹp chất lượng thấy ổn,5,Nguyen Thi Lan,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+199,hải lòng sản phẩm,5,Vì Thị Păn,ĐMX,7,0,0.0,Không rõ,"Hài lòng - Rating cao, sentiment tích cực"
+201,ổn,5,Phan Thị Thuỳ Trang,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+202,tốt,5,Phạm Thuỳ Dung,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+203,tốt,5,Bình,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+204,dùng lâu mới biết được nhân viên giao hàng nhiệt tình,5,Cao Văn Kiên,ĐMX,7,0,0.0,Không rõ,"Hài lòng - Rating cao, sentiment tích cực"
+208,ổn,5,Tiến,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+210,hài lòng,5,Nguyễn Thị Thanh Thiện,ĐMX,7,0,0.0,Không rõ,"Hài lòng - Rating cao, sentiment tích cực"
+212,xài ổn,5,Kiệt,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+219,tốt,5,Tuấn,ĐMX,365,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+222,"sản phẩm tốt, rẻ xài ung",5,Trang,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+225,nhanh chóng lễ phép,5,Anh Việt,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+226,tốt nhân viên hỗ trợ vui vẻ nhiệt tình,5,Lê Thị Trúc Trâm,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+228,nhân viên nhiệt tình,5,A Phi,ĐMX,7,0,0.0,Không rõ,"Hài lòng - Rating cao, sentiment tích cực"
+230,ổn xài tốt,5,Trần Văn Hào,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+231,tốt,5,Phụng,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+232,bếp vừa túi tiền dáng đẹp nhân viên nhiệt tình,5,Lê Hoài Thanh,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+233,hàng ổn đẹp,5,Tý,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+234,nhân viên thân thiện nhân viên nữ xinh,5,Dương Văn Pháp,ĐMX,365,0,0.0,Không rõ,"Hài lòng - Rating cao, sentiment tích cực"
+236,"san phẩm tốt ,, hợp túi tiên",5,Ngô Văn Đạt,ĐMX,90,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+237,bếp tốt,5,Anh Tuấn,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+239,ổn,5,Nguyễn Trần Phương Uyên,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+242,tốt,5,Lê Minh Phú,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+243,ổn,5,Trần Phước Lộc,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+244,ổn,5,LÊ THỊ HẬU,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+245,ổn giao hàng nhanh,5,Tráng,ĐMX,14,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+246,bếp tốt,5,Như,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+247,ổn,5,Chị Phượng,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+250,"mẫu mã đẹp , mặt kính sạch",5,Trần Thị Ngọc Huyền,ĐMX,150,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+252,ổn,5,A Hoàng,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+253,sản phẩm tốt hài lòng,5,Trần Ngọc Nga,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+254,hài lòng về sản phẩm dịch vụ điện máy xanh,5,Lê Thị Mến,ĐMX,7,0,0.0,Không rõ,"Hài lòng - Rating cao, sentiment tích cực"
+255,sản phẩm tốt,5,Cúc,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+257,ổn,5,Võ Thị Trà My,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+258,ổn tốt,5,Nguyễn Phú Thoại,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+259,tốt,5,LE QUOI,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+260,ổn,5,Trần Văn Hiếu,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+262,sản phẩm tốt,5,Trung,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+264,ổn tốt bổ rẻ,5,Nguyễn Văn Ngọ,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+267,tốt,5,Chú Việt,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+268,ổn,5,Triệu Hoàng Giang,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+270,bep ổn lam,5,Vi Thị Ngọc,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+271,ổn tốt,5,Nguyễn Văn Tuấn,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+272,like,5,Công,ĐMX,7,0,0.0,Không rõ,"Hài lòng - Rating cao, sentiment tích cực"
+274,sản phẩm tốt,5,Phạm Đình Sơn,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+275,sản phẩm tốt,5,CÔNG TY TNHH TM DV VỆ SINH SAO VIỆT,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+283,sản phẩm tốt,5,Anh Trường,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+284,tốt,5,Nguyễn Trọng Tín,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+287,ổn,5,A Chính,ĐMX,1095,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+288,ổn,5,Hào Quản,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+289,nhân viên giao hàng thân thiện,5,Lê Văn Cường,ĐMX,7,0,0.0,Không rõ,"Hài lòng - Rating cao, sentiment tích cực"
+290,tốt,5,Anh Nguyễn Hoàng Long,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+292,xài tốt vừa túi tiền ngoại hình đẹp,5,NGUYEN THANH PHUC,ĐMX,365,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+294,goog,5,NGUYỄN VĂN TRẬN,ĐMX,7,0,0.0,Không rõ,"Hài lòng - Rating cao, sentiment tích cực"
+297,"bếp đẹp, tốt, nhân viên phục vụ tận tình",5,Ngô Thị Tố Oanh,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+298,hiện hoạt động tốt,5,Nguyễn Văn Anh,ĐMX,21,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+299,"sản phẩm tốt , rất hài lòng",5,Chị Mai,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+300,tốt,5,Duong Thi Du Huynh,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+311,good,5,Nguyễn Thị Diễm Chi,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+313,tốt,5,Nguyễn Đức Cường,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+314,sản phẩm tốt đáng mua,5,Nguyễn Văn Hoan,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+315,tốt,5,Chị Trang,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+316,hàng dùng ổn,5,Trần Tấn Lộc,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+326,ổn,5,Nguyễn Phương Chấn,ĐMX,14,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+331,chất lượng,5,Hiển,ĐMX,1095,0,0.0,Không rõ,"Hài lòng - Rating cao, sentiment tích cực"
+332,sản phẩm tốt,5,Chị Vân,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+333,tốt,5,Huấn,ĐMX,210,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+336,sản phẩm tốt,5,Tứ,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+338,bếp xài tốt,5,Võ Huỳnh Phương Quyên,ĐMX,30,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+339,tốt,5,Danh Dạn,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+340,dùng thấy oke,5,Chị Thảo,ĐMX,7,0,0.0,Không rõ,"Hài lòng - Rating cao, sentiment tích cực"
+342,mới mua xài ổn giới thiệu bè,5,Thu,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+343,tốt,5,Nguyễn Văn Hải,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+347,dùng ổn,5,Anh Khánh,ĐMX,90,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+349,ổn lắm,5,Nguyễn Thị Cẩm Tiên,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+354,ổn,5,My,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+355,"sản phẩm ổn tốt lần sau mua j ủng hộ điẹn máy xanh ,cách phục vụ tốt nhất 10đỉ",5,Trần Thị Xuân,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+357,sản phẩm tốt đúng miêu tả,5,Nguyễn Văn Điền,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+360,tốt,5,Baophuc,ĐMX,210,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+362,xài tốt ạk,5,Chị Định,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+364,sản phẩm tốt,5,Nguyễn Quốc Thiên,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+365,hàng dùng ổn,5,Phạm Thanh Bình,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+366,"tốt, đẹp, rẽ",5,CÔNG TY TNHH XÂY DỰNG VÀ THƯƠNG MẠI AN PHÚC THỊNH,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+368,tốt,5,Nga,ĐMX,730,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+369,ổn tốt,5,Cường,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+370,ổn,5,Minh,ĐMX,90,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+373,sản phẩm đẹp,5,Vương Vương,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+376,chat luong tốt,5,NGUYỄN THỊ YẾN THU,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+377,sản phẩm ổn,5,Thanh Lan,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+378,sản phẩm khá oke,5,ĐỖ HỮU TRỌNG,ĐMX,7,0,0.0,Không rõ,"Hài lòng - Rating cao, sentiment tích cực"
+380,"sản phẩm tốt , nhạy , lửa đều,giao hàng nhanh, nhân viên thân thiện, cảm ơn shop",5,Trần Minh Ngọc,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+382,tốt wa roi,5,LÊ PHƯỚC HIỆN,ĐMX,30,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+384,ổn định,5,A Quyết,ĐMX,30,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+385,bếp tốt nấu nhanh giao hàng nhanh tận tình,5,Chị Nhu,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+386,nhân viên nhiệt tình bếp nấu thích đẹp,5,Nguyễn Đình Huy,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+393,hàng tốt,5,Nguyễn Thị Thanh Hồng,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+395,hài lòng,5,Nguyễn Văn An,ĐMX,7,0,0.0,Không rõ,"Hài lòng - Rating cao, sentiment tích cực"
+398,bếp đẹp mặt kính dễ vệ sinh lửa nhân viên giao hàng nhanh nhẹn nhiệt tình,5,Hoàng Hương Hiệp,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+399,tốt,5,Vương,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+401,sản phẩm đẹp chất lượng phục vụ tốt,5,Phan Thị Ngọc Điệp,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+402,nv phục vụ tốt sản phẩm vừa tối tiền,5,NGUYỄN NGỌC TRÂN,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+403,xài vài ngày ổn,5,NGUYEN THANH PHONG,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+404,bếp dùng 2 tháng ổn,5,Đỗ Thị Nhạn,ĐMX,30,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+408,"giao hàng nhanh, nhiệt tình, bếp đẹp ưng ý",5,Thoan,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+409,"sản phẩm tốt,sẽ ủng hộ tiếp",5,NGỌC YẾN,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+412,"mới xài thấy củng ổn, giao hàng nhanh, nhân viên nhiệt tình",5,Anh Giang,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+414,"sản phẩm tốt, sd lâu mới biết được bền hay không chọn 5",5,Nguyệt,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+417,tốt,5,Phụng,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+419,giá tốt,5,Chị Thiện,ĐMX,7,0,0.0,Không rõ,"Hài lòng - Rating cao, sentiment tích cực"
+421,"hàng chất lượng tốt, dễ lau chùi",5,Nguyễn Thị Hương,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+422,ổn lắm lửa xanh tươi,5,158975 - Võ Thị Việt Trinh,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+423,oki,5,Long,ĐMX,7,0,0.0,Không rõ,"Hài lòng - Rating cao, sentiment tích cực"
+424,"bếp xài tốt, nhân viên giao hàng hướng dẫn nhiệt tình",5,Le Kim Hanh,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+427,bếp đin thích,5,Huyền,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+428,ổn,5,An Hoài,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+430,m mua bếp dùng ổn mua tiếp mẹ ck 2bep khá ưng,5,Vũ Thị Hương,ĐMX,90,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+436,bếp gas dùng tốt mọi người,5,Lường Văn Hạnh,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+440,"bếp ga xai ổn bếp xài ổn bếp xài ổn xài tốt ,xài tốt cảm ơn điện máy xanh giao hàng nhanh",5,Vi Thị Tiên,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+465,bếp bền đẹp rễ lau chùi vs ngọn lửa xanh tiết kiệm ga dùng được hơn 2 thấy khá hài lòng về chất lượng sản phẩm,5,Chị Chuyền,ĐMX,730,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+467,hình thức khá đẹp mặt kính sáng bóng sạch bước đầu thấy đầu đốt lửa,5,Nguye Bá Khoản,ĐMX,1,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+472,"bếp shb201mt thiết kế đẹp, xài tốt, lửa xanh, dễ vệ sinh, nhân viên nhiệt tình 5",5,Cô Thuỳ,ĐMX,90,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+475,"bếp mua được gần 2 tháng, thấy xài ổn, lửa đều, dáng đẹp mắt nhân viên điện máy xanh hỗ trợ nhanh nhẹn, nhiệt tình hài lòng",5,Hân,ĐMX,30,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+476,bếp shb201mt dáng gọn đẹp nhân viên điện máy xanh lúc tư vấn nhiệt tình hài lòng,5,Anh Toàn,ĐMX,30,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+485,sản phẩm tốt không biết thời gian dài nhân viên đến nhà lắp ráp nhiệt tình vui vẻ,5,Nguyễn Văn Hoà,ĐMX,1,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+494,"đánh lửa tốt phát lên lửa ngay, mẫu mã đẹp nhỏ gọn, dễ lao chùi, nhân viên giao hàng đúng giờ, nói chung tuyệt vời",5,LE HOANG VU,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+502,"giao hàng nhanh, đúng hẹn, nhân viên nhiệt tình, hàng mới lấy test ổn, cảm ơn điện máy xanh",5,Huỳnh Đức Thanh,ĐMX,1,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+504,sản phẩm tốt nhân viên giao trời mưa dịch vụ tốt nút bấm vấn đề xíu vẻ không chắc chắn lắm 5sao,5,MAI VĂN LỘC,ĐMX,1,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+507,sản phẩm ưng ý đẹp mắt chất lượng tốt nhân viên 10 điểm sản phẩm 9,5,Nguyễn Văn Tuấn,ĐMX,365,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+515,"bếp ga nhìn đẹp, chất lượng tốt, đầu đốt bền, nấu ăn nhanh nhân viên nhiệt tình tư vấn tốt thân thiện, thời gian giao hàng nhanh",5,Nguyễn Thị Mỹ,ĐMX,60,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+524,"mới nhận hàng hôm nay, đun lửa xanh,mặt kính đẹp, độ bền phải chờ thêm 1 thời gian kiểm chứng ,",5,Nghĩa,ĐMX,1,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+526,sản phẩm xài thích nhân viên nhiệt tình hài lòng cách phục vụ điện máy xanh,5,Nguyễn Thị Minh Sương,ĐMX,1,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+528,mới mua thấy dáng đẹp đánh lửa tốt nhân viên giao hàng nhiệt tình ủng hộ điện máy xanh dài dài,5,Hường,ĐMX,1,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+534,"sản phẩm bền đẹp, đánh lửa tốt, nhu cầu mua thêm bếp mới tin dùng sản phẩm",5,Nguyễn Thị Sớm,ĐMX,365,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+535,bếp nhìn kiểu dáng sang trọng bắt mắt nấu ngọn lửa xanh kkhông làm đen đáy nồi những loại khác mà giá lại hợp lý <br />,5,Vũ ThìN,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+550,"thiết kế bếp đẹp, mặt bếp được làm bằng mặt kính cường lực dễ lau chùi, lòng đốt tiết kiệm ga, chính sách đổi trả 1 đổi 1 1 tốt nhân viên tốt",5,Anh Vũ,ĐMX,270,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+558,"lửa cháy tiết kiệm gas, mẫu mã đẹp mặt kính thiết kế sang trọng thích sản phẩm",5,Nguyễn Duy Thanh,ĐMX,210,0,0.3,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+561,"mẫu mã sản phẩm thiết kế khá tinh tế, nhìn thẩm mỹ tiết kiệm gas, khoảng cách giữa 2 bếp hợp lý",5,Chi,ĐMX,60,0,0.0,Không rõ,"Hài lòng - Rating cao, sentiment tích cực"
+569,"bếp mặt kính chịu lực, chịu nhiệt tốt bếp xài tiết kiệm ga kiềng bếp tháo rời được tiện lau chùi",5,DAO THI THUY MY,ĐMX,240,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+573,sản phẩm bếp gas sunhouse shb 201 mt dùng tốt hài lòng về sản phẩm siêu thị,5,Trần Thị Hòa,ĐMX,14,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+574,"bếp đẹp, nhỏ gọn,rất phù hợp nhà nhỏ, nhân viên giao hàng lấp đặt nhiệt tình,",5,Mạnh Long,ĐMX,1,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+584,"thiết kế đẹp! dùng lợi ga, lửa xanh nhân viên bán hàng giao hàng nhiệt tình",5,Linh,ĐMX,270,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+589,mặt kính bếp sáng bóng chịu lực dễ vệ sinh bếp họa tiết mặt bếp đẹp thẩm mỹ,5,Nguyễn Đức Tài,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+591,dáng đẹp lửa màu xanh không làm đen nồi tiết kiêm gas bề mặt kiếng dễ lâu chùi dơ nhân viên nhiệt tình hài lòng mua hàng điện máy xanh,5,Phạm Thị Kim Hạnh,ĐMX,270,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+595,"sản phẩm tuyệt vời, tiết kiệm gas, bề mặt bếp dễ dàng vệ sinh nhân viên phục vụ tận tình",5,Hồ Mỹ Anh Phương,ĐMX,330,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+601,"sản phẩm thiết kế đẹp, mặt kính dễ vệ sinh, bếp cháy , ít tốn gas hài lòng về sản phảm",5,Chị Trang,ĐMX,30,0,0.0,Không rõ,"Hài lòng - Rating cao, sentiment tích cực"
+602,"sản phẩm tốt, dáng đẹp , sang trọng dùng thích giới thiệu bè mua sản phẩm",5,Hoa,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+605,"sản phẩm tốt, đẹp phục vụ tốt, nhanh nhẹn, tận tình chu đáo phục vụ nhanh chóng lắp ráp tận nhà tư vấn tận tình, đổi trả miễn phí",5,Trương Hữu Hạnh,ĐMX,30,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+606,"thiết kế đơn giản sang trọng, núm vận êm tay nhân viên bán hàng lắp đặt tuyệt vời",5,Công Ty TNHH TM ACS Việt Nam,ĐMX,30,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+612,"bếp ga dùng tốt, lửa lên tiết kiệm ga hài lòng về sản phẩm",5,Trần Nam,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+613,tốt nhan viên phục vụ tận tình giao hàng nhanh rat thân thiện khách hàng,5,Anh Lực,ĐMX,120,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+616,xài tốt lửa xanh ổn không phựt lửa xài tốt lửa xanh ổn không phựt lửa xài tốt lửa xanh ổn không phựt lửa xài tốt lửa xanh ổn không phựt lửa,5,Phạm Tấn Đời,ĐMX,14,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+619,"bếp đẹp, dễ vệ sinh,kiềng kích thước phù hợp, dùng tốt! hài lòng về sản phẩm",5,Chí,ĐMX,4,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+623,"hàng xài tốt, nấu nhanh ít tốn gas thời gian dài xem chất lượng lâu dài hiện xài tốt",5,Nguyễn Dũng Minh,ĐMX,14,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+624,"bếp đẹp, mặt kính dễ vệ sinh, lửa lên đều, nhân viên giao hàng nhiệt tình nhà bếp gấp nhân viên giao hàng cố gắng giao hàng dù trời tối, đường xa",5,Hoa,ĐMX,3,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+642,"sản phẩm dùng tốt màu sắc sáng , bắt mắt, thiết kế mỏng đẹp tiện lợi gía phải trăng",5,Phạm Thị Thuý,ĐMX,150,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+648,"ngay từ đầu đã thích sunhouse, mua dùng thấy ổn, lửa cháy lắm, vệ sinh dễ dàng",5,Hiền,ĐMX,270,0,0.19999999999999998,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+652,bếp gas sunhouse shb 201mt thiết kế đẹp mặt kính dễ lau chùi tiết kiệm gas,5,TRAN MINH CHI,ĐMX,210,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+654,"sản phẩm tốt, giá hợp lý, siêu thị phục vụ tốt, giao hàng nhiệt tình",5,Thơ,ĐMX,7,0,0.0,Không rõ,"Hài lòng - Rating cao, sentiment tích cực"
+655,"mẫu mã đẹp , sang trọng , bề mặt dể lau chùi , thể tháo rời dể vệ sinh , hài lòng sản phẩm",5,Phạm Thị Hồng Thảo,ĐMX,150,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+659,mua dùng được 5 tháng thấy ổn thiết kế mỏng đẹp mặt kính dễ lau chùi lửa,5,Nguyễn Văn Quý,ĐMX,210,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+661,bếp ga xài êm lửa cháy dáng đẹp nhân viên điện máy xanh nhiệt tình vui vẻ,5,Hải Nghi,ĐMX,180,0,0.19999999999999998,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+662,"bếp dáng sang trọng, mặt kính sáng bóng dễ dàng vệ sinh, đánh lửa nhạy lửa xanh không đen đáy nồi hài lòng cs sản phẩm",5,Anh Dũng,ĐMX,240,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+665,bếp gas sunhouse shb 201mt sản phẩm đep va co chất luong hoan toan ổn gia đinh minh thay drp,5,Trương Huyền Trang,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+672,bếp xài tốt lửa cháy ổn định không loại bếp khác,5,A Khải,ĐMX,30,0,0.19999999999999998,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+673,xài bếp ga sunhouse ngọn lửa xanh ít hao ga nói chung hài lòng sản phẩm,5,Trịnh Văn Quảng,ĐMX,90,0,0.0,Không rõ,"Hài lòng - Rating cao, sentiment tích cực"
+676,"sản phẩm xài tốt lên ga , 2 nấu thuận tiện mẫu mã đẹp mắt, dễ lau chùi xài ổn",5,Anh An,ĐMX,210,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+681,"bếp gas đẹp , màu lịch sự, xài ổn, dễ dàng vệ sinh bếp gas, xài không hao gas lắm",5,Hong Hanh,ĐMX,150,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+695,"duyệt, bếp xài tốt, lửa ít tốn gas dễ lau chùi, nhân viên lắp đặt nhiệt tình",5,Nguyễn Viết Tài,ĐMX,21,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+697,"bếp ga chất lượng tốt, mẫu mã đẹp, sang trọng, dễ chùi rửa tuy nhiên bật bếp tiếng kêu to,hơi cứng",5,Ngô Thị Thu Nguyệt,ĐMX,30,0,0.3,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+698,"sản phẩm tốt ít hao gas phục vụ tốt mặt kính đẹp bền dễ lau chùi , sản phẩm ưng ý",5,Phạm Văn Hiền,ĐMX,210,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+741,tốt,5,Nguyễn Văn Linh,ĐMX,21,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+742,chạy ổn,5,Phan Thị Ngọc Hiếu,ĐMX,60,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+747,sản phẩm tốt,5,Phan Trọng Quân,ĐMX,60,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+751,hỏi loại hẹn giờ tắt không,5,Như My,ĐMX,7,0,0.0,Không rõ,"Hài lòng - Rating cao, sentiment tích cực"
+756,tốt,5,Đặng Quốc Toàn,ĐMX,30,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+757,tốt,5,Lê Đình Chuẩn,ĐMX,28,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+758,sản phẩm dùng tốt,5,Trần Ngọc Trân,ĐMX,60,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+762,quạt mát ổn,5,Phương,ĐMX,21,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+765,quạt mát oke,5,TRƯƠNG HOÀI HỒNG NHUNG,ĐMX,21,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+770,dùng ổn,5,Nguyễn Văn Lợi,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+771,quạt điều hòa chạy im ái kích thước nhỏ gọn phù hợp gia đình từ 2 đến 4 người,5,Anh Hoàng,ĐMX,7,0,0.0,Không rõ,"Hài lòng - Rating cao, sentiment tích cực"
+773,tốt,5,Hoàng,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+774,ổn,5,Chế Trung Cường,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+777,"máy chạy êm, xài hơn 10 ngày chưa thấy vấn đề bất thường",5,Anh Cung,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+779,"quạt nhẹ điện , điên tiêu thụ quạt thường , mát máy lạnh mua 1 xài roi mua thêm 2 ngươi thân",5,Anh Hớn,ĐMX,14,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+781,okey,5,Đỗ Huỳnh Thu Trang,ĐMX,21,0,0.0,Không rõ,"Hài lòng - Rating cao, sentiment tích cực"
+787,cảm ơn,5,Nguyễn Công Hậu,ĐMX,21,0,0.0,Không rõ,"Hài lòng - Rating cao, sentiment tích cực"
+792,xài ổn dùng phòng ổn lắm,5,Hồng,ĐMX,30,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+797,"quạt chạy êm, mát",5,Phạm Thành Trung,ĐMX,21,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+799,"mát nhanh, hoạt động êm ái",5,Hữu Tạo Nguyễn,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+803,quạt mát,5,Nguyễn Thị Huỳnh Hương,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+804,"hiện dùng thấy ổn, đợi thời gian biết về chất lượng lâu dài",5,Trần Quốc Khải,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+806,quạt chạy êm mát,5,Nguyễn T Tùng,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+813,"quạt mát,xài êm",5,Vũ Tr Quốc Thắng,ĐMX,14,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+815,"quạt mát, gió yếu",5,Hoàng Công Thủy,ĐMX,7,0,0.0,Không rõ,"Hài lòng - Rating cao, sentiment tích cực"
+816,xài mát tốt quạt,5,Phạm Văn Thương,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+820,ổn a,5,TRẦN ĐÔNG PHƯƠNG,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+826,"tiệt vời, mọi người trải nghiệm thoải mái hơn",5,Huỳnh Trọng Thi,ĐMX,7,0,0.0,Không rõ,"Hài lòng - Rating cao, sentiment tích cực"
+827,oke,5,Phan Ngọc Tiến,ĐMX,7,0,0.0,Không rõ,"Hài lòng - Rating cao, sentiment tích cực"
+830,"sản phẩm dùng ổn, phù hợp túi tiền",5,Quách Thị Hạnh,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+831,ổn,5,Nguyễn Anh Sơn,ĐMX,14,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+832,mới mua dùng cug ổn dùng lâu chưa biết,5,Chị Trang,ĐMX,4,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+834,xài tốt lắm,5,Nguyễn Thị Cẩm Ly,ĐMX,14,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+835,xài ổn nhân viên giao hàng hướng dẫn chi tiếc móp méo hay hỏng đổi mới liền,5,Lê Văn Quẹo,ĐMX,1,0,0.0,Không rõ,"Hài lòng - Rating cao, sentiment tích cực"
+836,xài tốt,5,Chú Long,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+838,tốt,5,Hoá,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+842,quạt mát,5,Lê Minh Tuấn,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+843,tốt,5,Nguyễn Thanh Hải,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+844,"quạt dùng tốt, phù hợp gia đình",5,Khoa,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+851,quạt dùng tốt,5,Oanh,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+853,"nhỏ võ êm mát lạnh dùng loại lớn, chuyển qua dùng loại nhỏ thích hơm",5,Quý Ka,ĐMX,1,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+854,sản phẩm su dung rât tốt,5,Kiều,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+855,quạt nói không mạnh,5,Vo Thanh Huy,ĐMX,7,0,-0.6,Mâu thuẫn,"Hài lòng - Rating cao, sentiment tích cực"
+856,"ổn tầm tiền, thêm lưới lọc bụi dễ vệ sinh hơn",5,Khánh,ĐMX,14,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+859,tốt,5,Khau Thi Kim Cuong,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+862,ổn,5,TRẦN TRÁI,ĐMX,60,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+864,ổn mát,5,NGUYEN THI TRUC LE,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+871,máy quạt mát êm dịu thích,5,Tô Thị Ánh Hồng,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+872,tuyet voi moi nguoi nen mua nhe,5,Anh Bình,ĐMX,7,0,0.0,Không rõ,"Hài lòng - Rating cao, sentiment tích cực"
+874,"đáng mua, tiếp tục ủng hộ",5,Ngô Văn Tam,ĐMX,60,0,0.0,Không rõ,"Hài lòng - Rating cao, sentiment tích cực"
+875,quạt chạy tốt,5,Doan Thi Tham,ĐMX,14,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+876,xài ổn nhà mua,5,NGUYỄN VĂN THỪA,ĐMX,14,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+877,ổn tốt,5,Chị Tiền,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+878,"quạt mát nhé, tốt chạy êm",5,Trần Nguyên Minh,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+879,ổn,5,Đặng Duy,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+881,oke,5,Trần Xuân Trung,ĐMX,7,0,0.0,Không rõ,"Hài lòng - Rating cao, sentiment tích cực"
+887,ổn tốt,5,Võ Tuấn Vũ,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+889,ổn,5,Minh,ĐMX,14,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+890,quạt xài tốt,5,Huỳnh Văn Lỹ,ĐMX,14,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+891,mấy bữa nay thời tiết xài gòn hơn 30c không quạt khỏi ngủ quạt mát lắm êm không ồn,5,Thanh,ĐMX,14,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+897,"máy chạy êm, quạt mát",5,Chị Mai,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+899,củng khá ổn,5,Trần Quốc Vũ,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+901,tốt,5,Vương,ĐMX,21,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+902,rât mát moi ngươi mua,5,Chi Hoang,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+906,ổn mát,5,C Hồng,ĐMX,14,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+910,tuyệt vời,5,Nguyễn Thuận Hòa,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+912,ổn,5,Phạm Thị Cúc,ĐMX,14,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+913,quạt êm ổn định,5,Chị Mai,ĐMX,21,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+915,tốt bổ rẻ,5,Đặng Quốc Cường,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+916,"quạt tốt, chạy êm, quạt nhỏ mạnh, hiệu xuất làm mát tốt cảm ơn sunhouse",5,Phạm Gia Đức,ĐMX,14,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+917,"trước mắt thấy chạy êm không bị ồn, khá ổn",5,Bùi Duy Tân,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+920,"quạt mát, giải nhiệt mùa nóng tốt tiết kiệm",5,Đoàn Tuấn Anh,ĐMX,7,0,0.19999999999999998,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+921,tuyệt vời tốt lành tầm giâ,5,Ngô Minh Khoa,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+923,ổn,5,Đỗ Huỳnh Cam Thảo,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+924,tốt,5,Duyên,ĐMX,14,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+925,quạt máy mạnh mát,5,Trần Minh Trung,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+926,tốt,5,Khổng Thị Thu Hà,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+927,good,5,Duc,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+930,sản phẩm tốt,5,Anh Sang,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+934,tốt,5,Anh Tình,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+941,qua tốt,5,Chú Thuận,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+944,tốt,5,Phạm Thị Hoa,ĐMX,1,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+945,ổn lắm,5,A Tâm,ĐMX,7,0,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+1,"bếp mua dùng mới 6 ngày mặt kính bị vỡ sau nấu, do nóng, bị lỗi dịch vụ bảo hành điện máy xanh phải dùng từ ám ảnh, vô cùng tệ, kém chất lượng từ nhân viên kỹ thuật đến tận nhân viên tiếp nhận thông tin",1,Tuân,ĐMX,7,1,-0.6,Nhất quán tiêu cực,Hỗn hợp - Rating và sentiment không rõ ràng
+2,bếp bị lỗi lần 2 điện bảo hành chưa thấy nhân viên đến sử lý hệ thống đã gửi thông báo đã sử lý xongđmx tệ,1,Ngọc Long,ĐMX,30,1,-0.6,Nhất quán tiêu cực,Hỗn hợp - Rating và sentiment không rõ ràng
+11,"ý định mua bếp bỏ đi, minh mua đơn onlie mẹ bếp nv giao kêu lắp, m bảo lát m mang về lắp được về mở bếp bị trượt kiềng, xoay tròn kiềng gây lo lắng nguy hiềm sử dụng gọi điện máy xanh nv xuống kiểm tra nói bếp dòng báo hãng, hãng gọi kêu m mang đến chỗ đ c bảo hành không bảo không rảnh mấy trăm bạc điện máy xanh bắt m nếu đổi sang sản phẩm khác mất 20% bếp mới mở hộp chưa sd còn nói không phải lỗi tính năng nếu ng dùng không may nó trượt nồi sd chịu trách nhiệm dù khách hay thường xuyên cty tgdd sau sự việc bye",1,Nguyễn Văn Trương,ĐMX,1095,1,0.0,Không rõ,Hỗn hợp - Rating và sentiment không rõ ràng
+17,"mua mẹ sử dụng 1 chiếc 1 chiếc cô , được hơn 1 hỏng , nấu ăn bị nổ 1 bếp bể kính cường lực , nguy hiểm may mắn lúc mẹ không đứng gần đã mua sản phẩm hãng khác không sử dụng hãng sunhouse nữa, nếu cảm thấy sản phẩm không đạt chuẩn đừng bán không , ảnh hưởng đến an toàn nguy hiểm tẩy chay sunhouse",1,Khang,ĐMX,365,1,-0.6,Nhất quán tiêu cực,Hỗn hợp - Rating và sentiment không rõ ràng
+18,"mua người lớn tuổi, bị bể mặt kính, dò rò rỉ gas, sau bếp bị nóng, nổ bụp vỡ mặt kính giờ 1 đổi 1 không dám sử dụng điên máy xanh vui lòng giải quyết ổn thỏa",1,Van Thanh,ĐMX,120,1,0.0,Không rõ,Hỗn hợp - Rating và sentiment không rõ ràng
+22,"sử dụng hơn tháng đã bị nứt mặt kính, gọi bảo hành mất phí, mua bếp gần 600 thay kính 300, không quay",1,Chị Loan,ĐMX,30,1,-0.6,Nhất quán tiêu cực,Hỗn hợp - Rating và sentiment không rõ ràng
+52,"dùng mấy tháng vỡ kính, xong thay bảo hành mấy tháng bị vỡ tiếp, tệ",1,Hà Minh Tuệ,ĐMX,365,1,-0.6,Nhất quán tiêu cực,Hỗn hợp - Rating và sentiment không rõ ràng
+53,"điện máy xanh làm ăn kỳ vậy, mua bếp chưa được nửa đã hỏng, lấy bảo hành 1 tháng không trả bếp, nấu nướng gì, chừng mới sửa xong bếp, mọi người suy nghĩ kỹ mua nha, chán muốn nói",1,Nguyễn Lê Thiên Thuật,ĐMX,180,1,-0.6,Nhất quán tiêu cực,Hỗn hợp - Rating và sentiment không rõ ràng
+66,bếp mới xài chưa được 1 tuần đã bị bể núm vặn,1,Hà Văn Cường,ĐMX,4,1,0.0,Không rõ,Hỗn hợp - Rating và sentiment không rõ ràng
+68,"bếp gas mua xài được 2 ngày 1 bếp không bật được nữa,tới tết bị hỏng đúng chán ,mong điện máy xanh đổi mới e",1,Vũ Thị Thùy,ĐMX,4,1,-0.6,Nhất quán tiêu cực,Hỗn hợp - Rating và sentiment không rõ ràng
+71,lửa đỏ không được xanh còn mọi thứ ổn,1,Nguyễn Thảo,ĐMX,7,1,0.6,Mâu thuẫn,Hỗn hợp - Rating và sentiment không rõ ràng
+86,bị rò rỉ ga làm nứt mặt kính,1,Nguyễn Văn Ánh,ĐMX,14,1,0.0,Không rõ,Hỗn hợp - Rating và sentiment không rõ ràng
+105,"sd vài tháng bể kính,giờ không bảo hành bắt tốn 400k trước giờ mua đồ 100% ở điện máy xanh,giờ thay tệ",1,Lê Duy Bằng,ĐMX,270,1,-0.6,Nhất quán tiêu cực,Hỗn hợp - Rating và sentiment không rõ ràng
+109,mới mua chưa đầy 1 tháng đã vỡ mặt kính,1,Trâm Anh,ĐMX,730,1,0.0,Không rõ,Hỗn hợp - Rating và sentiment không rõ ràng
+139,mua bếp người già xài chưa đầy 2 tuần nổ bùm nguy hiểm,1,Mỏng,ĐMX,7,1,0.0,Không rõ,Hỗn hợp - Rating và sentiment không rõ ràng
+148,bếp xài mới 4 tháng đã hỏng ic đánh lửa bảo hành phải đem tận hãng tới 14 ngày đồ vn sản xuất đúng đồ dỏm hỏi người việt không tin dùng hàng việt cùi bắp dễ sợ,1,Hồ Minh Đô,ĐMX,180,1,-0.6,Nhất quán tiêu cực,Hỗn hợp - Rating và sentiment không rõ ràng
+249,"bếp vừa lắp xong 1 không nhỏ được, nhỏ mất",1,Liên,ĐMX,1,1,-0.6,Nhất quán tiêu cực,Hỗn hợp - Rating và sentiment không rõ ràng
+256,hỏng 1 bếp,1,Anh Hiếu,ĐMX,14,1,-0.6,Nhất quán tiêu cực,Hỗn hợp - Rating và sentiment không rõ ràng
+265,mới mua sai được 3tháng hỏng bộ phận đánh lửa,1,Phạm Khắc Sinh,ĐMX,730,1,-0.6,Nhất quán tiêu cực,Hỗn hợp - Rating và sentiment không rõ ràng
+278,bếp dùng được mấy tháng bùng lửa cháy núm vặn bảo hành kêu cháy chảy không bảo hành bảo hành đánh lửa nghe ngứa tai bảo hành chứ không sử dụng được không mua ace,1,ĐINH VĂN CƯỜNG,ĐMX,330,1,-0.6,Nhất quán tiêu cực,Hỗn hợp - Rating và sentiment không rõ ràng
+291,tệ tốn gas lên lửa đỏ,1,Út Nhung,ĐMX,60,1,-0.6,Nhất quán tiêu cực,Hỗn hợp - Rating và sentiment không rõ ràng
+309,"bếp nhanh hỏng, chất lượng kém bếp hỏng do lỗi nhà sản xuất không bảo hành",1,Trần Văn Ngạn,ĐMX,270,1,-0.36,Nhất quán tiêu cực,Hỗn hợp - Rating và sentiment không rõ ràng
+358,"phần khung đỡ mặt kiết cấu không chắc chắn, lúc đầu dùng không đặt nồi nặng lên làm vỡ mặt kính không dùng sản phẩm",1,Anh Tuấn,ĐMX,210,1,0.0,Không rõ,Hỗn hợp - Rating và sentiment không rõ ràng
+361,"điếu chia lửa cực nhanh hỏng, dùng được hơn 1 mủn gần",1,Hoàng,ĐMX,365,1,0.0782608695652174,Không rõ,Hỗn hợp - Rating và sentiment không rõ ràng
+392,mua mua 2 nhe hỏng hãng lấy bảo hành 15 ngày còn bếp nấu shark phú lo quay phim quên quan tâm đến chất lượng sản phẩm điện máy xanh vui vẻ nhiệt tình nhanh chóng,1,Đào Sên,ĐMX,60,1,0.0,Không rõ,Hỗn hợp - Rating và sentiment không rõ ràng
+426,"khuyên mọi ng không lên mua mới mua tháng 5 sang tháng 6/2022 đã hỏng 1 bếp gọi tới điện máy xanh bảo hành nhận sự bảo hành tệ bảo sửa 10 ngày mới được lấy , 10 ngày nhà phải mua bếp mới sử dụng ? xong bảo mang quán sửa bảo hành làm mua nhiều đồ ở điện máy xanh lần lần cuối mua hàng",1,Đặng Thị Tuyết Minh,ĐMX,30,1,-0.19999999999999998,Nhất quán tiêu cực,Hỗn hợp - Rating và sentiment không rõ ràng
+433,"mới mua chưa được tháng trái lửa yếu xìu rồi, giờ xài được 1 bên, điện máy xanh bán hàng riếc càng ngày càng tệ",1,PHAM PHUONG DAI,ĐMX,30,1,-0.6,Nhất quán tiêu cực,Hỗn hợp - Rating và sentiment không rõ ràng
+434,"mua sản phẩm hồi ngày 18/1, dùng được mấy ngày bị nổ mặt kính, cửa hàng đổi mới, dùng được 1 tháng bị nổ bể mặt kính hỏi đổi được loại khác bù thêm được không?mong được phản hồi",1,Ngọc Lan,ĐMX,90,1,0.0,Không rõ,Hỗn hợp - Rating và sentiment không rõ ràng
+437,bếp bị nức chỗ ga (chỗ bật lửa chén ) gửi bảo hành hãng đổ lỗi do người dùng đòi phí sữa 400k vãi thiệt thời hạn trả bao hành gần tháng (trong hình) vứt điện máy xanh bán hàng dỏm không bh 12 tháng đâu,1,Thanh Cao,ĐMX,300,1,-0.6,Nhất quán tiêu cực,Hỗn hợp - Rating và sentiment không rõ ràng
+445,"mới dùng vài ngày bật 1 bếp không lên lúc nhân viên lắp đặt bật 1 lên lửa đỏ, nhân viên bảo sử dụng thời gian đỏ tạm tin",1,Mai,ĐMX,14,1,0.0,Không rõ,Hỗn hợp - Rating và sentiment không rõ ràng
+446,"mua bếp ga hiệu xài tháng hỏng rồi, điện máy xanh đổi mới được 2, 3 tuần hỏng điện máy xanh nhân viên xuống tới nhà đem bếp bảo hành từ bếp không thấy nhân viên liên hệ tình hình bếp",1,Lưu Văn Phượng,ĐMX,180,1,-0.6,Nhất quán tiêu cực,Hỗn hợp - Rating và sentiment không rõ ràng
+447,lần sau mong điện máy xanh kiểm tra hàng bảo hành trước trả khách giùm mang bếp gas bảo hành 20 ngày gọi lấy về tới nhà cũ bảo hành làm ăn trách nhiệm giùm,1,Phạm Điệp,ĐMX,365,1,0.0,Không rõ,Hỗn hợp - Rating và sentiment không rõ ràng
+451,"bếp gas lên lửa không lên, lửa nấu đen nồi đọc đánh giá thấy nhiều người bị bảo hành, đổi trả",1,Tú,ĐMX,30,1,0.0,Không rõ,Hỗn hợp - Rating và sentiment không rõ ràng
+456,bếp gas mua hơn tháng tự nhiên mấy hôm nay suất hiện bị lỗi không,1,NGUYEN THIEU TRAN,ĐMX,30,1,-0.6,Nhất quán tiêu cực,Hỗn hợp - Rating và sentiment không rõ ràng
+460,"dùng được 2 tháng thị bị lỗi 1 bếp không nấu được, nhân viên điện máy xanh đén xác nhận lỗi nhân viên gọi điện nói phải gửi hãng bao hành mất 15 ngày thẩm định, lỗi rõ ràng người thẩm định không hài lòng dịch vụ",1,Hoàng,TGDĐ,365,1,-0.6,Nhất quán tiêu cực,Hỗn hợp - Rating và sentiment không rõ ràng
+463,xài được 1 tháng 3 ngày hỏng đổi mới phải bù 10% giá trị chán không muốn nói,1,Nguyễn Thái Phận,TGDĐ,30,1,-0.6,Nhất quán tiêu cực,Hỗn hợp - Rating và sentiment không rõ ràng
+473,bếp hao ga xài chưa được 2tháng bình ga lúc 1tháng hy vọng điện máy xanh coi,1,Đặng Văn Sửu,ĐMX,120,1,0.0,Không rõ,Hỗn hợp - Rating và sentiment không rõ ràng
+474,bếp mua bảo hành đã hỏng đầu đốt lúc đầu mua được hơn 1 tháng cháy không đổi tính đúng 1 bảo hành tiền,1,Lê Ngọc Phường,ĐMX,365,1,-0.6,Nhất quán tiêu cực,Hỗn hợp - Rating và sentiment không rõ ràng
+477,"bật tậm tà tậm tịt, lên không, liên hệ sửa lỗi, mọi người đừng mua",1,Lương Thế Thanh,ĐMX,14,1,-0.6,Nhất quán tiêu cực,Hỗn hợp - Rating và sentiment không rõ ràng
+480,mới mua xài được 15 ngày 1 không lên lửa gọi bảo hành nhân viên không nghe máy,1,Điệp,ĐMX,28,1,0.0,Không rõ,Hỗn hợp - Rating và sentiment không rõ ràng
+482,sản phẩm nhìn được gia công kém <br />sáng nay mới mua 1 vừa sờ cạnh bếp phát đứt tay <br />cạnh cực sắc lúc giao hàng điện máy xanh đứng chứng kiến,1,Mạnh,ĐMX,1,1,-0.6,Nhất quán tiêu cực,Hỗn hợp - Rating và sentiment không rõ ràng
+484,"sản phẩm tệ bếp mua dùng sau 1 tháng mặt kính tự vỡ, không va chạm hay chấn động bàn giao nhân viên không nói rõ phần được bảo hành, liên hệ tổng đài từ chối bảo hành mặt kính không xứng đáng 1 lần đầu tiên thất vọng về sản phẩm điện máy xanh nhiều",1,Kim Anh,ĐMX,30,1,0.0,Không rõ,Hỗn hợp - Rating và sentiment không rõ ràng
+506,"bếp xài hao gas, xì gas không sử dụng ,tóm bếp tệ thiệt xài đâu ý hao gas giờ ý không nấu nó xì gas",1,NGUYỄN VĂN PHAN,ĐMX,365,1,-0.6,Nhất quán tiêu cực,Hỗn hợp - Rating và sentiment không rõ ràng
+521,"đã mua chưa được tháng đã bị bể 2 nút vặn đt lên sunhouse bảo hành bảo bảo hành điện bảo chỗ trung tâm mua linh kiện,trung tâm sunhouse xa nhà không đến mua linh kiện được tiền nấy",1,Nguyễn Thị Anh Thư,ĐMX,7,1,0.0,Không rõ,Hỗn hợp - Rating và sentiment không rõ ràng
+549,"mua ngày 1/9/2018 đến hôn nay 28/9/2018 chưa được 1 tháng đã hỏng mất 1 bếp, không đánh lửa được nữa, tay vặn rơi",1,Lương Hoàng Sơn,ĐMX,21,1,-0.6,Nhất quán tiêu cực,Hỗn hợp - Rating và sentiment không rõ ràng
+552,"đặt mua sản phẩm giao đến kiểm tra mặt kính bị trầy xước 3 vết rõ rệt, xước sơn tấm kính 1 vệt lớn đã giao hàng ý xác nhận thể do vận chuyển làm xước ở xước dứoi kính mép kính sản phẩm quảng cáo kính cường lực - chịu lực- chống trầy xước chưa sd đã xước tới tận nơi chọn sản phẩm khác tuy không hài lòng về sản phẩm đánh giá dv thái độ người giao hàng 5*",1,Ngọc Huyền,ĐMX,1,1,0.0,Không rõ,Hỗn hợp - Rating và sentiment không rõ ràng
+677,"lửa đỏ không đuoc quảng cáo, mới dùng chưa cảm nhận được nhiều",1,Phạm Đức Nam,ĐMX,7,1,0.0,Không rõ,Hỗn hợp - Rating và sentiment không rõ ràng
+730,"nếu chưa mua dòng không mua vì model lô hàng bị lỗi hàng loạt, mua về sử dụng được 1 ngày bị hỏng, đã yêu cầu 1 đổi 1 đổi thứ 2 bị lỗi motor quạt yêu cầu bhx thu hồi model nếu bhx cố đấm ăn xôi cung cấp model thị trường, bhx tự đánh mất không, vì trước giờ tin tưởng bhx về chính sách 1 đổi 1",1,Vương Võ,ĐMX,7,1,-0.19999999999999998,Nhất quán tiêu cực,Hỗn hợp - Rating và sentiment không rõ ràng
+732,sản phẩm sd bật nguyên ngày phòng 8m2 không lạnh mát nổi phòng mới đổi mới bơm r n không lạnh phòng 1 quạt bình thường chứ không mát gỉ còn nóng hơn,1,Nhung,ĐMX,2,1,-0.3,Nhất quán tiêu cực,Hỗn hợp - Rating và sentiment không rõ ràng
+734,"bảo hành 1 hỏng 2 lần, mỗi lần 15 ngày thành xài được 11 tháng bảo hành",1,Trần Tâm Phúc,ĐMX,330,1,-0.6,Nhất quán tiêu cực,Hỗn hợp - Rating và sentiment không rõ ràng
+738,"quát dùng được mấy tháng moto rơ kêu to bảo hành hẹn lên hẹn xuống gầ 2 tháng mới bảo hành xong bảo hành về nắp lắp không , hở lỏng nắp bảo hành về được 1 ngày bị tình trạng cũ",1,Nguyễn Dũng,ĐMX,150,1,-0.6,Nhất quán tiêu cực,Hỗn hợp - Rating và sentiment không rõ ràng
+748,quạt không bơm nước lên được hỗ trợ,1,Trần Hoàng Mẩn,ĐMX,90,1,0.0,Không rõ,Hỗn hợp - Rating và sentiment không rõ ràng
+750,mua về 1 tiếng 1 tiếng sau bơm nước không lên bảo hành 15 ngày mới quạt,1,Bui Minh Duc,ĐMX,2,1,0.0,Không rõ,Hỗn hợp - Rating và sentiment không rõ ràng
+760,mới xài 2 tháng nước không lên gọi bảo hành kêu hệ thống lỗiủa,1,Trần Kiều Trinh,ĐMX,30,1,-0.6,Nhất quán tiêu cực,Hỗn hợp - Rating và sentiment không rõ ràng
+763,"bơm không hoạt động, quạt không mát, không mua",1,P H D,ĐMX,1,1,-0.6,Nhất quán tiêu cực,Hỗn hợp - Rating và sentiment không rõ ràng
+776,"gọi từ ngày 3 5 tới tận ngày 8 5 chưa xuống bảo hành, gọi bảo bộ phận bảo hành tải, không hài lòng",1,Duyên,ĐMX,6,1,0.0,Không rõ,Hỗn hợp - Rating và sentiment không rõ ràng
+783,mới mua về đk bữa không bơm nước chờ mai trả,1,Lưu Văn Đồng,ĐMX,1,1,0.0,Không rõ,Hỗn hợp - Rating và sentiment không rõ ràng
+796,quạt tệ mua về xài 1 tháng hỏng máy bơm nước lên gọi điện máy xanh nói không còn 1đổi 1 lúc trước mua tivi 65in đúng 1năm bảo hành màn hình bị lỗi thay màn khác tốn vài triệu riết mua hàng điện máy xanh chán không dám mua tiếp thà qua điện máy khác mua,1,NGUYỄN THÁI BÌNH,ĐMX,30,1,-0.6,Nhất quán tiêu cực,Hỗn hợp - Rating và sentiment không rõ ràng
+801,xài được 14 ngày quạt không bơm nước,1,Duy,ĐMX,7,1,0.0,Không rõ,Hỗn hợp - Rating và sentiment không rõ ràng
+811,"đem về mới phát hiện quạt thiếu mất nút chặn xả nước, gọi báo hỗ trợ nói kiểm tra linh kiện sản phẩm đầy đủ nhận trách nhiệm khách hàng ủa đâu phải nhà sản xuất biết cây quạt nó gồm , kiểm tra được nhận hàng đem về các nhân viên đã dùng nylon bọc hết, tin tưởng sản phẩm ổn đầy đủ mới chở về đã mua nhiều sản phẩm điện máy xanh, bực trải nghiệm lần báo hỗ trợ kêu đem gởi cửa hàng, chờ linh kiện báo phí bó tay",1,Tuan,ĐMX,7,1,-0.3,Nhất quán tiêu cực,Hỗn hợp - Rating và sentiment không rõ ràng
+866,về dùng được 1 tiếng bắt đầu phát tiếng ồn,1,Phạm Văn Thọ,ĐMX,1,1,-0.6,Nhất quán tiêu cực,Hỗn hợp - Rating và sentiment không rõ ràng
+869,quạt lỗi vặt không sử dụng được nv bảo hành lâu tím không mua,1,Khoa,ĐMX,1,1,-0.6,Nhất quán tiêu cực,Hỗn hợp - Rating và sentiment không rõ ràng
+873,quạt mua về tự gãy trục quay nv xuống xem báo 2 3 ngày linh kiện về xg thay tới nay 1 tuần còn không thấy tới,1,Chú Ly,ĐMX,7,1,0.0,Không rõ,Hỗn hợp - Rating và sentiment không rõ ràng
+886,mới mua về đổ nước vô thử tiếng nước nhiểu xuống ồn đổi trả mất 500 mấy tiền không mua,1,Nguyên Chi Tuoi,ĐMX,1,1,-0.6,Nhất quán tiêu cực,Hỗn hợp - Rating và sentiment không rõ ràng
+905,"mua quạt từ ngày 6/5 sử dụng đến hôm nay hơn 1 tuần bị hỏng nút quạt gió, bật mức gió số 1 số 2 quạt không quay, bật số 3 quạt mới quay gọi hotline bảo hành lúc bận hiện các tổng đài viên điều bận, dù gọi từ thứ 2 hay chủ nhật mọi khung giờ báo bận gọi mỗi lần báo bận không nghe máy bị trừ 500d tiền dt, 1 phút 1000d chính sách bảo hành làm khó khách hàng, ngay từ đầu thấy dịch vụ tệ thà mua onl shopee, lazada còn đỡ tức nếu không được bảo hành còn điện máy xanh hệ thống cửa hàng toàn quốc việt nam",1,Nguyễn Hoàng Hải,ĐMX,7,1,-0.3,Nhất quán tiêu cực,Hỗn hợp - Rating và sentiment không rõ ràng
+922,lỗi vặt,1,Anh Tâm,ĐMX,7,1,-0.6,Nhất quán tiêu cực,Hỗn hợp - Rating và sentiment không rõ ràng
+937,"trường hợp 0 sẵn sàng đánh giá thái độ phục vụ các tổng đài mua hàng chăm sóc khách hàng điện máy xanh đơn hàng báo giao trước 19 giờ 18 giờ 21 phút chưa thấy giao, khách hàng gọi báo kiểm tra liên hệ cửa hàng biết thông tin nhân viên tổng đài mua hàng nói chờ đi, tới trước 19 giờ người gọi giao, chờ hơn 19 giờ không thấy gọi, gọi mới nói chờ thêm 30 phút, không lời xin lỗi về việc chậm trễ, ít nhất khách gọi báo chưa thấy giao phải gọi cửa hàng báo khách, tổng đài chăm chăm sóc khách hàng gọi báo bận hoài, số chắc chơi đề nghị xem thái độ phục vụ",1,Hiếu Nguyễn Hồng Trọng,ĐMX,1,1,-0.6,Nhất quán tiêu cực,Hỗn hợp - Rating và sentiment không rõ ràng
+7,mới mua chưa được 1năm bếp giứo thi nấu còn mọt thi nấu lửa đen nối,2,Hồ Thị Yến,ĐMX,180,1,0.0,Không rõ,Hỗn hợp - Rating và sentiment không rõ ràng
+8,"mới mua sd mới được mấy tháng,h bếp 1 bật lên lửa đỏ nấu đen nồi,1 xì gas không phực lữa ở chỗ đầu ống dẫn bếprất nguy hiểmk mua lần",2,Võ Nhunh,ĐMX,180,1,0.0,Không rõ,Hỗn hợp - Rating và sentiment không rõ ràng
+23,"bếp mua trước tết, xài vài ngày lửa lên không rồi, app yêu cầu bảo hành gửi không được shop liên hệ bảo hành dùm",2,Lê Thị Xiếu,ĐMX,240,1,0.6,Mâu thuẫn,Hỗn hợp - Rating và sentiment không rõ ràng
+27,bếp gaz mới mua về dùng bị phựt lửa,2,Nguyễn Thị Tươi,ĐMX,21,1,0.0,Không rõ,Hỗn hợp - Rating và sentiment không rõ ràng
+42,lúc tắt bị phút lữa,2,Lê Được,ĐMX,7,1,0.0,Không rõ,Hỗn hợp - Rating và sentiment không rõ ràng
+152,bếp dùng ms chưa được 2 đã hỏng,2,Thủy Tiên,ĐMX,730,1,-0.6,Nhất quán tiêu cực,Hỗn hợp - Rating và sentiment không rõ ràng
+155,đánh lửa không tốt,2,Khải,ĐMX,7,1,-0.6,Nhất quán tiêu cực,Hỗn hợp - Rating và sentiment không rõ ràng
+157,bếp bị lửa nhỏ,2,C Thơm,ĐMX,14,1,0.0,Không rõ,Hỗn hợp - Rating và sentiment không rõ ràng
+169,"kính mặt bếp yếu, đun nóng bị nổ nứt kính",2,CẤN QUYẾT THẮNG,ĐMX,7,1,-0.6,Nhất quán tiêu cực,Hỗn hợp - Rating và sentiment không rõ ràng
+183,"tiền vải ấy, dùng 2 mủn bếp",2,Trần Hải Triều,ĐMX,365,1,0.0,Không rõ,Hỗn hợp - Rating và sentiment không rõ ràng
+198,"sản phẩm bếp gas xài tốt sau 2 tháng bếp gas bị hỏng thì bảo hành rất lâu hơn nửa tháng, không lẽ giờ mình phải mua đồ gì cũng phải 2 món ( 2 bếp, 2 máy lạnh, 2 máy giặt, ) để dành sơ-cua, lỡ có hỏng gửi bảo hành có cái mà xài ?? mình ở nhà nói để tao sửa còn nhanh hơn đợi bảo hành chắc lần sau mình mua đồ chỗ khác cũng may mua bếp sunhouse hàng việt nam chứ mua đồ gì hàng nước ngoài chắc đợi bảo hành 2,3 tháng quá",2,Nguyễn Thành Nam,ĐMX,90,1,-0.19999999999999998,Nhất quán tiêu cực,Hỗn hợp - Rating và sentiment không rõ ràng
+324,lửa cháy nhỏ muốn khắc phục nó được không,2,Ngô Thị Linh,ĐMX,90,1,-0.6,Nhất quán tiêu cực,Hỗn hợp - Rating và sentiment không rõ ràng
+337,"mới mua về bật lên đã lửa đỏ rồi, xài 1 thời gian coi tệ hơn không, nói thật càng ngày càng thất vọng về điện máy xanh",2,LÊ VĂN NGHĨA,ĐMX,1,1,-0.6,Nhất quán tiêu cực,Hỗn hợp - Rating và sentiment không rõ ràng
+388,"mới mua bếp chưa được bao lâu, bây giờ 1 bếp đánh lửa kém, bật bếp 3,4 lần mới lên không biết điện máy xanh hỗ trợ không",2,Ngân,ĐMX,30,1,-0.6,Nhất quán tiêu cực,Hỗn hợp - Rating và sentiment không rõ ràng
+391,lửa bé không to bật ga lửa bị vàng làm nồi bị đen,2,La Doanh,ĐMX,30,1,0.0,Không rõ,Hỗn hợp - Rating và sentiment không rõ ràng
+394,mới xài được 5 ngày vỡ kính gọi bảo hành tuần chưa thấy bếp đâu nản thật sự,2,Bách,ĐMX,7,1,0.0,Không rõ,Hỗn hợp - Rating và sentiment không rõ ràng
+439,bếp mua gần 1 r nấu bị nổ vỡ kính mong được bảo hành hỗ trợ,2,Thư,ĐMX,240,1,0.0,Không rõ,Hỗn hợp - Rating và sentiment không rõ ràng
+450,"mua tháng, 1 bếp không bật lên được gọi tổng đài bảo hành không nghe máy",2,Lê Thị Cẩm Thuy,ĐMX,90,1,0.0,Không rõ,Hỗn hợp - Rating và sentiment không rõ ràng
+452,mới mua 1 tháng bị phựt lửa liên hệ bảo hành hoặc đổi trả hàng,2,Nguyễn,ĐMX,28,1,0.0,Không rõ,Hỗn hợp - Rating và sentiment không rõ ràng
+453,"bếp xai tệ quá, lửa vàng nấu bếp than đen nồi do bếp bị lỗi hay",2,Mai Nguyễn Quyết Thắng,ĐMX,60,1,-0.19999999999999998,Nhất quán tiêu cực,Hỗn hợp - Rating và sentiment không rõ ràng
+455,bêp đẹp mua chưa được 1 tháng 1 bếp bật không cháy,2,Phan Thị Thu Ngân,ĐMX,21,1,0.6,Mâu thuẫn,Hỗn hợp - Rating và sentiment không rõ ràng
+457,"bếp bị 1 ad,mới mua về tầm 4 ngày tưởg mới cháy chưa dùg tới nay",2,Bùi Thanh Tú,ĐMX,6,1,-0.6,Nhất quán tiêu cực,Hỗn hợp - Rating và sentiment không rõ ràng
+459,1 bếp bị ad mới mua hôm qua mở lửa nhỏ cháy mở lớn thù cháy 1,2,Bùi Văn Tín,ĐMX,1,1,-0.6,Nhất quán tiêu cực,Hỗn hợp - Rating và sentiment không rõ ràng
+461,bếp dùng từ hôm 15/6 đến nay 1 bị phụt lửa đỏ nấu hình ảnh 1 hiện tượng lửa không tốt mong được chăm sóc khách hàng hỗ trợ !,2,Vũ Đình Tùng,TGDĐ,21,1,-0.6,Nhất quán tiêu cực,Hỗn hợp - Rating và sentiment không rõ ràng
+493,mới mua chưa đk hôm nay nấu tự nhiên nó cứ bùng lửa to lên song tắt nó sì gas ý <br /> mong được phản hồi sớm,2,Đào Phương Thảo,ĐMX,150,1,0.0,Không rõ,Hỗn hợp - Rating và sentiment không rõ ràng
+497,mới mua 1 tháng đã không đánh lửa 1 gọi bảo hành đổi bếp bếp mới la <br />ại bị rò ga giá rẻ bếp nhanh hỏng không hài lòng,2,Lý,ĐMX,30,1,0.19999999999999998,Mâu thuẫn,Hỗn hợp - Rating và sentiment không rõ ràng
+582,"mẫu mã đẹp, nhân viên giao hàng, lắp ráp điện máy xanh cực kì nhiệt tình bếp dễ hỏng nhà mới dùng chưa tới 2 tháng đầu bật bếp bị bể, điện máy xanh phải đổi mới 1 hàng sunhouse chất lượng xuống",2,Lê Thị Phương Trinh,ĐMX,90,1,0.0,Không rõ,Hỗn hợp - Rating và sentiment không rõ ràng
+583,sản phẩm tạm được mẫu mã đẹp xài ga mạnh hao ga nơi sản xuất thương hiêu bếp ga vẽ hok ổn lắm,2,Nghĩa,ĐMX,7,1,0.6,Mâu thuẫn,Hỗn hợp - Rating và sentiment không rõ ràng
+658,mới mua mấy tháng đã không bật được hỏng 1 toàn phải châm lửa,2,Nguyễn Thị Huệ,ĐMX,150,1,-0.6,Nhất quán tiêu cực,Hỗn hợp - Rating và sentiment không rõ ràng
+733,mua xài mấy tháng đã hỏng máy bơm,2,Duong Thanh Tuan,ĐMX,330,1,-0.6,Nhất quán tiêu cực,Hỗn hợp - Rating và sentiment không rõ ràng
+736,dùng 7 tháng quạt không bơi nc lên được,2,Anh,ĐMX,180,1,0.0,Không rõ,Hỗn hợp - Rating và sentiment không rõ ràng
+739,quạt mua 27/03/2024 tới nay động cơ kêu lọc cọc khá lớn ở phần trục quay cánh quạt,2,Mr. Sơn,ĐMX,120,1,-0.6,Nhất quán tiêu cực,Hỗn hợp - Rating và sentiment không rõ ràng
+740,lúc giao làm sơ ý không kiểm tra kỹ nhận do liên hệ điện máy điện hỗ trợ lâu thể siêu thị đổi hoặc đem máy xem tình trạng máy bị bể không kêu nhận nhân viên qua xem lâu hẹn qua ngày hôm sau quạt do làm bận,2,Nguyễn Văn Lộc,ĐMX,1,1,0.6,Mâu thuẫn,Hỗn hợp - Rating và sentiment không rõ ràng
+766,xài được tháng không thấy bom nước lên được,2,Nguyễn Thị Minh Thi,ĐMX,30,1,0.0,Không rõ,Hỗn hợp - Rating và sentiment không rõ ràng
+767,mới mua chưa ji đã bảo hàng,2,Nguyễn Minh Trí,ĐMX,7,1,0.0,Không rõ,Hỗn hợp - Rating và sentiment không rõ ràng
+782,hao điện không cải thiện phòng còn nóng hơn,2,Huỳnh Ngọc Diệu,ĐMX,14,1,-0.6,Nhất quán tiêu cực,Hỗn hợp - Rating và sentiment không rõ ràng
+786,nhân viên tư vấn nhiệt tình chất lượng sản phẩm không mới xài hơn tuần xảy hỏng hỏng nút nguồn trả hàng cách vứt khoát,2,Chiến,ĐMX,14,1,-0.6,Nhất quán tiêu cực,Hỗn hợp - Rating và sentiment không rõ ràng
+794,"mới mua hôm qua, đổ nước nó chảy",2,Nguyễn Minh Thuận,ĐMX,1,1,0.0,Không rõ,Hỗn hợp - Rating và sentiment không rõ ràng
+812,mới mua chưa được 10 ngày hỏng bơm nước mát,2,NGUYỄN THỊ NGỌC ÂN,ĐMX,7,1,0.0,Không rõ,Hỗn hợp - Rating và sentiment không rõ ràng
+818,sản phẩm mua về 1 tuần bị rò nước nhắn tin zalo cửa hàng không phản hồi,2,Nhân,ĐMX,7,1,0.0,Không rõ,Hỗn hợp - Rating và sentiment không rõ ràng
+824,mua quạt về xài được tháng quạt không bơm nước lên được,2,Anh Trần Thanh Nhàn,ĐMX,30,1,0.0,Không rõ,Hỗn hợp - Rating và sentiment không rõ ràng
+829,sức gió yếu nhớt không bằng so quạt treo tường thông dụng nhựa tái chế nhìn dại khờ 1tr600k lên thương mại điện tử mua được quạt 130w giá chie 1tr100k bao gió lộng chiều hè,2,Đòn Ngọc Hùng,ĐMX,7,1,-0.6,Nhất quán tiêu cực,Hỗn hợp - Rating và sentiment không rõ ràng
+847,bơm nước chưa đầy quạt chảy nước nhiều,2,Hoàng Thi Thuy Oanh,ĐMX,7,1,0.0,Không rõ,Hỗn hợp - Rating và sentiment không rõ ràng
+13,nhận thấy chân bếp ngắn làm thanh ga chạm mặt bàn nồi nặng,3,Nguyễn Thị Hồng Liên,ĐMX,7,1,0.0,Không rõ,Hỗn hợp - Rating và sentiment không rõ ràng
+192,bếp tắt gaz bị phực,3,Nguyễn Thanh Ngân,ĐMX,365,1,0.0,Không rõ,Hỗn hợp - Rating và sentiment không rõ ràng
+195,cảm ơn công ty,3,Hoàng Thị Hương,ĐMX,7,1,0.0,Không rõ,Hỗn hợp - Rating và sentiment không rõ ràng
+261,bếp đun yếu không khoẻ lắm,3,Thu,ĐMX,7,1,-0.6,Mâu thuẫn,Hỗn hợp - Rating và sentiment không rõ ràng
+280,lửa cháy nhỏ bình thường,3,Tuấn,ĐMX,7,1,-0.6,Mâu thuẫn,Hỗn hợp - Rating và sentiment không rõ ràng
+281,"bếp đánh lửa không nhạy, bật tới bật lưu mấy lần mới lên lửa",3,Ngân,ĐMX,7,1,0.0,Không rõ,Hỗn hợp - Rating và sentiment không rõ ràng
+295,mới mua được 2 tháng bật không lên đã tự thay đánh lửa,3,Giáp,ĐMX,60,1,0.0,Không rõ,Hỗn hợp - Rating và sentiment không rõ ràng
+296,bếp nấu 2 lửa bé dẫn đến thời gian đun nấu lâu bất tiện mn cân nhắc nếu muốn nấu lửa to chọn loại bếp khác,3,Nguyễn Ngọc Anh,ĐMX,7,1,0.6,Mâu thuẫn,Hỗn hợp - Rating và sentiment không rõ ràng
+351,"bếp lên lửa yếu, nếu bếp trước 5 phút nấu đồ ăn bếp phải tới 10 phút",3,Trinh,ĐMX,7,1,-0.6,Mâu thuẫn,Hỗn hợp - Rating và sentiment không rõ ràng
+374,"dùng khá tốn gas, ngày nấu bữa sáng bữa tối hơn tháng đã bình gas",3,Phạm Cường,ĐMX,120,1,0.0,Không rõ,Hỗn hợp - Rating và sentiment không rõ ràng
+429,"lúc mua không kiểm tra núm vặn mang về nhà rồi,bật bếp 1 núm vặn trái vặn được đến 1nửa không vặn cỡ được còn núm phải xoay được cỡ ngại đổi dùng",3,Đào Nhật Linh,ĐMX,7,1,0.0,Không rõ,Hỗn hợp - Rating và sentiment không rõ ràng
+458,"giao hàng đúng thời hạn điều giao xong, mh chưa mua bình gas lúc sau bình gas mới biết bếp bật mãi mới lên được gọi nv xin đổi trả hên nv nhiệt tình đổi trả đêm mới mua 1 ngày không biết sau bền không? cầu mong nó bền vẻ đẹp bề nó",3,Lê Thị Hồng Châu,ĐMX,1,1,0.6,Mâu thuẫn,Hỗn hợp - Rating và sentiment không rõ ràng
+470,"nó rẻ thiêt 1 đổi 1, 1 xài bình thương tới nay mk đổi thứ 1 2 3 4 5 nó không đánh lửa được chuẩn bị đỗi thứ 6, được goi tổng đài la nv hỗc trợ ngay xài hãng thât mất công, công nhân viên đổi hoài tội nghịp mắc công mìnhh 5 đội ngũ nv về sản phẩm mk 3",3,Hồng,ĐMX,330,1,0.0,Không rõ,Hỗn hợp - Rating và sentiment không rõ ràng
+471,"co mua 1 cái, về sử dụng bị lỗi về hệ thống đánh lửa đổi mới bị về vấn đề sản phẩm lỗi <br />",3,Nguyễn Tùng Vinh,ĐMX,210,1,-0.6,Mâu thuẫn,Hỗn hợp - Rating và sentiment không rõ ràng
+483,hỏi bếp sunhouse nhà nó bị phải xì gas phựt lửa không cháy hỏi bảo hành,3,Trương Hữu Tài,ĐMX,270,1,0.6,Mâu thuẫn,Hỗn hợp - Rating và sentiment không rõ ràng
+523,"bếp dùng hay bị hỏng 1 bếp, sản phẩm dùng không được bền giá rẻ, dùng 1 thời gian bị muội",3,Thu,ĐMX,300,1,0.0,Không rõ,Hỗn hợp - Rating và sentiment không rõ ràng
+562,"mới mua bếp bếp nhìn đẹp,sang trọng mặt kính dễ lau chùi không biết lửa mạnh không vì chưa test bếp!không biết bếp bền không nữa?",3,Phan Minh Cường,ĐMX,1,1,0.6,Mâu thuẫn,Hỗn hợp - Rating và sentiment không rõ ràng
+600,"nhìn ở bếp gas đẹp hơn nhiều lua xanh, lượng gas tiêu thụ ít kèm bếp mặt kính cường lực nhình đẹp chắc chắn mua online lúc khuyến mãi khách hàng trung thành điện máy xanh chuc điện máy xanh càng ngày càng nhiều khách hàng hơn",3,Mai Đoàn,ĐMX,90,1,0.6,Mâu thuẫn,Hỗn hợp - Rating và sentiment không rõ ràng
+608,bếp dùng tạm được nút vặn nhựa không tốt mới dùng 2 tháng đã nứt dịch vụ chăm sóc khách hàng tốt,3,Nguyễn Hoàng Ngọc Bích,ĐMX,60,1,0.0,Không rõ,Hỗn hợp - Rating và sentiment không rõ ràng
+685,mình đã mua màu sắc và mẫu mã đẹp mắt kính cường lực sang trọng loại bếp mình mua màu đen sử dụng cũng khá sạch sẽ,3,Lương Thị KiềU My,ĐMX,60,1,0.6,Mâu thuẫn,Hỗn hợp - Rating và sentiment không rõ ràng
+735,"sd được 6 tháng , hôm nay quạt không bơm nước lên được hỗ trợ",3,Lê Thị Như Ngọc,ĐMX,210,1,0.0,Không rõ,Hỗn hợp - Rating và sentiment không rõ ràng
+737,"mua 20/8 đổi 1 lần do máy bơm , xài tới hôm nay trục quay kêu lọc cọc khá to, lên đọc đánh giá hỏng , không phải bị nghiên trải nghiệm không tốt mấy",3,Phương,ĐMX,30,1,-0.6,Mâu thuẫn,Hỗn hợp - Rating và sentiment không rõ ràng
+746,"quạt thiết kế dây điện ngu quá, dây vừa ngắn còn cao , dễ vấp té",3,Phi Lầu,ĐMX,90,1,0.0,Không rõ,Hỗn hợp - Rating và sentiment không rõ ràng
+754,mua được 1 tháng giờ bơm không lên nước hỗ trợ bảo hành không,3,Hiệp,ĐMX,30,1,0.0,Không rõ,Hỗn hợp - Rating và sentiment không rõ ràng
+759,"quạt xài được tầm 12 tháng không bơm nước được nữa, không biết gọi bảo hành",3,Lê Huỳnh Xuân Mai,ĐMX,30,1,0.0,Không rõ,Hỗn hợp - Rating và sentiment không rõ ràng
+761,"quạt không mát , không thấy rút nước , bị tràn",3,Minh,ĐMX,21,1,-0.6,Mâu thuẫn,Hỗn hợp - Rating và sentiment không rõ ràng
+764,"mua máy ở điện máy xanh can lộc, hà tĩnh mới được 1 tháng, giờ gọi bảo hành ở đâu",3,Võ Quốc Thắng,ĐMX,30,1,0.0,Không rõ,Hỗn hợp - Rating và sentiment không rõ ràng
+772,quạt không được mạnh lắm,3,Ngô Quốc Việt,ĐMX,7,1,-0.6,Mâu thuẫn,Hỗn hợp - Rating và sentiment không rõ ràng
+780,"gặp khó khăn 1 chút việc tháo vệ sinh miếng làm mát làm không khéo dễ làm hỏng miếng làm mát nhờn mấy chỗ ốc vít máy chạy khá ổn định, quạt gió tốt nhìn chung cơ bản đáp ứng nhu cầu",3,Nguyễn Thị Gấm,ĐMX,7,1,0.19999999999999998,Mâu thuẫn,Hỗn hợp - Rating và sentiment không rõ ràng
+788,quạt xài ổn lắm điều ồn phòng trọ nóng mát hơn quạt thường,3,Đặng Thị Kim Luyến,ĐMX,7,1,0.0,Không rõ,Hỗn hợp - Rating và sentiment không rõ ràng
+791,nút nguồn bị lỗi khá khó bấm còn được,3,Hưng Trần,ĐMX,7,1,-0.6,Mâu thuẫn,Hỗn hợp - Rating và sentiment không rõ ràng
+800,"quạt dùng khá mát, tiết kiệm điện phù hợp phòng nhỏ ở 12 người tuy nhiên, mới mua về vài hôm đã bị hỏng đèn ở nút bấm nguồn, xả nước thiết kế không được thuận tiện, dễ đóng cặn",3,Hà Văn Quang,ĐMX,14,1,0.19999999999999998,Mâu thuẫn,Hỗn hợp - Rating và sentiment không rõ ràng
+810,"mới mua dùng được 1 tuần lâu lâu suất hiện hiện tượng quạt kêu tiếng máy cày, khó chịuvì lúc kêu lúc không khó đem đổi",3,ĐỖ HOÀNG VŨ,ĐMX,14,1,-0.3,Mâu thuẫn,Hỗn hợp - Rating và sentiment không rõ ràng
+814,quạt dùng vài ngày mùi hôi ẩm mốc thay nước hằng ngày không hiệu quả việc khử mùi vệ sinh khá khó khăn phải gỡ thân máy mới chà rửa được thiết kế chưa hợp lý máy bơm sử dụng được tầm 3 tuần bị hỏng không bơm được nước,3,Tam,ĐMX,14,1,-0.6,Mâu thuẫn,Hỗn hợp - Rating và sentiment không rõ ràng
+825,xài lần đầu thấy mát xài 2hôm thấy không mát mấy mặc dù sát người,3,Nguyễn Thị Kiều Hương,ĐMX,7,1,0.0,Không rõ,Hỗn hợp - Rating và sentiment không rõ ràng
+858,"sản phầm quạt nó kiu các thanh gió tè tè khó chịu, quạt sd tỏng không gian mở thấy thoáng mát, còn phòng kín cảm thấy nó nóng bí hầm hơn 2 viên đá khô khá tệ, giữ lạnh không lâu, kích cỡ lớn so ngăn",3,Đạo,ĐMX,1,1,-0.3,Mâu thuẫn,Hỗn hợp - Rating và sentiment không rõ ràng
+909,"tiếc mua onl không đến xem quạt trước, nước phải đổ ở xuống nhà sản xuất không thiết kế cửa cạnh thùng chứa nước tiện hơn",3,CÚC,ĐMX,7,1,0.6,Mâu thuẫn,Hỗn hợp - Rating và sentiment không rõ ràng
+938,"máy chạy ổn 4 thứ biết trước mua nước đổ ở cao chứ không nắp ở các quạt khác các con tắt rời rạc nhau về chức năng quạt không chạy nhà con nhỏ nó mở máy bơm, nút xoay cánh quạt nó chạy suốt ngày phần máy bơm nước rút không vì lỗ thoát nhỏ bánh xe chân tệ",3,Huỳnh Cát,ĐMX,7,1,0.0,Không rõ,Hỗn hợp - Rating và sentiment không rõ ràng
+31,mua bếp còn bảo hành tới thág 3 2025 bếp bị lưa đỏ nhiều giờ muốn bao hành liên hệ bằng cách,4,Võ Trung Trực,ĐMX,90,1,0.0,Không rõ,Hỗn hợp - Rating và sentiment không rõ ràng
+46,"bếp ổn, đẹp ngọn lửa chưa phải nhờ thợ chỉnh",4,Thủy,ĐMX,7,1,0.6,Nhất quán tích cực,Hỗn hợp - Rating và sentiment không rõ ràng
+91,chưa dùng nhiều cảm nhận hàng tạm ổn,4,Lê Thị Kim Ngân,ĐMX,7,1,0.6,Nhất quán tích cực,Hỗn hợp - Rating và sentiment không rõ ràng
+224,tạm thời đẹp mắt tốt chờ thêm tg su dung bảo hành hãng ntn,4,Nguyễn Văn Thuật,ĐMX,7,1,0.6,Nhất quán tích cực,Hỗn hợp - Rating và sentiment không rõ ràng
+251,bếp tốt đẹp nhân viên giao hàng nhanh miễn phí lắp đặt cảm ơn dienmayxanh,4,Đặng Thị Thúy Nga,ĐMX,7,1,0.6,Nhất quán tích cực,Hỗn hợp - Rating và sentiment không rõ ràng
+478,"bếp đẹp, lửa đều, nhân viên nhiệt tình còn ủng hộ tiếp nè vvvvvvvvvvvvvvvvvvvvv",4,Linh,ĐMX,1,1,0.6,Nhất quán tích cực,Hỗn hợp - Rating và sentiment không rõ ràng
+481,thiết kế đẹp mỗi tội mới mua dùng chưa được tháng bếp bật không lên lửa bật lúc lên lúc không không rõ chế độ bảo hành,4,Anh Bình,ĐMX,21,1,0.6,Nhất quán tích cực,Hỗn hợp - Rating và sentiment không rõ ràng
+491,ms mua mẹ kêu gas nhỏ điện máy xanh kt được không hàng giao chuẩn không,4,Nguyễn Quốc Trung,ĐMX,14,1,-0.6,Mâu thuẫn,Hỗn hợp - Rating và sentiment không rõ ràng
+492,"mới dùng được 2 tháng, thiết kế đẹp, mỏng nhẹ, dễ lau chùi, tuy nhiên điều khó chịu bếp khó đánh lửa mới đầu bật 1 đến 2 lần được, hiện phải bật bật 4 đến 5 lần gây rò gas nguy hiểm tốn gas dù cung 4",4,Long,ĐMX,60,1,-0.19999999999999998,Mâu thuẫn,Hỗn hợp - Rating và sentiment không rõ ràng
+495,mua đúng đợt sale còn 390 dùng được gần tốt bồ rẻ lắm mọi người mua chờ sale nửa mua tiếp,4,NGUYỄN VĂN CƯỜNG,ĐMX,300,1,0.6,Nhất quán tích cực,Hỗn hợp - Rating và sentiment không rõ ràng
+525,"bếp hình thức đẹp, trang nhã, hiện đại lửa cháy xanh, đều, điều chỉnh thuận tiện giá dễ chịu độ bền phải qua thời gian mới khẳng định được nhân viên giao dịch ở shop nhân viên lắp đặt nhiệt tình, chu đáo thân thiện điện máy xanh đã gây được cảm tình tốt mong các mãi phát huy !",4,Hoàng Việt Hải,ĐMX,1,1,0.36,Nhất quán tích cực,Hỗn hợp - Rating và sentiment không rõ ràng
+532,sản phẩm thiết kế đẹp nhỏ gọn hợp không gian bếp bảo hành 1 lỗi đổi sản phẩm mới yên tâm hài lòng sử dụng sản phẩm,4,Lê Quốc Huy,ĐMX,1,1,0.0,Không rõ,Hỗn hợp - Rating và sentiment không rõ ràng
+538,mới mua bếp gas hôm qua nhân dịp khuyến mãi <br />thanh toán qua zalopay giảm còn 365 000 ngàn nhân viên phục vụ nhiệt tình bếp ga lớp kính nhìn khá đẹp chưa biết xài bền không 1 thời gian sau mới biết được,4,Phát,ĐMX,1,1,0.6,Nhất quán tích cực,Hỗn hợp - Rating và sentiment không rõ ràng
+539,bếp đẹp mất kính dễ lâu chùi hệ thống đánh lửa nhạy chế độ bảo hành lâu dài nhân viên phục vụ nhiệt tình cảm ơn điện máy xanh,4,Mỹ,ĐMX,1,1,0.0,Không rõ,Hỗn hợp - Rating và sentiment không rõ ràng
+568,mới mua nói chung dùng tạm được lửa nhỏ nói chung binh thương dùng tạm,4,Trịnh Văn Thịnh,ĐMX,60,1,0.0,Không rõ,Hỗn hợp - Rating và sentiment không rõ ràng
+571,"bếp ổn lắm nút vặn dễ bị vỡ mặt kinh ổn dễ lau chùi vệ sinh , sạch",4,Lê Đức Quý Tài,ĐMX,120,1,0.6,Nhất quán tích cực,Hỗn hợp - Rating và sentiment không rõ ràng
+581,"sản phẩm đẹp, xuống mức không bị tắt lửa! nhân viên nhiệt tình, xài thấy ổn! mua đồ ở điện máy xanh cảm thấy yên tâm",4,Nguyễn Văn Anh Tuấn,ĐMX,7,1,0.6,Nhất quán tích cực,Hỗn hợp - Rating và sentiment không rõ ràng
+588,"bếp ga bé 1 chút lửa ổn nhân viên giao hàng nhiệt tình, phong cách phục vụ điện máy xanh khó siêu thị theo kịp",4,Đào Đức Thành,ĐMX,7,1,0.0,Không rõ,Hỗn hợp - Rating và sentiment không rõ ràng
+594,"sản phẩm nói chung ổn, đẹp, bền dể vệ sinh lau chùi, mua hàng được giao tận nhà bảo hành tận nơi",4,Nguyễn Thị Hồng Cam,ĐMX,120,1,0.6,Nhất quán tích cực,Hỗn hợp - Rating và sentiment không rõ ràng
+598,"lửa xanh khá đều, không đen đáy nồilửa tản , tiết kiệm ga sử dụngnhân viên giao hàng nhiệt tình",4,Nguyễn Thị Quỳnh,ĐMX,30,1,0.0,Không rõ,Hỗn hợp - Rating và sentiment không rõ ràng
+628,"bếp thiết kế đẹp, mặt kính dễ lau chùi không bị dính loại vừa túi tiền",4,Nguyễn Văn Trường,ĐMX,150,1,0.6,Nhất quán tích cực,Hỗn hợp - Rating và sentiment không rõ ràng
+645,bếp thiết kế đẹp mặt kính sạch dễ lau chùi vận hành tốt nhân viên tư vấn nhiệt tình cảm ơn điện máy xanh,4,Khách Lấy Bếp Gas,ĐMX,150,1,0.6,Nhất quán tích cực,Hỗn hợp - Rating và sentiment không rõ ràng
+647,"mua bếp mình được ưu đãi tốt, mặt bếp bằng kính rất dễ lau chùi nhân viên giao hàng nhanh và rất nhiệt tình, mình rất thích thái độ phục vụ của nhân viên",4,Nguyen Thien Trang,ĐMX,240,1,0.6,Nhất quán tích cực,Hỗn hợp - Rating và sentiment không rõ ràng
+660,mua lần đầu bị lỗi 1 đã được đổi mới về xài tốt chưa thấy hỏng hỏng nửa,4,Vĩnh,ĐMX,120,1,0.0,Không rõ,Hỗn hợp - Rating và sentiment không rõ ràng
+664,"sản phẩm thiết kế đẹp,ngọn lửa xanh,nhưng chưa đầu hâm chưa tối ưu được phần tiết kiệm gas",4,Quảng Hùng Quang,ĐMX,150,1,0.6,Nhất quán tích cực,Hỗn hợp - Rating và sentiment không rõ ràng
+725,"gas lên đều, bề măt kính cường lực đẹp, vệ sinh dễ dàng nút bật tắt cứng kêu lớn",4,Chu Thi My,ĐMX,60,1,0.0,Không rõ,Hỗn hợp - Rating và sentiment không rõ ràng
+753,"mới mua bật lên quạt chế độ làm mát mát thiệt nước văng mưa, chờ bảo hành mong bảo hành xong xài tốt,chớ chưa j",4,Chị Lý,ĐMX,1,1,0.6,Nhất quán tích cực,Hỗn hợp - Rating và sentiment không rõ ràng
+778,"quạt mát, gió mát ổn hơn so vs quạt thường tuy nhiên, quạt phù hợp 1 người vì khá nhỏ, nếu lan toả dùng senko đứng, còn mát 1 người tầm 3x3 ô gạch quạt oke ngăn đựng đá khô nhỏ nhanh tan lắm",4,Nguyễn Như Quỳnh,ĐMX,7,1,0.6,Nhất quán tích cực,Hỗn hợp - Rating và sentiment không rõ ràng
+817,bỏ đá khô lâu lâu bị điện giật nhẹ bật chế độ nước nước xuống cánh quạt,4,Nhật Trường,ĐMX,7,1,-0.6,Mâu thuẫn,Hỗn hợp - Rating và sentiment không rõ ràng
+850,mua cảm giác không khác quạt gió mấy thể trả bù thêm tiền lên máy lạnh cũ không shop,4,Thành Dương Khang,ĐMX,4,1,0.0,Không rõ,Hỗn hợp - Rating và sentiment không rõ ràng
+884,quạt mát bánh xe khó đẩy mới xài không bao lâu đã gãy bánh xe vì phần giữa bánh xe mỏng bánh xe cứng khó đẩy dễ hỏng giờ phải tìm mua bánh xe thay chưa biết khu vực gần nhà bán hay không trừ 1 phần bánh xe,4,Hiền,ĐMX,7,1,-0.12,Không rõ,Hỗn hợp - Rating và sentiment không rõ ràng
+893,quạt kêu do tấm lưới lọc bắt lỏng,4,Vũ Quang Vinh,ĐMX,7,1,-0.6,Mâu thuẫn,Hỗn hợp - Rating và sentiment không rõ ràng
+896,xài được thág s quay qạt n bị đứng yên chỗ,4,Lý Thiện Hùng,ĐMX,30,1,0.0,Không rõ,Hỗn hợp - Rating và sentiment không rõ ràng
+10,điện máy xanh đã nhân viên khắc phục sự cố bếp bị lửa đỏ nhanh chóng dịch vụ hậu bán tuyệt vời,5,Duong Thuong Nguyen,ĐMX,150,1,0.6,Nhất quán tích cực,Hỗn hợp - Rating và sentiment không rõ ràng
+12,mới mua mặt kính nó nức bảo hành được không ad số điện thoại xxxx042302,5,Trần Duy Tân,ĐMX,1460,1,0.0,Không rõ,Hỗn hợp - Rating và sentiment không rõ ràng
+193,hài lòng về sản phẩm chế độ bảo hành điện máy xanh,5,Lê Phú Thuận,ĐMX,7,1,0.0,Không rõ,Hỗn hợp - Rating và sentiment không rõ ràng
+235,"mới dùng cảm thấy ổn , dùng lâu chưa biết",5,Đỗ Thị Mai,ĐMX,7,1,0.6,Nhất quán tích cực,Hỗn hợp - Rating và sentiment không rõ ràng
+352,"tới hiện tốt, lửa xanh, gas còn bền hay không sau mói biết được",5,Nguyễn Khắc Thông,ĐMX,7,1,0.6,Nhất quán tích cực,Hỗn hợp - Rating và sentiment không rõ ràng
+375,cảm ơn đã mang bếp ga đến mọi gđ,5,Nguyenvanlinh,ĐMX,7,1,0.0,Không rõ,Hỗn hợp - Rating và sentiment không rõ ràng
+431,bếp ga đôi lửa cháy rất xanh và cháy đều gia đình rất thích dùng bếp ga hàng này,5,Trịnh Văn Hùng,ĐMX,14,1,0.0,Không rõ,Hỗn hợp - Rating và sentiment không rõ ràng
+444,sản phẩm tốt chưa dài lâu chưa biết độ bền lửa còn đỏ nấu thấy nhanh,5,Võ Thanh Hải,ĐMX,7,1,0.6,Nhất quán tích cực,Hỗn hợp - Rating và sentiment không rõ ràng
+448,"lò đẹp,nhưng lớp cao su màu xanh chổ lò đốt bị bóc trước đó,lửa cháy đỏ dù nhiều lần chỉnh nói chung được 5*",5,Phan Văn Hiệp,ĐMX,7,1,0.0,Không rõ,Hỗn hợp - Rating và sentiment không rõ ràng
+469,"thấy mọi người kêu lỗi đánh lửa đánh giá 3* tội hãng, đã mua bếp ở điện máy xanh, gọi nv cửa hàng gas đến lắp, bật gas lỗi lửa không đều, sau dùng tay chỉnh bếp gas, ổn còn bảo nhiều nhân viên điện máy xanh lắp đặt không biết chỉnh này, tưởng lỗi nhà sản xuất",5,Phạm Hùng Cường,ĐMX,7,1,-0.36,Mâu thuẫn,Hỗn hợp - Rating và sentiment không rõ ràng
+487,bếp bị lỗi đúng dịp tết gọi bảo hành tới ngay ngày sau ktra được đổi bếp mới nhân viên điện máy xanh nhiệt tình trách nhiệm ủng hộ điện máy xanh,5,Phùng Thị Mai Hoa,ĐMX,7,1,-0.6,Mâu thuẫn,Hỗn hợp - Rating và sentiment không rõ ràng
+496,"sản phẩm đánh lửa dễ, lửa lên đều, thiết kế mỏng sang trọng,đẹp chế độ bảo hành sản phẩm tốt",5,HỒ THỊ HẰNG,ĐMX,3,1,0.6,Nhất quán tích cực,Hỗn hợp - Rating và sentiment không rõ ràng
+498,mới nhận hàng hôm qua 390k giảm thêm 59k nhân ngày sinh nhât rẻ còn đẹp không phải bàn,5,Huỳnh Ngọc Lũy,ĐMX,1,1,0.6,Nhất quán tích cực,Hỗn hợp - Rating và sentiment không rõ ràng
+513,"sản phẩm đẹp,chưa dùng lâu chưa biết với 390k thì quá tốt,giao hàng nhanh,lắp đặt cũng chuyên nghiệp ở thanh xuân,hà nôi",5,Anh Ngọc,ĐMX,1,1,0.6,Nhất quán tích cực,Hỗn hợp - Rating và sentiment không rõ ràng
+530,"sản phẩm mới mắt sunhouse mẫu mã đẹp , mặt kính dễ vệ sinh , sáng bóng,núm đánh lữa bật dễ dàng, lửa cháy to không bị đỏ, nhân viên tư vấn nhiệt tình, hài lòng về sản phẩm bếp ga",5,Hạnh,ĐMX,1,1,0.0,Không rõ,Hỗn hợp - Rating và sentiment không rõ ràng
+542,"bếp gas đẹp, kính sạch sẻ, tiết kiệm gas, lửa đẹp, bền, bảo hành oke, chưa bao hành vì sản phẩm tốt mua sản phẩm điện máy xanh, hàng hoá oke",5,PHAN THAI THACH,ĐMX,240,1,0.6,Nhất quán tích cực,Hỗn hợp - Rating và sentiment không rõ ràng
+545,sản phẩm chất lượng dùng ổn mẫu mã đẹp phục vụ tốt <br />chế độ đổi trả bảo hành tốt,5,Nguyễn Thị Giang,ĐMX,330,1,0.6,Nhất quán tích cực,Hỗn hợp - Rating và sentiment không rõ ràng
+551,"sản phẩm lửa đều, to nhỏ dễ vặn màu đen cảm giác sạch, kiềng bếp tháo vô tháo dễ dàng thuận tiện việc vệ sinh hài lòng về sản phẩm",5,Ngọc,ĐMX,150,1,0.6,Nhất quán tích cực,Hỗn hợp - Rating và sentiment không rõ ràng
+559,bếp gas nhìn đẹp sang trọng mặt gương sáng dễ lau chùi xài ít hao gas chế độ bảo hành điện máy xanh tốt nhân viên vui vẻ thích mua hàng ở điện máy xanh,5,Phạm Hoàng Nhân,ĐMX,240,1,0.6,Nhất quán tích cực,Hỗn hợp - Rating và sentiment không rõ ràng
+560,"sản phẩm thiết kế đẹp,mặt kính dễ dàng vệ sinh đánh lửa nhạy ngọn lửa cháy xanh nhân viên phục vụ tận tình chu đáo",5,Anh Cường,ĐMX,1,1,0.0,Không rõ,Hỗn hợp - Rating và sentiment không rõ ràng
+564,sản phẩm thiết kế đẹp nhỏ gọn hợp không gian bếp bảo hành 1 lỗi đổi sản phẩm mới yên tâm hài lòng sử dụng sản phẩm,5,Chu Thị Định,ĐMX,300,1,0.0,Không rõ,Hỗn hợp - Rating và sentiment không rõ ràng
+576,bếp nhìn sang chảnh bề mặt kính dễ lau chìu tiện lợi tránh bị rỉ sét do chiên đồ,5,Le Minh Duy,ĐMX,7,1,0.6,Nhất quán tích cực,Hỗn hợp - Rating và sentiment không rõ ràng
+592,"sản phẩm màu đẹp,bền,rẻ,chất lượng tuyệt vời đáng mua chế độ bảo hành tốt",5,A Lợi,ĐMX,270,1,0.6,Nhất quán tích cực,Hỗn hợp - Rating và sentiment không rõ ràng
+610,kiềng rời dễ vệ sinh bếp đun tiết kiệm ga cảm thấy hài lòng sản phẩm dùng ổn ngọn lửa xanh đun nấu nhanh,5,Hoàng Văn Tú,ĐMX,300,1,0.6,Nhất quán tích cực,Hỗn hợp - Rating và sentiment không rõ ràng
+614,"bếp dùng ổn định nhiệt đều, mạnh kích thước gọn gàng bề mặt bếp dễ dàng lau dọn, kiềng không bị ảnh hưởng bởi nhiệt hài lòng về sản phẩm",5,Luân,ĐMX,240,1,0.6,Nhất quán tích cực,Hỗn hợp - Rating và sentiment không rõ ràng
+620,"bếp dùng ổn định nhiệt đều, mạnh kích thước gọn gàng bề mặt bếp dễ dàng lau dọn, kiềng không bị ảnh hưởng bởi nhiệt hài lòng về sản phẩm",5,Lê Vũ Huy,ĐMX,21,1,0.6,Nhất quán tích cực,Hỗn hợp - Rating và sentiment không rõ ràng
+622,bếp gas sunhouse shb 201mt thiết kế đẹp đầu đốt tốt tiết kiệm gas bảo hành tốt,5,Nguyễn Hứa Vũ Phong,ĐMX,240,1,0.6,Nhất quán tích cực,Hỗn hợp - Rating và sentiment không rõ ràng
+639,lúc mua 390k bếp dùng tốt nhìn sang vì mặt bằng kính bảo hàng 1 dổi 1 1 ủng hộ điện máy xanh,5,Chị Loan,ĐMX,180,1,0.6,Nhất quán tích cực,Hỗn hợp - Rating và sentiment không rõ ràng
+669,vừa mới nhận hàng hồi trưa hài lòng sản phẩm lửa tin tưởng sản phẩm sunhouse tin tưởng điện máy xanh 2 nhân viên giao hàng vui tính nhiệt tình lắp đặt sản phẩm chuyên nghiệp,5,Đặng Thanh Huy,ĐMX,1,1,0.0,Không rõ,Hỗn hợp - Rating và sentiment không rõ ràng
+670,"sản phẩm thiết kế dẹp, chắc chắn, mặt kính dễ lau chùi, chất lượng, chế độ bảo hành tốt nhân viên tư vấn giới thiệu sản phẩm nhiệt tình thân thiện",5,Anh Đức Anh,ĐMX,150,1,0.6,Nhất quán tích cực,Hỗn hợp - Rating và sentiment không rõ ràng
+690,chất lượng bếp tốt dùng đỡ hao ga thật tuyệt vời mặt bếp bằng kính dễ vệ sinh đánh lửa tốt cảm ơn điện máy xanh!,5,Đặng Văn Thắng,ĐMX,180,1,0.6,Nhất quán tích cực,Hỗn hợp - Rating và sentiment không rõ ràng
+704,sản phẩm tốt ít hao gas phục vụ tốt mặt kính đẹp bền dễ lau chùi tuy nhiên đôi lúc bị kẹt nút đánh lửa,5,CÔNG TY TNHH NEW WANLI VIỆT NAM,ĐMX,120,1,0.6,Nhất quán tích cực,Hỗn hợp - Rating và sentiment không rõ ràng
+727,sản phẩm bếp ga đẹp mặt kính bóng lửa cháy không bị đen son mặt kính chịu cường lực hoa văn trang trí sắc sảo sản phẩm sunhouse tin tưởng,5,Võ,ĐMX,90,1,0.0,Không rõ,Hỗn hợp - Rating và sentiment không rõ ràng
+833,"quạt dùng tốt mát, tuy nhiên vì công suất nhỏ phù hợp cá nhân tầm hoạt động tầm 2 3m mát nhất các bác cân nhắc mua nha, về quạt dùng tốt không vấn đề nhiệt đồ trời tầm 35 37 độ quạt gió cỡ 28 29 độ dùng máy đo",5,Phạm Minh Duy,ĐMX,7,1,0.6,Nhất quán tích cực,Hỗn hợp - Rating và sentiment không rõ ràng
+21,mua tặng người tự nhiên bể kính muối mặt muối mặt không ý các đánh giá 1 sai lầm,1,Cường,ĐMX,28,2,0.0,Không rõ,"Hài lòng - Rating cao, sentiment tích cực"
+171,"bếp nhỏ, nhẹ phòng phành chất lượng cực tệ, kiềng bếp xộc xệch, lỏng lẻo sản phẩm giá trị thật xứng đáng bằng 1/3 giá trị bán hiện",1,Vương Sơn,ĐMX,7,2,-0.6,Nhất quán tiêu cực,"Hài lòng - Rating cao, sentiment tích cực"
+363,đặt hàng tên tuấn gửi nam đánh giá,1,NGUYỄN THANH TUẤN,ĐMX,7,2,0.0,Không rõ,"Hài lòng - Rating cao, sentiment tích cực"
+88,"giá thành lúc sale rẻ, lên lửa bình thường 1 bếp muốn bật lên phải mồi lửa",3,Huyền Trang,ĐMX,120,2,0.6,Mâu thuẫn,"Hài lòng - Rating cao, sentiment tích cực"
+420,"dùng khá ổn, giá rẻ ship lắp đặt tận nhà",3,Lương Thị Huyền,ĐMX,7,2,0.6,Mâu thuẫn,"Hài lòng - Rating cao, sentiment tích cực"
+488,bếp gas giá rẻ sunhouse shb 201mt hình thức bếp đẹp mới còn đã hỏng mới dùng được 2,3,Hưởng,ĐMX,730,2,0.19999999999999998,Mâu thuẫn,"Hài lòng - Rating cao, sentiment tích cực"
+636,"giá rẻ, thiết kế đẹp minh thấy mặt kính dễ bong ngọn lửa nhỏ nấu đong người bất tiện được nhân vien phục vụ nhiệt tình thân thiện",3,Thảo,ĐMX,270,2,0.6,Mâu thuẫn,"Hài lòng - Rating cao, sentiment tích cực"
+724,"bếp ga giá mềm, tuy nhiên nhanh gỉ lúc lên lửa không đều, phải bật lúc mới lên được lửa khắp bếp lửa nhỏ",3,Vũ Ngọc Chức,ĐMX,60,2,0.0,Không rõ,"Hài lòng - Rating cao, sentiment tích cực"
+726,"bếp ga dáng đẹp, giá hợp lý nút vặn dễ bị hỏng giao hàng nhanh, phục vụ chu đáo",3,Nguyễn Thư,ĐMX,21,2,0.19999999999999998,Mâu thuẫn,"Hài lòng - Rating cao, sentiment tích cực"
+122,sản phẩm tốt giá phải chăng,4,Anh Thái,TGDĐ,7,2,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+134,bếp gas dùng ổn giá rẻ giao hàng nhanh,4,Lê Huyền My,TGDĐ,7,2,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+223,"bếp tốt, phù hợp giá",4,Hải,ĐMX,7,2,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+310,"sản phẩm tốt, giá hợp lí!",4,Hồ Nguyễn Trí Chơn,ĐMX,7,2,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+329,sản phẩm ổn giá hợp lý,4,Đoàn Văn Ký,ĐMX,1095,2,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+345,sản phẩm ổn giá rẻ,4,Trần Thị Kim Phúc,ĐMX,7,2,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+348,tạm được giá tiewnf,4,Trương Văn Chen,ĐMX,365,2,0.0,Không rõ,"Hài lòng - Rating cao, sentiment tích cực"
+367,"dùng được, giá tiền phù hợp nhân viên giao hàng thân thiện",4,Ngô Thị Thiệp,ĐMX,7,2,0.0,Không rõ,"Hài lòng - Rating cao, sentiment tích cực"
+411,tốt so giá tiền,4,Mai Văn Hà,ĐMX,365,2,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+438,"nói chung mức giá không đòi hỏi cao tia lửa đều, nấu nóng nhanh",4,Trần Thị Thanh Tâm,ĐMX,30,2,0.0,Không rõ,"Hài lòng - Rating cao, sentiment tích cực"
+462,"sử dụng tốt, giá thành hợp lý, vận chuyển nhanh dịch vụ tốt mua online được giá ưu đãi sử dụng lâu xem",4,Lê Thị Mỹ Liên,TGDĐ,14,2,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+464,"khá hài lòng về chất lượng hiện tại, giá ổn, xài lâu đánh giá khác quan hơn",4,Võ Văn Toàn,TGDĐ,5,2,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+468,"đẹp, giá phải chăng độ bền time kiểm chứng nhân viên giao hàng nhiệt tình",4,Nguyễn Xuân Huy,ĐMX,1,2,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+499,may mới mua hôm qua được giá khuyến mãi 355 000 nay lên 590 000 mẫu mã đẹp ổn mọi người mua dùng,4,Anh Hoàng,ĐMX,1,2,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+501,vừa nhận hàng khá đẹp nhỏ gon mặt kính sáng bóng mong la hàng bền nhân viên khá nhiêt tinh giá re,4,Vũ Văn Thìn,ĐMX,1,2,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+511,"ngọn lửa xanh,nấu nhanh, bếp nhỏ gọn,giá vừa phải,trước mắt thấy dùng tốt,nhưng chưa biết tốn nhiều ga không",4,Chi Thảo,ĐMX,14,2,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+563,"bếp dùng tốt, ổn định, khá bền, giá hợp lý",4,Vuvannam,ĐMX,4,2,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+566,bếp thiết kế bằng kính đẹp giá phải chăng lữa ổn dễ sử dụng dễ vệ sinh <br />hàng đáng mua,4,Nguyễn Lê Nghì,ĐMX,300,2,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+570,"sản phẩm giá rẻ giasg đẹp, xài ổn định, mặt bếp kính dễ lau chùi, bảo hành 1 ổn, hài lòng",4,Ngữ,ĐMX,240,2,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+572,"vừa mới dùng được gần tháng, lửa mạnh phù hợp giá tiền đáng mua mọi người tham khảo",4,Đỗ Thanh Nhí,ĐMX,14,2,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+577,"sản phẩm tốt, lửa ổn tầm giá nhân viên nhiệt tình thân thiện hài lòng",4,Cao Thanh Thảo,ĐMX,28,2,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+587,"giá phù hợp chất lượng tốt sunhouse hàng gia dụng bình dân, không xuất sắc tạm được phù hợp túi tiền đa số ng việt nam!",4,Đào Văn Dinh,ĐMX,30,2,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+597,mẫu mã đẹp hương hiệu nổi tiếng giá hành rẻ dể sử dụng chất liệu tốt độ bền cao,4,NGUYỄN PHÚ TÂN,ĐMX,2,2,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+607,thương hiệu tốt sản phẩm chất lượng tầm giá mẫu mã đẹp về màu sắc lẫn thiết kế,4,Anh Tuấn,ĐMX,30,2,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+621,"màu sắc trang nhã , ít bám bẩn đầu đốt đồng thau sử dụng trình đun nấu không tình trạng bám đen đáy nồi giá bình dân phù hợp các ở trọ làm công nhân nhân viên điện máy xanh khỏi phải nói về trình phục vụ lẫn giao hàng ổn",4,Võ Minh Nghĩa,ĐMX,270,2,0.0,Không rõ,"Hài lòng - Rating cao, sentiment tích cực"
+627,"sản phẩm sử dụng tốt,thiết kế gọn giá mềm phù hợp gia đình tôi,tôi thích sản phẩm",4,Nguyễn Thị Bạch Yến,ĐMX,240,2,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+629,"bếp giá rẻ, dùng an toàn, lửa lên sang trọng phù hợp gia đình trẻ sử dụng",4,Bui Thị Lộc,ĐMX,60,2,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+631,tầm giá nàyok bếp thiết kế vừa bếp dể vệ sinh lau chùi bậc lữa xanh đựơc bảo hành 1 củng an tâm mặt kính dễ lau chùi nói chung hài lòng,4,Vân,ĐMX,180,2,0.0,Không rõ,"Hài lòng - Rating cao, sentiment tích cực"
+633,"bếp dùng ổn, lắp đặt ship nhanh chong dù trời mưa gió tốt dòng giá thấp",4,Tuấn,ĐMX,1,2,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+634,"giá hợp lý phù hợp túi tiền , thiết kế mặt kính sạch, vệ sinh dễ dàng chế độ bảo hành tốt",4,Cúc,ĐMX,240,2,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+635,"bếp ga thiết kế mặt kiếng sang trọng chịu lực, chịu nhiệt tốt, dễ lau chùi giá mềm phù hợp vs mọi gia đình",4,TRAN THI NGOC THAM,ĐMX,150,2,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+637,"giá rẻ chất lượng ổn, dùng ổn phù hợp gia đình trẻ giao hàng nhanh, thân thiện dịch vụ ổn 4 sản phẩm",4,Mr Thương,ĐMX,240,2,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+646,"bếp gas mẫu mã đẹp mắt, giá thành khá rẻ, sử dụng tốt dễ dàng vệ sinh, ít hao gas",4,Dung,ĐMX,270,2,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+667,"bếp sử dụng tốt , dễ vệ sinh , chính sác bảo hành tốt, lỗi được đổi bếp mới , thích sẩn phẩm này, giá hợp lý",4,Phùng Văn Tiền,ĐMX,90,2,0.3,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+687,"giá thành hợp lí, mặt kính dễ dàng vệ sinh, lửa lên đều, tiết kiệm ga, bảo hành tốt",4,Vân,ĐMX,210,2,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+701,"thiết kế đẹp, sang trọng tuy nhiên lòng bếp khó vệ sinh chất lượng tốt, phù hợp giá tiền",4,Nguyễn Thị Hồng Nga,ĐMX,150,2,0.3,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+705,"sản phẩm thiết kế trẻ trung, tháo lắp vệ sinh dễ dàng, đã sử dụng được 4 tháng thấy xài tốt mức giá phù hợp tầm trung",4,Chị Lan,ĐMX,90,2,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+707,giá hợp lý người tiêu dùng thiết kế bề mặt kính kiềng rời dễ vệ sinh bếp đun tiết kiệm ga cảm thấy hài lòng sản phẩm dùng ổn,4,Hằng,ĐMX,210,2,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+708,"sau thời gian sử dụng thấy hài lòng sản phẩm này, lửa đều, mặt kính ít bị trầy, nói chung mức giá phù hợp các sinh viên",4,Đinh Văn Sang,ĐMX,120,2,0.0,Không rõ,"Hài lòng - Rating cao, sentiment tích cực"
+710,mặt kính dễ lau mặt trước nhìn giống kính không phải kính giá tốt,4,Trần Trung Anh,ĐMX,120,2,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+718,hài lòng bếp đã mua bếp giá hợp lý dễ dàng vệ sinh tiếp tục ủng hộ điện máy xanh,4,Diệu Nhân,ĐMX,90,2,0.0,Không rõ,"Hài lòng - Rating cao, sentiment tích cực"
+729,sử dụng tốt tầm giá bật lữa nhạy lửa cháy xanh giá phải chăng bảo hành,4,Lê Hữu Phước,ĐMX,180,2,0.0,Không rõ,"Hài lòng - Rating cao, sentiment tích cực"
+809,ở trọ ca đêm về quạt mát 1 tí nhân viên giao hàng thân thiện giá nói chung oki,4,Huyền Trân,ĐMX,14,2,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+839,"quạt xài ổn, không hao nc ổn tầm giá",4,Lê Anh Tuấn,ĐMX,7,2,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+40,"sản phẩm ổn, hợp giá tiền",5,Trâm Ngô,ĐMX,14,2,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+59,"bếp dùng tốt, giá bình dân",5,Võ Hoàng Anh Kiệt,ĐMX,7,2,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+61,ổn hàng tốt giá rẻ,5,Nguyễn Đến,ĐMX,7,2,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+119,tốt so mức giá km còn 500k,5,Anh Tuyên,ĐMX,7,2,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+153,sản phẩm tốt giá tốt,5,Cao Thị Bửu Trân,ĐMX,14,2,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+211,"hàng xài tốt so giá, mua 2 lần",5,Hồ Thanh Thảo,ĐMX,730,2,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+269,"sản phẩm tốt, đẹp, tầm giá rẻ mẹ vợ hài lòng",5,Văn Tấn Quyền,ĐMX,365,2,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+302,sản phẩm mua phù hợp giá tiền shiper thân thiện dễ thương giao hàng nhiệt tình,5,Trịnh Lê Ngọc Diễm,ĐMX,7,2,0.0,Không rõ,"Hài lòng - Rating cao, sentiment tích cực"
+308,tốt tầm giá,5,Phạm Duy Linh,ĐMX,21,2,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+325,"bếp đẹp, lửa cháy đều,công tắc nhạy,sản phẩm tốt,giá hợp lí vừa túi tiền",5,Trần Đặng Duy Phương,ĐMX,7,2,0.19999999999999998,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+335,lòng tằm giá,5,Tạ Hoài Thao,ĐMX,120,2,0.0,Không rõ,"Hài lòng - Rating cao, sentiment tích cực"
+350,"giá họp lý , sủ dỵng tốt",5,Phạm Đăng Tiết,ĐMX,7,2,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+371,"nhân viên lắp đặt nhiệt tình, sản phẩm tốt đúng mô tả, chính hãng mới 100% độ bền sử dụng thời gian đánh giá hàng sunhouse đã dùng qua tốt",5,Long,ĐMX,7,2,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+425,bếp dùng gọn lau chùi dể giá vừa túi tiền,5,Phan Thị Kim Tuyến,ĐMX,7,2,0.0,Không rõ,"Hài lòng - Rating cao, sentiment tích cực"
+435,sản phẩm rẻ dùng ổn tầm giá,5,Lê Trần Nhật Tâm,ĐMX,7,2,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+442,"sản phẩm giá rẻ,lửa xanh,đánh lửa nhạy,không biết bền không",5,Lê Văn Hiếu,ĐMX,1,2,0.0,Không rõ,"Hài lòng - Rating cao, sentiment tích cực"
+443,"ngạc nhiên về giá hơn 500k thôi, mong đợi",5,Chị Yến,ĐMX,7,2,0.0,Không rõ,"Hài lòng - Rating cao, sentiment tích cực"
+449,"sản phẩm giá khá tốt, hình thức khá đẹp giao hàng nhanh, nhân viên giao hàng vui vẻ mặt kính sáng bóng sạch bước đầu thấy đầu đốt lửa",5,Hồ Minh Nhựt,ĐMX,7,2,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+486,"bếp ga thiết kế nhìn đẹp mắt giá bình dân, sản phẩm sử dụng hiện thấy ổn định lửa tỏa đều, ngọn lửa tương đối xanh mua giá km 490k nhân viên giao hàng lắp đặt nhanh, vui vẻ hy vọng sản phẩm bền thời gian",5,Bùi Văn Thao,ĐMX,5,2,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+500,390k ổn giá rẻ dễ xài tuyệt vời muốn mua cứ mua không phải hối hận,5,Lê Văn Nhanh,ĐMX,21,2,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+508,"sản phẩm giá thành hợp lí, phù hợp gia đình sử dụng ga nhiều lửa to, nấu nhanh, tiết kiệm gas",5,NGUYEN THE ANH,ĐMX,21,2,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+510,"thiết kế đẹp, gọn nhẹ, tiện dụng giá rẻ phù hợp đại đa số người tiêu dùng tuyệt vời!!!",5,Truong Chi Linh,ĐMX,5,2,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+512,"bếp gas sunhouse shb 201mt: sản phẩm tốt so giá thành, dùng gần hoạt động tốt",5,Vũ Văn Lợi,ĐMX,365,2,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+516,"tuyệt vời tầm giá, mặt kính sạch nhân viên tận tình chu đáo, điện máy xanh lao bảo",5,Chị Linh,ĐMX,1,2,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+520,sản phẩm thiết kế đẹp chất lượng so tầm giá nhân viên giao hàng nhanh nhiệt tình giá thấp được bảo hành khá lâu còn bền bỉ phải chờ sử dụng xem,5,Anh Lê,ĐMX,1,2,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+533,"dáng đẹp , sang trọng , giá thành rẻ chất lượng , nhân viên phục vụ tốt",5,Thuý,ĐMX,1,2,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+540,"bếp đẹp thiết kế gọn, thích bếp được thiết kế mặt kính lau chùi dễ dàng giá thành vừa phải nhân viên tư vấn nhiệt tình",5,Đoàn Hoa,ĐMX,1,2,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+541,"bếp đẹp, tầm giá rẽ, dễ sử dụng, chính sách bảo hàng 1 đổi 1 ổn, thiết kế mỏng mặt kính dễ vệ sinh ủng hộ điện máy xanh",5,64740 - Phạm Thành Luân,ĐMX,60,2,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+546,"bếp gas xài bền, thiết kế đẹp gọn giá họp lý chính sách bảo hành tốt, phục vụ ổn",5,Toàn,ĐMX,270,2,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+547,"bếp gas xài bền, thiết kế đẹp gọn giá họp lý chính sách bảo hành tốt, phục vụ ổn",5,Bùi Thị Tuyết Hoa,ĐMX,270,2,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+553,"sản phẩm thiết kế mẫu mã đẹp giá rẻ, lửa to xanh tiết kiệm gas đặt online còn nhiều chương trình ưu đãi thú vị",5,52876 - Hồ Trọng Sơn,ĐMX,330,2,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+554,mua sản phẩm lúc giá sốc thiết kế đẹp giá rẻ ít hao gas chất lượng tuyệt vời,5,Đinh Thị Phương Loan,ĐMX,270,2,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+555,"đã mua bếp đợt khuyến mãi online, giá tốt, đun nấu tiết kiệm ga nhanh",5,Nguyễn Thanh Huyền,ĐMX,28,2,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+557,bếp gas mẫu mã đẹp thiết kế sang trọng giá hợp lý nhân viên tư vấn nhiệt tình thích mua hàng điện máy xanh,5,Lê Chí Bảo,ĐMX,30,2,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+565,"xài tốt, thết kế đẹp, chắc chắn, giá phải chăngnhân viên giao hàng nhiệt tình",5,Nguyễn Văn Hà,ĐMX,7,2,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+567,bếp dùng tốt giá phải chăng chương trình combo gia dụng được thêm nhiều đồ cảm ơn điện máy xanh quán toan,5,Phương Liên,ĐMX,90,2,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+575,"sản phẩm xài tốt, tiết kiệm gas, bật bếp điều chỉnh nhẹ nhàng giá hợp lí bảo hành 2",5,47034 - Nguyễn Thị Nga,ĐMX,300,2,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+578,"sản phẩm đẹp chất lượng, giá mềm dễ lau chùi giao hàng nhanh, nhân viên thân thiện",5,Uyên,ĐMX,7,2,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+579,bếp gas thương hiệu sunhouse thiết kế đẹp dễ lau chùi lửa đánh tiết kiệm gas đáng mua tầm giá đã giới thiệu người quen mua 1 y chang rat hài lòng,5,Nguyễn Thành Lộc,ĐMX,300,2,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+580,sản phẩm tốt bền tiết kiệm gas dáng kính đẹp mới mua đánh giá sau,5,Huy,ĐMX,7,2,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+586,dáng nhỏ gọn dễ dàng vệ sinh bếp dùng ổn nhân viên giao hàng nhanh nhiệt tình đánh giá 5,5,Nguyễn Hồng Hạnh,ĐMX,1,2,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+590,"thiết kế nổi bật bếp không dày đã mua gần 1 nấu không đen nồi bếp lợi gas, lửa xanh mặt kính vệ sinh dễ tầm giá khoảng 600 ngàn đồng được bảo hành 1 yên tâm hài lòng",5,Nguyễn Công Chinh,ĐMX,300,2,0.0,Không rõ,"Hài lòng - Rating cao, sentiment tích cực"
+593,sản phẩm đẹp mắt nhân viên giao hàng vô cùng nhiệt tình ủng hộ điện máy xanh nhiều hơn giá khuyến mại thật sự rẻ,5,Phạm Thu Thảo,ĐMX,1,2,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+599,"ưng ý lắm luôn, giá rẻ mẫu mã sang trọng, sử dụng được 4-5 tháng rồi, nhân viên giao hàng nhanh",5,LINH,ĐMX,240,2,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+611,"mặt kính đẹp, vệ sinh dễ dàng, nấu nướng ít tốn ga hơn so bếp trước từng mua, giá thành ổn",5,Nguyễn Xuân Tùng,ĐMX,120,2,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+615,"nấu nhanh, bếp lên lửa, xài ít hao ga , giá phải chăng, vừa túi tiền người tiêu dùng",5,Nguyễn Đình Hoàng Thạch,ĐMX,150,2,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+618,giá phải chăng dễ vệ sinh dùng ổn trông bếp đơn giản chế độ bảo hành tốt,5,Nguyễn Văn Thực,ĐMX,30,2,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+625,"giao hàng lắp đặt chu đáo, nhân viên tư vấn tận tình bếp gas dùng tốt gas đều, giá hợp lý",5,Nguyễn Thị Như,ĐMX,180,2,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+626,"sản phẩm thiết kế đẹp, gọn dễ vệ sinh, giá thành phù hợp, tiết kiệm gas sử dụng bền",5,Tô Thị Ánh Mai,ĐMX,210,2,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+630,"bếp ga thiết kế đẹp, giá rẻ sử dụng tốt nhân viên giao hàng vui vẻ nhiệt tình",5,Phạm Quốc Vũ,ĐMX,7,2,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+632,"bếp giá rẻ lửa đều, mặt kính đẹp dễ lau chùi, chịu nhiệt tốt,rất đáng mua tầm tiền",5,Võ Nguyễn Nhật Thanh,ĐMX,210,2,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+638,giá phải chăng phù hợp túi tiền thiết kế mặt bếp đẹp sang trọng dễ lau chùi phuc vụ tốt nhiệt tình giao hàng nhà miễn phí lun,5,An,ĐMX,210,2,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+640,"sản phẩm giá rẻ, chất lượng ổn được giảm giá mua thêm đồ gia dụng!!!",5,Vũ Văn Đáp,ĐMX,30,2,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+643,"bếp thương hiệu mẫu mã đẹp , dùng thấy không tốn ga lắm, bật cháy ngay vì giá rẻ không đầu hâm, nói chung được sử dụng an toàn",5,Trần My,ĐMX,180,2,0.19999999999999998,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+649,"bếp đẹp, dễ lau chùi, ít hao ga mua ở điện máy xanh còn được giảm giá nhân viên phục vụ nhiệt tình thích mua hàng ở điện máy xanh",5,Hoang Mai,ĐMX,120,2,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+650,chất lượng tốt lửa tốt tiết kiệm gas dễ lau chùi bề mặt bằng đá sạch giá phù hợp,5,Trịnh Nguyễn Duy,ĐMX,14,2,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+651,"đa số đồ dùng gia dụng toàn mua sunhouse thứ 1 về giá hợp lý , thứ 2 về độ lâu bền , bếp gas dùng tốt !!!!",5,Nam,ĐMX,6,2,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+656,"bếp thương hiệu mẫu mã đẹp , dùng thấy không tốn ga lắm, bật cháy ngay vì giá rẻ không đầu hâm, nói chung được",5,Nguyễn Thành Trung,ĐMX,60,2,0.19999999999999998,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+657,"sản phẩm tốt tầm giá bếp thiết kế đẹp mắt, sang trọng nấu ăn nhanh, tiết kiệm gas mặt kính dễ vệ sinh \",5,Nhất Ngô,ĐMX,30,2,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+666,"bếp nhà xài ổn, giá thành rẻ chất lượng tuyệt vời mua hàng ở điện máy xanh lần tới",5,Trương Thanh Mai,ĐMX,150,2,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+671,"bếp ga đẹp, giá hợp lý, chất lượng phù hợp giá tiền đáng mua sử dụng",5,Lê Thanh Vân,ĐMX,150,2,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+678,sản phẩm tốt dễ lau chùi giá hợp lý thích sản phẩm nhân viên giao hàng nhanh chóng,5,Nguyễn Duy Hưng,ĐMX,150,2,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+683,"mua bếp gas sunhouse hơn 3 tháng, bến xài êm, dễ lâu chùi tâm giá dùng rata thich",5,Trần Thị Bé Thơ,ĐMX,120,2,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+689,bếp mặt kính dễ dàng vệ sinh giá vừa phải nói chung 1 sản phẩm tốt đã sử dụng được gần 9 tháng,5,Trinh,ĐMX,240,2,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+691,"sản phẩm bếp ga sunhouse shb 201 phù hợp hộ gia đình, dáng thời trang, bộ phận đánh lửa nhạy, đặt biệt đôi kiềng rộng chắc chắn nấu đượi nồi to nồi nhỏ,giá phải chăng",5,Anh Nguyễn Văn Phú,ĐMX,60,2,0.0,Không rõ,"Hài lòng - Rating cao, sentiment tích cực"
+699,"bếp gas 2 dễ sử dụng , giá tiết kiệm, hợp lý, bề mặt dễ lau chùi , ít bám bẩn",5,Chị Thương,ĐMX,120,2,-0.6,Mâu thuẫn,"Hài lòng - Rating cao, sentiment tích cực"
+700,"bếp thiết kế mặt kính đẹp, dễ lau chìu lửa ổn định, nút vặn nhẹ tay, giá hợp lý chương trình khuyến mãi tốt",5,Minh Nguyệt,ĐMX,30,2,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+702,"bếp sử dụng tốt , lửa to, dùng bền, lửa ổn định, không hỏng hóc gì, đánh giá 5*",5,Anh Chung,ĐMX,30,2,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+711,"bếp sử dụng tốt giá tiền, tuy lửa yếu chấp nhận được bếp phù hợp nhà 2 đến 4 người",5,Nguyễn Phước Hậu,ĐMX,120,2,0.0,Không rõ,"Hài lòng - Rating cao, sentiment tích cực"
+714,"bếp gas sunhouse shb 201mt sản phẩm giá phải chăng dùng tốt mặt kính nhìn ổn, tuy không được dày giá được",5,Phạm Thuỳ Linh,ĐMX,150,2,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+715,"sản phẩm tương đối tốt, giá hợp túi tiền, xài khá ổn, bếp kính cường lực họa tiết mặt bếp đẹp",5,Nguyễn Thị Tuyết Hạnh,ĐMX,120,2,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+716,"bếp ga mẫu mã nhìn đẹp, kính chịu lực dày bếp nấu ít hao ga sản phẩm hợp giá thành",5,Trường,ĐMX,210,2,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+719,"mẫu mã thiết kế đẹp, chất lượng sản phẩm tốt, độ bền cao, giá tiền phù hợp mỗi gia đình",5,Nguyễn Thị Tố Như,ĐMX,120,2,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+728,"đã mua sản phẩm bếp gas sunhouse shb 201mt nhận thấy dáng, chất lượng tốt so tầm giá, còn độ bền niềm tìn thương hiệu sunhouse nhân viên bán hàng nhân viên lắp đặt tận tình, làm việc trách nhiệm",5,Phạm Công Bảo Nguyên,ĐMX,5,2,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+821,tốt tầm giá hoạt động ổn tin tưởng hàng việt nam,5,Trần Văn Vĩ,ĐMX,7,2,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+840,"quạt nhỏ gọn mát, dễ chịu, chạy êm, không gây ồn giá hợp lý hài lòng nhân viên bán hàng nhiệt tâm, thân thiện nói chung về chất lượng sản phẩm chất lượng phục vụ tốt cảm ơn shop",5,Trương Công Bằng,ĐMX,7,2,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+852,"tầm giá 1chai 6 cành xịn xò ,vừa nhỏ gọn +mát+ công suất 40w không tốn bao nhiêu tiền điện",5,Võ Thành Việt,ĐMX,2,2,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+919,"sau sử dụng được 2 tuần thấy khá ổn, chưa ghi nhận vấn đề cảm ơn điện máy xanh đã ưu đãi giá hời",5,Út Em,ĐMX,7,2,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+939,chất lượng công năng tốt tầm giá,5,Huỳnh Việt Thanh,ĐMX,7,2,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+276,"sử dụng được 1 bếp, bếp còn nút nhấn đánh lửa cứng đơ",1,Hồng,ĐMX,7,3,0.0,Không rõ,"Hài lòng - Rating cao, sentiment tích cực"
+466,hàng kèm chất lượng mua lúc đầu sử dụng được vai hôm bây giờ sử dụng lửa cháy đen khỏi,1,Tran Thi Ha Yến,ĐMX,7,3,-0.6,Nhất quán tiêu cực,"Hài lòng - Rating cao, sentiment tích cực"
+69,"bếp gas mua được 3 bữa sử dụng bị nứt bể mặt kiếng hết, mọi người đừng mua",2,Lê Thị Thúy Liễu,ĐMX,1,3,0.0,Không rõ,"Hài lòng - Rating cao, sentiment tích cực"
+479,bếp sử dụng chưa được 1 tháng 1 bị lửa vàng cháy đen nồi r,2,Nguyễn Minh Thành,ĐMX,14,3,-0.6,Nhất quán tiêu cực,"Hài lòng - Rating cao, sentiment tích cực"
+24,1 bếp lửa yếu sau 1 thời gian sử dụng,3,Đặng Tiến Mừng,ĐMX,180,3,-0.6,Mâu thuẫn,"Hài lòng - Rating cao, sentiment tích cực"
+213,sử dụng bình thường,3,Hồng Ánh,ĐMX,21,3,0.0,Không rõ,"Hài lòng - Rating cao, sentiment tích cực"
+527,"sản phâmt dùng ổn! thiết kế đẹp sang trọng, phù hợp vs ng sử dụng ! dễ dùng dáng đẹp, bộ đánh lửa tốt, bảo hành tốt, nhân viên nhiệt tình, xinh đẹp, siêu thị sạch, yên tâm sử dụng sản phẩm",3,Bùi Thị Thu,ĐMX,7,3,0.6,Mâu thuẫn,"Hài lòng - Rating cao, sentiment tích cực"
+713,"thiết ke đẹp, mẫu mã sang trọng , thích hợp người tiêu dùng người nội trợ sử dụng",3,Lý Ngọc Hân,ĐMX,120,3,0.6,Mâu thuẫn,"Hài lòng - Rating cao, sentiment tích cực"
+808,"sử dụng được 15 ngày, tự nhiên hôm qua nút nguồn/tạo ion nhấn không phản hồi hỗ trợ shop ơi",3,ĐẶNG MINH THÀNH,ĐMX,14,3,0.0,Không rõ,"Hài lòng - Rating cao, sentiment tích cực"
+57,bếp sử dụng tốt,4,Trần Thị Quỳnh Như,ĐMX,7,3,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+220,sản phẩm sử dụng tốt,4,Trần Hải Đăng,ĐMX,7,3,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+418,chưa dử dụng chưa biết được chất lượng ntn,4,Trần Thị Vân Oanh,ĐMX,14,3,0.0,Không rõ,"Hài lòng - Rating cao, sentiment tích cực"
+454,"sử dụng tốt,giao hàng nhanh nhân viên tư vấn nhiệt tình,có điều nấu đích nồi bị cháy đen",4,Thế Bảo,ĐMX,1,3,0.19999999999999998,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+503,"thiết kế mẫu mã đẹp, dễ sử dụng, dễ lau chùi, mặt kính chắc chắn, 2 bếp tiện lợi",4,Vũ Thanh Trà,ĐMX,150,3,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+674,"giá rẻ, sử dụng tốt, mặt kính sang trọng, dễ dàng vệ sinh sau sữ dụng, ic đánh lửa sử dụng vài tháng thi không còn nhạy",4,Danh Chuộng,ĐMX,150,3,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+693,"bếp sử dụng tốt, tiết kiệm gas, mẫu mã đẹp thiết kế đẹp hay tình trạng phực lửa màu lửa đỏ",4,Thảo,ĐMX,120,3,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+703,"bếp thiết kế đẹp, sạch sử dụng tương đối hài lòng, đáp ứng được gia đình 5 thành viên",4,Trần Minh Đẳng,ĐMX,28,3,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+709,"thương hiệu tốt bếp ga sử dụng tốt, tiết kiệm ga dễ sử dụng, tuy nhiên lửa chưa xanh lắm",4,Anh Phương,ĐMX,150,3,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+717,"bếp ga sunhouse shb 201 mt dáng thiết kế đẹp mắt, dễ dàng sử dụng, dễ dàng tháo lắp vệ sinh",4,Thơm,ĐMX,210,3,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+722,"bếp ga sunhouse shb 201 mt dáng thiết kế đẹp mắt, dễ dàng sử dụng, dễ dàng tháo lắp vệ sinh",4,NGUYỄN THỊ PHƯƠNG THÚY,ĐMX,90,3,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+789,sản phẩm tốt phòng nhỏ sử dụng,4,Bùi Thị Thu Trang,ĐMX,21,3,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+819,"mát, xài xong không sợ nóng nữa, cơ vệ sinh khó, không vệ sinh được chỗ đựng nước sử dụng lâu dài dễ gặp vấn đề vệ sinh",4,Nguyễn Hoàng Long,ĐMX,7,3,0.19999999999999998,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+837,sử dụng ổn,4,Huynh Thi Hue,ĐMX,7,3,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+863,"dễ sử dụng, máy chạy êm, mát",4,Nguyễn Thị Mùa,ĐMX,7,3,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+865,"gió mạnh mát, dể sử dụng, dung tích nước 40l gọn nhẹ dể di chuyển bằng bánh xe, khuyết điểm không cửa châm nước",4,An Huỳnh,ĐMX,7,3,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+908,sử dụng tốt,4,Trung,ĐMX,7,3,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+34,bếp sử dụng ổn,5,Ngọc Linh,ĐMX,7,3,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+87,"bếp sử dụng tốt, nhân viên giao hàng nhiệt tình",5,Hanh,ĐMX,30,3,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+115,sản phẩm được bảo hành nhà không mua hàng đã sử dụng tháng đầu,5,Thanh,ĐMX,1,3,0.0,Không rõ,"Hài lòng - Rating cao, sentiment tích cực"
+150,bết sử dụng ổn,5,Huỳnh Ngươn Khởi,ĐMX,7,3,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+186,bếp sử dụng tốt,5,Đào Hồng Sen,ĐMX,7,3,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+187,"sử dụng tốt, mẫu mã đẹp",5,Nguyễn Thị Tú Anh,ĐMX,21,3,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+221,"bếp đẹp , tiện sử dụng, chất lượng tốt,ưng ý",5,Mơ,ĐMX,7,3,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+273,tuy mua hàng đã qua sử dụng sản phẩm ổn chất lượng,5,Xuân Mai,ĐMX,7,3,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+279,đã sử dụng hài lòng,5,Vân,ĐMX,7,3,0.0,Không rõ,"Hài lòng - Rating cao, sentiment tích cực"
+304,"đẹp, sử dụng ổn",5,Nông Hồng Biển,ĐMX,7,3,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+317,sản phẩm sử dụng tốt,5,Nguyễn Sinh Nam,ĐMX,7,3,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+321,"đẹp, sử dụng tốt",5,Võ Thị Ngọc Linh,ĐMX,7,3,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+341,bếp sử dụng tốt,5,Thái Thị Phương Lan,ĐMX,14,3,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+379,dể sử dụng,5,Nguyễn Văn Quyển,ĐMX,30,3,0.0,Không rõ,"Hài lòng - Rating cao, sentiment tích cực"
+397,"sản phẩm sử dụng tốt , hài lòng",5,TRẦN THỊ KIM ANH,ĐMX,7,3,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+489,"mới mua xong, về lắp bật cháy <br />nghe mọi người bình luận bếp dễ hỏng 1 sau thời gian sử dụng hy vọng không bị",5,Nguyễn Văn Đỉnh,ĐMX,1,3,-0.6,Mâu thuẫn,"Hài lòng - Rating cao, sentiment tích cực"
+505,sử dụng sản phẩm đẹp dễ sử dụng nhân viên vui vẻ nhiệt tình tiếp tục ủng hộ điện máy xanh,5,Diễm Trinh,ĐMX,21,3,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+514,"thiết kế đẹp, mẫu mã đẹp, gọn nhẹ <br />vừa túi tiền <br />độ bền sử dụng mới kiểm chứng",5,Trần Song,ĐMX,1,3,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+517,"bếp đẹp, mới sử dụng chưa biết bền không nhân viên giao hàng nhiệt tình, lịch sự nói chung verygood",5,Mai Văn Kha,ĐMX,2,3,0.0,Không rõ,"Hài lòng - Rating cao, sentiment tích cực"
+518,sản phẩm thiết kế đẹp bắt mắt đánh lửa nhạy mặt bếp dễ vệ sinh lau chùi sửa dụng nhân viên giao hàng nhiệt tình vui vẻ mk hài lòng về sản phẩm điện máy xanh,5,Vũ Hùng,ĐMX,4,3,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+529,"dáng đẹp, bộ đánh lửa tốt, bảo hành tốt, nhân viên nhiệt tình, xinh đẹp, siêu thị sạch, yên tâm sử dụng sản phẩm",5,Trần Thị Hoa Thơm,ĐMX,90,3,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+531,sản phẩm dùng tốt mẫu mã đẹp dễ sử dụng sản phẩm dùng bền sạch ủng hộ lâu dài,5,Sen,ĐMX,7,3,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+536,"bếp gas đôi sunhouse shb 201mt mua dùng khá thích, dáng đẹp dễ vệ sinh sau sử dụng hài lòng về chất lượng sản phẩm <br />",5,Nguyễn Xuân Tùng,ĐMX,180,3,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+548,bếp gas xài tốt thiết kế đẹp sang trọng dễ sử dụng bền nhân viên nhiệt tình chu đáo,5,NGUYỄN THỊ NGỌC TRÂM,ĐMX,60,3,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+556,"chất lượng sản phẩm tuyệt vời bếp sử dụng ít hao gas,thiết kế sang trọng đẹp mắt !!!",5,Kim Tiền,ĐMX,28,3,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+585,"thiết kế đẹp, dễ sử dụng, mức tiêu hao gas ít, phù hợp gia đình 4 người trở xuống",5,Hiền,ĐMX,300,3,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+596,bếp ga mẫu mã đẹp sử dụng tốt bền tiết kiệm ga nhân viên giao va lắp tận nhà nhiệt tình tuyệt,5,Bảo,ĐMX,90,3,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+609,"bếp gas dáng thiết kế đẹp, thẩm mỹ, sử dụng an toàn, tiết kiệm gas",5,Lợi,ĐMX,28,3,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+617,"bếp đẹp, dễ vệ sinh, mặt kính nhìn bắt mắt, sử dụng sản phẩm cảm thấy hài lòng",5,Tuấn,ĐMX,14,3,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+641,"bếp thương hiệu mẫu mã đẹp , dùng thấy không tốn ga lắm, bật cháy ngay vì giá rẻ không đầu hâm, nói chung được sử dụng an toàn núm dễ sử dụng",5,Ngô Văn Trình,ĐMX,210,3,0.19999999999999998,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+644,hài lòng về sản phẩm mua sản phẩm đã gần 1 sử dụng tốt không tốn ga so lúc mới mua mặt kính còn mới dễ vệ sinh,5,Nguyen Manh Hung,ĐMX,240,3,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+663,"bếp bền đẹp, dễ lau chùi, thiết kế gọn lửa dễ sử dụng người lớn tuổi hài lòng sản phẩm",5,TRUONG HOAI AN,ĐMX,180,3,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+679,"mẫu mã đẹp, đánh lửa đều, mặt kính dễ lau chùi sản phẩm tốt sử dụng thời gian dài",5,ĐOÀN THỊ THU HÀ,ĐMX,240,3,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+682,bếp gas thiết kế đẹp mua về làm quà người thân ngày tân gia được khen trời người thân sử dụng đến nay tốt,5,Trúc,ĐMX,240,3,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+684,"bình giữ nhiệt inox 500 ml delites bkb-011-050 sản phẩm tốt, sử dụng dễ, vệ sinh dễ dàng, căn chỉnh ga thuận tiện ổn",5,40122 - Nguyễn Văn Mẫn,ĐMX,60,3,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+686,sản phẩm thiết kế đẹp mặt kính dễ vệ sinh lau chùi lửa tiết kiệm bếp sử dụng thời gian thấy bền,5,Triệu Thị Thu Sinh,ĐMX,90,3,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+692,"sản phẩm bếp sử dụng tương đối tốt, lửa còn nhỏ, bếp không được cứng cáp lắm thái độ nhân viên lắp đặt tốt",5,Anh Chiến,ĐMX,90,3,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+694,"bếp ga sử dụng ổn định,lửa to mạnh, thiết kế đẹp , mặt kính dễ lau dọn hài lòng về sản phẩm",5,Ta Quang Hưng,ĐMX,240,3,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+712,hài lòng về sản phẩm công ty còn mua sử dụng nhiều món hàng hơn,5,Nguyễn Trung Nghĩa,ĐMX,120,3,0.0,Không rõ,"Hài lòng - Rating cao, sentiment tích cực"
+743,quạt điều hòa delites rpd 30 sử dụng tốt máy chạy êm,5,Anh Phương,ĐMX,90,3,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+744,sử dụng tốt,5,Nguyễn Hồng,ĐMX,60,3,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+849,"quạt dùng tốt, công suất 40w ít tốn điện, quạt chạy êm nhỏ gọn dễ dàng di chuyển lưu ý quạt điều hòa sử dụng ở không gian thoáng mới mát, không dùng phòng kín",5,Nguyễn Quang Sáng,ĐMX,1,3,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+867,"sau 1 tháng sử dụng máy chạy êm, mát, ổn định, nv tư vấn nhiệt tình giao hàng tận giờng, còn sử dụng về lâu dài hơn chưa biết",5,TRỊNH THANH HẢI,ĐMX,21,3,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+870,"sử dụng tốt , ồn",5,Nguyễn Thành Cổ,ĐMX,7,3,0.0,Không rõ,"Hài lòng - Rating cao, sentiment tích cực"
+880,"quạt chạy êm, mát, dễ sử dụng",5,Thiên Sang,ĐMX,14,3,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+883,mát sử dụng tốt,5,Chị Ngọc,ĐMX,30,3,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+888,quạt dùng khá ổn tầm giábánh xe đẩy bị sượng không theo ý lắmnhưng quạt khá mát tóm sản phẩm sử dụng ổn sử dụng khá hài lòng,5,Nguyễn Nhật Tân,ĐMX,7,3,0.6,Nhất quán tích cực,"Hài lòng - Rating cao, sentiment tích cực"
+898,"mua thứ 2, dễ sử dụng",5,Quế Anh,ĐMX,21,3,0.0,Không rõ,"Hài lòng - Rating cao, sentiment tích cực"
+904,quạt sử dụng tốtmà hao nước,5,Mỹ Hạnh,ĐMX,14,3,0.0,Không rõ,"Hài lòng - Rating cao, sentiment tích cực"
